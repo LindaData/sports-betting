@@ -1,12 +1,12 @@
 {
-  "dates_requested": "20261120-20261211",
+  "dates_requested": "20261121-20261212",
   "errors": [],
   "event_count": 0,
   "events": [],
   "league": "MLB",
   "notes": [
-    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard?dates=20261120-20261211&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
+    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard?dates=20261121-20261212&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-11-27T19:08:34.312203Z",
+  "refreshed_at_utc": "2026-11-28T17:45:27.072635Z",
   "sport": "mlb"
 }
