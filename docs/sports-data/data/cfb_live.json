@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-11-28T11:07:44.851360Z",
+  "refreshed_at_utc": "2026-11-28T19:00:37.023502Z",
   "dates_requested": [
     "20261127",
     "20261128",
@@ -313,22 +313,22 @@
       "date_utc": "2026-11-28T17:00Z",
       "name": "Notre Dame Fighting Irish at Syracuse Orange",
       "short_name": "ND @ SYR",
-      "status": "Scheduled",
-      "status_short": "11/28 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "14:38 - 3rd",
+      "state": "in",
+      "period": 3,
+      "clock": "14:38",
       "home_team": "Syracuse Orange",
       "away_team": "Notre Dame Fighting Irish",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "10",
+      "away_score": "42",
       "home_record": "5-6",
       "away_record": "10-1",
       "venue": "JMA Wireless Dome",
       "broadcasts": [
         "ABC"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse"
+      "link": "https://www.espn.com/college-football/game?gameId=401858314"
     },
     {
       "sport": "cfb",
@@ -336,22 +336,22 @@
       "date_utc": "2026-11-28T17:00Z",
       "name": "Boston College Eagles at Miami Hurricanes",
       "short_name": "BC @ MIA",
-      "status": "Scheduled",
-      "status_short": "11/28 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "13:22 - 3rd",
+      "state": "in",
+      "period": 3,
+      "clock": "13:22",
       "home_team": "Miami Hurricanes",
       "away_team": "Boston College Eagles",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "28",
+      "away_score": "3",
       "home_record": "10-1",
       "away_record": "5-6",
       "venue": "Hard Rock Stadium",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami"
+      "link": "https://www.espn.com/college-football/game?gameId=401858311"
     },
     {
       "sport": "cfb",
@@ -359,22 +359,22 @@
       "date_utc": "2026-11-28T17:00Z",
       "name": "Louisville Cardinals at Kentucky Wildcats",
       "short_name": "LOU @ UK",
-      "status": "Scheduled",
-      "status_short": "11/28 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "11:13 - 3rd",
+      "state": "in",
+      "period": 3,
+      "clock": "11:13",
       "home_team": "Kentucky Wildcats",
       "away_team": "Louisville Cardinals",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "14",
+      "away_score": "10",
       "home_record": "7-4",
       "away_record": "8-3",
       "venue": "Kroger Field",
       "broadcasts": [
         "ESPN2"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401856761/louisville-kentucky"
+      "link": "https://www.espn.com/college-football/game?gameId=401856761"
     },
     {
       "sport": "cfb",
@@ -382,14 +382,14 @@
       "date_utc": "2026-11-28T17:00Z",
       "name": "Michigan Wolverines at Ohio State Buckeyes",
       "short_name": "MICH @ OSU",
-      "status": "Scheduled",
-      "status_short": "11/28 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
+      "status": "Halftime",
+      "status_short": "Halftime",
+      "state": "in",
+      "period": 2,
       "clock": "0:00",
       "home_team": "Ohio State Buckeyes",
       "away_team": "Michigan Wolverines",
-      "home_score": "0",
+      "home_score": "21",
       "away_score": "0",
       "home_record": "7-4",
       "away_record": "6-5",
@@ -397,7 +397,7 @@
       "broadcasts": [
         "Fox"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401858540/michigan-ohio-state"
+      "link": "https://www.espn.com/college-football/game?gameId=401858540"
     },
     {
       "sport": "cfb",
@@ -405,22 +405,22 @@
       "date_utc": "2026-11-28T17:00Z",
       "name": "NC State Wolfpack at North Carolina Tar Heels",
       "short_name": "NCSU @ UNC",
-      "status": "Scheduled",
-      "status_short": "11/28 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "12:29 - 3rd",
+      "state": "in",
+      "period": 3,
+      "clock": "12:29",
       "home_team": "North Carolina Tar Heels",
       "away_team": "NC State Wolfpack",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "28",
+      "away_score": "6",
       "home_record": "5-6",
       "away_record": "5-6",
       "venue": "Kenan Stadium",
       "broadcasts": [
         "ACC Network"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401858313/nc-state-north-carolina"
+      "link": "https://www.espn.com/college-football/game?gameId=401858313"
     },
     {
       "sport": "cfb",
@@ -428,22 +428,22 @@
       "date_utc": "2026-11-28T17:00Z",
       "name": "UConn Huskies at Wyoming Cowboys",
       "short_name": "CONN @ WYO",
-      "status": "Scheduled",
-      "status_short": "11/28 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "8:38 - 3rd",
+      "state": "in",
+      "period": 3,
+      "clock": "8:38",
       "home_team": "Wyoming Cowboys",
       "away_team": "UConn Huskies",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "10",
+      "away_score": "10",
       "home_record": "7-4",
       "away_record": "6-5",
       "venue": "War Memorial Stadium",
       "broadcasts": [
         "FS1"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401861969/uconn-wyoming"
+      "link": "https://www.espn.com/college-football/game?gameId=401861969"
     },
     {
       "sport": "cfb",
@@ -451,22 +451,22 @@
       "date_utc": "2026-11-28T17:00Z",
       "name": "Navy Midshipmen at Charlotte 49ers",
       "short_name": "NAVY @ CLT",
-      "status": "Scheduled",
-      "status_short": "11/28 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "4:41 - 3rd",
+      "state": "in",
+      "period": 3,
+      "clock": "4:41",
       "home_team": "Charlotte 49ers",
       "away_team": "Navy Midshipmen",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "17",
+      "away_score": "14",
       "home_record": "1-10",
       "away_record": "4-6",
       "venue": "Jerry Richardson Stadium",
       "broadcasts": [
         "ESPN+"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401862842/navy-charlotte"
+      "link": "https://www.espn.com/college-football/game?gameId=401862842"
     },
     {
       "sport": "cfb",
@@ -474,22 +474,22 @@
       "date_utc": "2026-11-28T17:00Z",
       "name": "Central Michigan Chippewas at Ball State Cardinals",
       "short_name": "CMU @ BALL",
-      "status": "Scheduled",
-      "status_short": "11/28 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "12:51 - 3rd",
+      "state": "in",
+      "period": 3,
+      "clock": "12:51",
       "home_team": "Ball State Cardinals",
       "away_team": "Central Michigan Chippewas",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "10",
+      "away_score": "9",
       "home_record": "3-8",
       "away_record": "5-6",
       "venue": "Scheumann Stadium",
       "broadcasts": [
         "CBSSN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401866474/c-michigan-ball-state"
+      "link": "https://www.espn.com/college-football/game?gameId=401866474"
     },
     {
       "sport": "cfb",
@@ -497,22 +497,22 @@
       "date_utc": "2026-11-28T17:00Z",
       "name": "Louisiana Tech Bulldogs at Georgia Southern Eagles",
       "short_name": "LT @ GASO",
-      "status": "Scheduled",
-      "status_short": "11/28 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "13:43 - 3rd",
+      "state": "in",
+      "period": 3,
+      "clock": "13:43",
       "home_team": "Georgia Southern Eagles",
       "away_team": "Louisiana Tech Bulldogs",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "31",
+      "away_score": "3",
       "home_record": "7-4",
       "away_record": "9-2",
       "venue": "Allen E. Paulson Stadium",
       "broadcasts": [
         "ESPNU"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401869954/louisiana-tech-ga-southern"
+      "link": "https://www.espn.com/college-football/game?gameId=401869954"
     },
     {
       "sport": "cfb",
@@ -520,22 +520,22 @@
       "date_utc": "2026-11-28T17:30Z",
       "name": "Illinois Fighting Illini at Northwestern Wildcats",
       "short_name": "ILL @ NU",
-      "status": "Scheduled",
-      "status_short": "11/28 - 12:30 PM EST",
-      "state": "pre",
-      "period": 0,
+      "status": "Halftime",
+      "status_short": "Halftime",
+      "state": "in",
+      "period": 2,
       "clock": "0:00",
       "home_team": "Northwestern Wildcats",
       "away_team": "Illinois Fighting Illini",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "10",
+      "away_score": "3",
       "home_record": "6-5",
       "away_record": "6-5",
       "venue": "Ryan Field",
       "broadcasts": [
         "BTN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401858537/illinois-northwestern"
+      "link": "https://www.espn.com/college-football/game?gameId=401858537"
     },
     {
       "sport": "cfb",
@@ -543,22 +543,22 @@
       "date_utc": "2026-11-28T17:45Z",
       "name": "LSU Tigers at Arkansas Razorbacks",
       "short_name": "LSU @ ARK",
-      "status": "Scheduled",
-      "status_short": "11/28 - 12:45 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "2:20 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "2:20",
       "home_team": "Arkansas Razorbacks",
       "away_team": "LSU Tigers",
       "home_score": "0",
-      "away_score": "0",
+      "away_score": "10",
       "home_record": "4-7",
       "away_record": "6-5",
       "venue": "Donald W. Reynolds Razorback Stadium",
       "broadcasts": [
         "SEC Network"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401856758/lsu-arkansas"
+      "link": "https://www.espn.com/college-football/game?gameId=401856758"
     },
     {
       "sport": "cfb",
@@ -566,22 +566,22 @@
       "date_utc": "2026-11-28T18:00Z",
       "name": "Florida Atlantic Owls at East Carolina Pirates",
       "short_name": "FAU @ ECU",
-      "status": "Scheduled",
-      "status_short": "11/28 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "12:46 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "12:46",
       "home_team": "East Carolina Pirates",
       "away_team": "Florida Atlantic Owls",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "7",
+      "away_score": "20",
       "home_record": "7-4",
       "away_record": "7-4",
       "venue": "Dowdy-Ficklen Stadium",
       "broadcasts": [
         "ESPN+"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401862837/fau-east-carolina"
+      "link": "https://www.espn.com/college-football/game?gameId=401862837"
     },
     {
       "sport": "cfb",
@@ -589,22 +589,22 @@
       "date_utc": "2026-11-28T18:00Z",
       "name": "Kennesaw State Owls at Western Kentucky Hilltoppers",
       "short_name": "KENN @ WKU",
-      "status": "Scheduled",
-      "status_short": "11/28 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "11:57 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "11:57",
       "home_team": "Western Kentucky Hilltoppers",
       "away_team": "Kennesaw State Owls",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "7",
+      "away_score": "10",
       "home_record": "4-7",
       "away_record": "5-6",
       "venue": "Houchens Industries-L.T. Smith Stadium",
       "broadcasts": [
         "ESPN+"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401870804/kennesaw-st-western-ky"
+      "link": "https://www.espn.com/college-football/game?gameId=401870804"
     },
     {
       "sport": "cfb",
@@ -612,22 +612,22 @@
       "date_utc": "2026-11-28T18:00Z",
       "name": "Marshall Thundering Herd at UL Monroe Warhawks",
       "short_name": "MRSH @ ULM",
-      "status": "Scheduled",
-      "status_short": "11/28 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "7:10 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "7:10",
       "home_team": "UL Monroe Warhawks",
       "away_team": "Marshall Thundering Herd",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "3",
+      "away_score": "3",
       "home_record": "2-9",
       "away_record": "6-5",
       "venue": "Malone Stadium",
       "broadcasts": [
         "ESPN+"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401871102/marshall-ul-monroe"
+      "link": "https://www.espn.com/college-football/game?gameId=401871102"
     },
     {
       "sport": "cfb",
@@ -635,22 +635,22 @@
       "date_utc": "2026-11-28T18:00Z",
       "name": "Southern Miss Golden Eagles at Old Dominion Monarchs",
       "short_name": "USM @ ODU",
-      "status": "Scheduled",
-      "status_short": "11/28 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "7:43 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "7:43",
       "home_team": "Old Dominion Monarchs",
       "away_team": "Southern Miss Golden Eagles",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "7",
+      "away_score": "7",
       "home_record": "3-8",
       "away_record": "3-8",
       "venue": "S.B. Ballard Stadium",
       "broadcasts": [
         "ESPN+"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401871103/southern-miss-old-dominion"
+      "link": "https://www.espn.com/college-football/game?gameId=401871103"
     },
     {
       "sport": "cfb",
