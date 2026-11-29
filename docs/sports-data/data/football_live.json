@@ -1,12 +1,14 @@
 {
   "sport": "football",
-  "refreshed_at_utc": "2026-11-28T19:00:37.023502Z",
+  "refreshed_at_utc": "2026-11-29T00:42:56.009155Z",
   "dates_requested": [
-    "20261127",
     "20261128",
-    "20261129"
+    "20261129",
+    "20261130"
   ],
   "event_count": 0,
   "events": [],
-  "errors": []
+  "errors": [
+    "Could not fetch https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20261129&limit=100: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
+  ]
 }
