@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-11-30T04:21:16.497003Z",
+  "refreshed_at_utc": "2026-11-30T15:54:07.045833Z",
   "dates_requested": [
     "20261129",
     "20261130",
@@ -223,22 +223,22 @@
       "date_utc": "2026-11-30T02:00Z",
       "name": "Minnesota Timberwolves at Sacramento Kings",
       "short_name": "MIN @ SAC",
-      "status": "In Progress",
-      "status_short": "2:13 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "2:13",
+      "clock": "0.0",
       "home_team": "Sacramento Kings",
       "away_team": "Minnesota Timberwolves",
-      "home_score": "93",
-      "away_score": "107",
-      "home_record": "2-16",
-      "away_record": "14-6",
+      "home_score": "98",
+      "away_score": "116",
+      "home_record": "2-17",
+      "away_record": "15-6",
       "venue": "Golden 1 Center",
       "broadcasts": [
         "DAZN MIN"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910060"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910060/timberwolves-kings"
     },
     {
       "sport": "nba",
@@ -396,7 +396,7 @@
       "away_team": "New Orleans Pelicans",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "2-16",
+      "home_record": "2-17",
       "away_record": "6-15",
       "venue": "Golden 1 Center",
       "broadcasts": [
@@ -582,7 +582,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "14-6",
-      "away_record": "14-6",
+      "away_record": "15-6",
       "venue": "Moda Center",
       "broadcasts": [
         "NBC",
