@@ -1,6 +1,6 @@
 {
   "league": "NHL",
-  "refreshed_at_utc": "2026-11-29T18:12:05.600493Z",
+  "refreshed_at_utc": "2026-11-30T22:51:16.052477Z",
   "sport": "nhl",
   "standings": [
     {
@@ -16,28 +16,28 @@
       "wins": 20
     },
     {
+      "form": "W1",
+      "group": "Eastern Conference",
+      "losses": 8,
+      "percentage": 0.6206896551724138,
+      "played": 29,
+      "position": 2,
+      "sport": "nhl",
+      "team": "Ottawa Senators",
+      "team_id": "14",
+      "wins": 18
+    },
+    {
       "form": "W4",
       "group": "Eastern Conference",
       "losses": 8,
       "percentage": 0.7037037037037037,
       "played": 27,
-      "position": 2,
+      "position": 3,
       "sport": "nhl",
       "team": "New Jersey Devils",
       "team_id": "11",
       "wins": 19
-    },
-    {
-      "form": "L1",
-      "group": "Eastern Conference",
-      "losses": 8,
-      "percentage": 0.6071428571428571,
-      "played": 28,
-      "position": 3,
-      "sport": "nhl",
-      "team": "Ottawa Senators",
-      "team_id": "14",
-      "wins": 17
     },
     {
       "form": "W1",
@@ -52,12 +52,24 @@
       "wins": 16
     },
     {
+      "form": "W1",
+      "group": "Eastern Conference",
+      "losses": 9,
+      "percentage": 0.6153846153846154,
+      "played": 26,
+      "position": 5,
+      "sport": "nhl",
+      "team": "Boston Bruins",
+      "team_id": "1",
+      "wins": 16
+    },
+    {
       "form": "L1",
       "group": "Eastern Conference",
       "losses": 9,
       "percentage": 0.5555555555555556,
       "played": 27,
-      "position": 5,
+      "position": 6,
       "sport": "nhl",
       "team": "Florida Panthers",
       "team_id": "26",
@@ -69,23 +81,11 @@
       "losses": 9,
       "percentage": 0.5185185185185185,
       "played": 27,
-      "position": 6,
+      "position": 7,
       "sport": "nhl",
       "team": "Montreal Canadiens",
       "team_id": "10",
       "wins": 14
-    },
-    {
-      "form": "L2",
-      "group": "Eastern Conference",
-      "losses": 9,
-      "percentage": 0.6,
-      "played": 25,
-      "position": 7,
-      "sport": "nhl",
-      "team": "Boston Bruins",
-      "team_id": "1",
-      "wins": 15
     },
     {
       "form": "W1",
@@ -196,11 +196,11 @@
       "wins": 9
     },
     {
-      "form": "L2",
+      "form": "L3",
       "group": "Western Conference",
-      "losses": 4,
-      "percentage": 0.6428571428571429,
-      "played": 28,
+      "losses": 5,
+      "percentage": 0.6206896551724138,
+      "played": 29,
       "position": 1,
       "sport": "nhl",
       "team": "Minnesota Wild",
@@ -246,26 +246,26 @@
     {
       "form": "W1",
       "group": "Western Conference",
-      "losses": 6,
-      "percentage": 0.5384615384615384,
-      "played": 26,
-      "position": 5,
-      "sport": "nhl",
-      "team": "Nashville Predators",
-      "team_id": "27",
-      "wins": 14
-    },
-    {
-      "form": "W1",
-      "group": "Western Conference",
       "losses": 8,
       "percentage": 0.6153846153846154,
       "played": 26,
-      "position": 6,
+      "position": 5,
       "sport": "nhl",
       "team": "Dallas Stars",
       "team_id": "9",
       "wins": 16
+    },
+    {
+      "form": "L1",
+      "group": "Western Conference",
+      "losses": 7,
+      "percentage": 0.5185185185185185,
+      "played": 27,
+      "position": 6,
+      "sport": "nhl",
+      "team": "Nashville Predators",
+      "team_id": "27",
+      "wins": 14
     },
     {
       "form": "L1",
@@ -340,12 +340,24 @@
       "wins": 12
     },
     {
+      "form": "W5",
+      "group": "Western Conference",
+      "losses": 14,
+      "percentage": 0.4074074074074074,
+      "played": 27,
+      "position": 13,
+      "sport": "nhl",
+      "team": "Chicago Blackhawks",
+      "team_id": "4",
+      "wins": 11
+    },
+    {
       "form": "L2",
       "group": "Western Conference",
       "losses": 15,
       "percentage": 0.39285714285714285,
       "played": 28,
-      "position": 13,
+      "position": 14,
       "sport": "nhl",
       "team": "Calgary Flames",
       "team_id": "3",
@@ -357,30 +369,18 @@
       "losses": 12,
       "percentage": 0.4166666666666667,
       "played": 24,
-      "position": 14,
+      "position": 15,
       "sport": "nhl",
       "team": "Los Angeles Kings",
       "team_id": "8",
       "wins": 10
     },
     {
-      "form": "W4",
-      "group": "Western Conference",
-      "losses": 14,
-      "percentage": 0.38461538461538464,
-      "played": 26,
-      "position": 15,
-      "sport": "nhl",
-      "team": "Chicago Blackhawks",
-      "team_id": "4",
-      "wins": 10
-    },
-    {
-      "form": "L3",
+      "form": "L4",
       "group": "Western Conference",
       "losses": 21,
-      "percentage": 0.21428571428571427,
-      "played": 28,
+      "percentage": 0.20689655172413793,
+      "played": 29,
       "position": 16,
       "sport": "nhl",
       "team": "Vancouver Canucks",
