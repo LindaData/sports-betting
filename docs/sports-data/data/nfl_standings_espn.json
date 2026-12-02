@@ -1,6 +1,6 @@
 {
   "league": "NFL",
-  "refreshed_at_utc": "2026-11-30T22:51:16.052477Z",
+  "refreshed_at_utc": "2026-12-02T07:11:33.817933Z",
   "sport": "nfl",
   "standings": [
     {
@@ -268,12 +268,24 @@
       "wins": 7
     },
     {
-      "form": "L2",
+      "form": "W3",
       "group": "National Football Conference",
       "losses": 5,
       "percentage": 0.54545456,
       "played": 11,
       "position": 7,
+      "sport": "nfl",
+      "team": "Carolina Panthers",
+      "team_id": "29",
+      "wins": 6
+    },
+    {
+      "form": "L2",
+      "group": "National Football Conference",
+      "losses": 5,
+      "percentage": 0.54545456,
+      "played": 11,
+      "position": 8,
       "sport": "nfl",
       "team": "Green Bay Packers",
       "team_id": "9",
@@ -285,23 +297,11 @@
       "losses": 5,
       "percentage": 0.54545456,
       "played": 11,
-      "position": 8,
+      "position": 9,
       "sport": "nfl",
       "team": "Seattle Seahawks",
       "team_id": "26",
       "wins": 6
-    },
-    {
-      "form": "W2",
-      "group": "National Football Conference",
-      "losses": 5,
-      "percentage": 0.5,
-      "played": 10,
-      "position": 9,
-      "sport": "nfl",
-      "team": "Carolina Panthers",
-      "team_id": "29",
-      "wins": 5
     },
     {
       "form": "W3",
@@ -340,11 +340,11 @@
       "wins": 4
     },
     {
-      "form": "L2",
+      "form": "L3",
       "group": "National Football Conference",
-      "losses": 7,
-      "percentage": 0.3,
-      "played": 10,
+      "losses": 8,
+      "percentage": 0.27272728,
+      "played": 11,
       "position": 13,
       "sport": "nfl",
       "team": "Tampa Bay Buccaneers",
