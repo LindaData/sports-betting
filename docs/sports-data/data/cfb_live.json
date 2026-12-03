@@ -1,12 +1,128 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-02T03:13:04.334013Z",
+  "refreshed_at_utc": "2026-12-03T02:47:47.050814Z",
   "dates_requested": [
-    "20261201",
     "20261202",
-    "20261203"
+    "20261203",
+    "20261204"
   ],
-  "event_count": 0,
-  "events": [],
+  "event_count": 5,
+  "events": [
+    {
+      "sport": "cfb",
+      "event_id": "401869535",
+      "date_utc": "2026-12-04T23:00Z",
+      "name": "Jacksonville State Gamecocks at Liberty Flames",
+      "short_name": "JXST @ LIB",
+      "status": "Scheduled",
+      "status_short": "12/4 - 6:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Liberty Flames",
+      "away_team": "Jacksonville State Gamecocks",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "11-1",
+      "away_record": "9-3",
+      "venue": "Williams Stadium (VA)",
+      "broadcasts": [
+        "CBSSN"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869535/jax-state-liberty"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401869546",
+      "date_utc": "2026-12-05T00:00Z",
+      "name": "Louisiana Tech Bulldogs at Georgia Southern Eagles",
+      "short_name": "LT @ GASO",
+      "status": "Scheduled",
+      "status_short": "12/4 - 7:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Georgia Southern Eagles",
+      "away_team": "Louisiana Tech Bulldogs",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "8-4",
+      "away_record": "9-3",
+      "venue": "Allen E. Paulson Stadium",
+      "broadcasts": [
+        "ESPN"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869546/louisiana-tech-ga-southern"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401869533",
+      "date_utc": "2026-12-05T01:00Z",
+      "name": "Texas Tech Red Raiders at Utah Utes",
+      "short_name": "TTU VS UTAH",
+      "status": "Scheduled",
+      "status_short": "12/4 - 8:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Utah Utes",
+      "away_team": "Texas Tech Red Raiders",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "12-0",
+      "away_record": "11-1",
+      "venue": "AT&T Stadium",
+      "broadcasts": [
+        "ABC"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401869542",
+      "date_utc": "2026-12-05T01:00Z",
+      "name": "San Diego State Aztecs at Boise State Broncos",
+      "short_name": "SDSU @ BOIS",
+      "status": "Scheduled",
+      "status_short": "12/4 - 8:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Boise State Broncos",
+      "away_team": "San Diego State Aztecs",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "10-2",
+      "away_record": "6-6",
+      "venue": "Albertsons Stadium",
+      "broadcasts": [
+        "CBS"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869542/san-diego-st-boise-st"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401874049",
+      "date_utc": "2026-12-05T02:00Z",
+      "name": "North Dakota State Bison at New Mexico Lobos",
+      "short_name": "NDSU @ UNM",
+      "status": "Scheduled",
+      "status_short": "12/4 - 9:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "New Mexico Lobos",
+      "away_team": "North Dakota State Bison",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "10-2",
+      "away_record": "10-2",
+      "venue": "University Stadium (NM)",
+      "broadcasts": [
+        "Fox"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874049/n-dakota-st-new-mexico"
+    }
+  ],
   "errors": []
 }

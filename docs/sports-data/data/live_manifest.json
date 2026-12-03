@@ -1,8 +1,8 @@
 {
-  "refreshed_at_utc": "2026-12-02T03:13:04.334013Z",
+  "refreshed_at_utc": "2026-12-03T02:47:47.050814Z",
   "feeds": {
     "nba": {
-      "event_count": 22,
+      "event_count": 16,
       "errors": 0
     },
     "mlb": {
@@ -18,11 +18,11 @@
       "errors": 0
     },
     "nhl": {
-      "event_count": 24,
+      "event_count": 19,
       "errors": 0
     },
     "cfb": {
-      "event_count": 0,
+      "event_count": 5,
       "errors": 0
     }
   }
