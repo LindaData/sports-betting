@@ -1,5 +1,5 @@
 {
-  "dates_requested": "20261125-20261216",
+  "dates_requested": "20261126-20261217",
   "errors": [],
   "event_count": 82,
   "events": [
@@ -1482,8 +1482,8 @@
   ],
   "league": "College Football",
   "notes": [
-    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261125-20261216&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
+    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261126-20261217&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-02T07:11:33.817933Z",
+  "refreshed_at_utc": "2026-12-03T11:58:31.849247Z",
   "sport": "cfb"
 }
