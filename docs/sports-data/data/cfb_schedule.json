@@ -1,26 +1,8 @@
 {
-  "dates_requested": "20261126-20261217",
+  "dates_requested": "20261127-20261218",
   "errors": [],
-  "event_count": 82,
+  "event_count": 84,
   "events": [
-    {
-      "away_score": 27,
-      "away_team": "TCU Horned Frogs",
-      "away_team_id": "2628",
-      "city": "Lubbock",
-      "date_utc": "2026-11-27T01:00Z",
-      "game_id": "401856879",
-      "home_score": 48,
-      "home_team": "Texas Tech Red Raiders",
-      "home_team_id": "2641",
-      "league": "NCAA - Football",
-      "league_id": "college-football",
-      "season": "2026",
-      "sport": "cfb",
-      "status": "Final",
-      "status_code": "FT",
-      "venue": "Galaxy Stadium"
-    },
     {
       "away_score": 17,
       "away_team": "Mississippi State Bulldogs",
@@ -1478,12 +1460,66 @@
       "status": "Scheduled",
       "status_code": "pre",
       "venue": "Hiram Bithorn Stadium"
+    },
+    {
+      "away_score": null,
+      "away_team": "TBD",
+      "away_team_id": "-2",
+      "city": "Boca Raton",
+      "date_utc": "2026-12-18T16:00Z",
+      "game_id": "401874405",
+      "home_score": null,
+      "home_team": "TBD",
+      "home_team_id": "-1",
+      "league": "NCAA - Football",
+      "league_id": "college-football",
+      "season": "2026",
+      "sport": "cfb",
+      "status": "Scheduled",
+      "status_code": "pre",
+      "venue": "Flagler Credit Union Stadium"
+    },
+    {
+      "away_score": null,
+      "away_team": "TBD",
+      "away_team_id": "-2",
+      "city": "Tampa",
+      "date_utc": "2026-12-18T19:30Z",
+      "game_id": "401874406",
+      "home_score": null,
+      "home_team": "TBD",
+      "home_team_id": "-1",
+      "league": "NCAA - Football",
+      "league_id": "college-football",
+      "season": "2026",
+      "sport": "cfb",
+      "status": "Scheduled",
+      "status_code": "pre",
+      "venue": "Raymond James Stadium"
+    },
+    {
+      "away_score": null,
+      "away_team": "TBD",
+      "away_team_id": "-2",
+      "city": null,
+      "date_utc": "2026-12-19T01:00Z",
+      "game_id": "401874295",
+      "home_score": null,
+      "home_team": "TBD",
+      "home_team_id": "-1",
+      "league": "NCAA - Football",
+      "league_id": "college-football",
+      "season": "2026",
+      "sport": "cfb",
+      "status": "Scheduled",
+      "status_code": "pre",
+      "venue": null
     }
   ],
   "league": "College Football",
   "notes": [
-    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261126-20261217&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
+    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261127-20261218&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-03T11:58:31.849247Z",
+  "refreshed_at_utc": "2026-12-04T18:17:15.683368Z",
   "sport": "cfb"
 }

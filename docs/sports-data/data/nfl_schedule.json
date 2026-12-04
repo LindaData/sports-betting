@@ -1,62 +1,8 @@
 {
-  "dates_requested": "20261126-20261217",
+  "dates_requested": "20261127-20261218",
   "errors": [],
-  "event_count": 45,
+  "event_count": 42,
   "events": [
-    {
-      "away_score": 39,
-      "away_team": "Chicago Bears",
-      "away_team_id": "3",
-      "city": "Detroit",
-      "date_utc": "2026-11-26T18:00Z",
-      "game_id": "401873081",
-      "home_score": 35,
-      "home_team": "Detroit Lions",
-      "home_team_id": "8",
-      "league": "National Football League",
-      "league_id": "nfl",
-      "season": "2026",
-      "sport": "nfl",
-      "status": "Final",
-      "status_code": "FT",
-      "venue": "Ford Field"
-    },
-    {
-      "away_score": 39,
-      "away_team": "Philadelphia Eagles",
-      "away_team_id": "21",
-      "city": "Arlington",
-      "date_utc": "2026-11-26T21:30Z",
-      "game_id": "401873080",
-      "home_score": 38,
-      "home_team": "Dallas Cowboys",
-      "home_team_id": "6",
-      "league": "National Football League",
-      "league_id": "nfl",
-      "season": "2026",
-      "sport": "nfl",
-      "status": "Final",
-      "status_code": "FT",
-      "venue": "AT&T Stadium"
-    },
-    {
-      "away_score": 10,
-      "away_team": "Kansas City Chiefs",
-      "away_team_id": "12",
-      "city": "Orchard Park",
-      "date_utc": "2026-11-27T01:20Z",
-      "game_id": "401873082",
-      "home_score": 13,
-      "home_team": "Buffalo Bills",
-      "home_team_id": "2",
-      "league": "National Football League",
-      "league_id": "nfl",
-      "season": "2026",
-      "sport": "nfl",
-      "status": "Final",
-      "status_code": "FT",
-      "venue": "Highmark Stadium"
-    },
     {
       "away_score": 5,
       "away_team": "Denver Broncos",
@@ -274,21 +220,21 @@
       "venue": "Raymond James Stadium"
     },
     {
-      "away_score": null,
+      "away_score": 17,
       "away_team": "Kansas City Chiefs",
       "away_team_id": "12",
       "city": "Inglewood",
       "date_utc": "2026-12-04T01:15Z",
       "game_id": "401873096",
-      "home_score": null,
+      "home_score": 10,
       "home_team": "Los Angeles Rams",
       "home_team_id": "14",
       "league": "National Football League",
       "league_id": "nfl",
       "season": "2026",
       "sport": "nfl",
-      "status": "Scheduled",
-      "status_code": "pre",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "SoFi Stadium"
     },
     {
@@ -816,8 +762,8 @@
   ],
   "league": "NFL",
   "notes": [
-    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261126-20261217&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
+    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261127-20261218&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-03T11:58:31.849247Z",
+  "refreshed_at_utc": "2026-12-04T18:17:15.683368Z",
   "sport": "nfl"
 }
