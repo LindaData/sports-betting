@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-04T03:43:52.484446Z",
+  "refreshed_at_utc": "2026-12-04T13:49:31.662062Z",
   "dates_requested": [
     "20261203",
     "20261204",
@@ -237,24 +237,24 @@
       "date_utc": "2026-12-04T03:00Z",
       "name": "Dallas Stars at Seattle Kraken",
       "short_name": "DAL @ SEA",
-      "status": "In Progress",
-      "status_short": "2:40 - 1st",
-      "state": "in",
-      "period": 1,
-      "clock": "2:40",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 3,
+      "clock": "0:00",
       "home_team": "Seattle Kraken",
       "away_team": "Dallas Stars",
-      "home_score": "1",
-      "away_score": "1",
-      "home_record": "12-11-2",
-      "away_record": "17-8-2",
+      "home_score": "4",
+      "away_score": "3",
+      "home_record": "13-11-2",
+      "away_record": "17-9-2",
       "venue": "Climate Pledge Arena",
       "broadcasts": [
         "Disney+",
         "ESPN+",
         "Hulu"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401892852"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401892852/stars-kraken"
     },
     {
       "sport": "nhl",
@@ -262,17 +262,17 @@
       "date_utc": "2026-12-04T03:00Z",
       "name": "Utah Mammoth at Vegas Golden Knights",
       "short_name": "UTA @ VGK",
-      "status": "In Progress",
-      "status_short": "1:45 - 1st",
-      "state": "in",
-      "period": 1,
-      "clock": "1:45",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 3,
+      "clock": "0:00",
       "home_team": "Vegas Golden Knights",
       "away_team": "Utah Mammoth",
-      "home_score": "2",
+      "home_score": "6",
       "away_score": "1",
-      "home_record": "16-7-6",
-      "away_record": "16-11-3",
+      "home_record": "17-7-6",
+      "away_record": "16-12-3",
       "venue": "T-Mobile Arena",
       "broadcasts": [
         "ESPN+",
@@ -280,7 +280,7 @@
         "Mammoth+",
         "Scripps Sports"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401892853"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401892853/mammoth-golden-knights"
     },
     {
       "sport": "nhl",
@@ -288,24 +288,24 @@
       "date_utc": "2026-12-04T03:00Z",
       "name": "Minnesota Wild at Los Angeles Kings",
       "short_name": "MIN @ LA",
-      "status": "In Progress",
-      "status_short": "3:09 - 1st",
-      "state": "in",
-      "period": 1,
-      "clock": "3:09",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 3,
+      "clock": "0:00",
       "home_team": "Los Angeles Kings",
       "away_team": "Minnesota Wild",
-      "home_score": "0",
-      "away_score": "1",
-      "home_record": "11-12-2",
-      "away_record": "19-5-6",
+      "home_score": "3",
+      "away_score": "5",
+      "home_record": "11-13-2",
+      "away_record": "20-5-6",
       "venue": "crypto.com Arena",
       "broadcasts": [
         "ESPN+",
         "MINNHL",
         "ABTV"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401892854"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401892854/wild-kings"
     },
     {
       "sport": "nhl",
@@ -398,7 +398,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "12-15-2",
-      "away_record": "12-11-2",
+      "away_record": "13-11-2",
       "venue": "Honda Center",
       "broadcasts": [
         "ESPN+",
@@ -618,7 +618,7 @@
       "away_team": "Winnipeg Jets",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "16-7-6",
+      "home_record": "17-7-6",
       "away_record": "14-11-5",
       "venue": "T-Mobile Arena",
       "broadcasts": [
@@ -642,7 +642,7 @@
       "away_team": "Philadelphia Flyers",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "19-5-6",
+      "home_record": "20-5-6",
       "away_record": "10-15-6",
       "venue": "Grand Casino Arena",
       "broadcasts": [
@@ -667,8 +667,8 @@
       "away_team": "Utah Mammoth",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "11-12-2",
-      "away_record": "16-11-3",
+      "home_record": "11-13-2",
+      "away_record": "16-12-3",
       "venue": "crypto.com Arena",
       "broadcasts": [
         "ESPN+",
@@ -694,7 +694,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "6-22-2",
-      "away_record": "17-8-2",
+      "away_record": "17-9-2",
       "venue": "Rogers Arena",
       "broadcasts": [
         "ESPN+",
