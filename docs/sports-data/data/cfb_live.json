@@ -1,12 +1,12 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-03T02:47:47.050814Z",
+  "refreshed_at_utc": "2026-12-04T03:43:52.484446Z",
   "dates_requested": [
-    "20261202",
     "20261203",
-    "20261204"
+    "20261204",
+    "20261205"
   ],
-  "event_count": 5,
+  "event_count": 10,
   "events": [
     {
       "sport": "cfb",
@@ -122,6 +122,121 @@
         "Fox"
       ],
       "link": "https://www.espn.com/college-football/game/_/gameId/401874049/n-dakota-st-new-mexico"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401858318",
+      "date_utc": "2026-12-05T17:00Z",
+      "name": "Wake Forest Demon Deacons at Miami Hurricanes",
+      "short_name": "WAKE VS MIA",
+      "status": "Scheduled",
+      "status_short": "12/5 - 12:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Miami Hurricanes",
+      "away_team": "Wake Forest Demon Deacons",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "11-1",
+      "away_record": "11-1",
+      "venue": "Bank of America Stadium",
+      "broadcasts": [
+        "ABC"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401869536",
+      "date_utc": "2026-12-05T17:00Z",
+      "name": "Toledo Rockets at Buffalo Bulls",
+      "short_name": "TOL VS BUFF",
+      "status": "Scheduled",
+      "status_short": "12/5 - 12:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Buffalo Bulls",
+      "away_team": "Toledo Rockets",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "9-3",
+      "away_record": "10-2",
+      "venue": "Ford Field",
+      "broadcasts": [
+        "ESPN"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869536/toledo-buffalo"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401869545",
+      "date_utc": "2026-12-05T21:00Z",
+      "name": "Texas Longhorns at Georgia Bulldogs",
+      "short_name": "TEX VS UGA",
+      "status": "Scheduled",
+      "status_short": "12/5 - 4:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Georgia Bulldogs",
+      "away_team": "Texas Longhorns",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "11-1",
+      "away_record": "10-2",
+      "venue": "Mercedes-Benz Stadium",
+      "broadcasts": [
+        "ABC"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401869534",
+      "date_utc": "2026-12-06T01:00Z",
+      "name": "UCLA Bruins at Indiana Hoosiers",
+      "short_name": "UCLA VS IU",
+      "status": "Scheduled",
+      "status_short": "12/5 - 8:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Indiana Hoosiers",
+      "away_team": "UCLA Bruins",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "10-2",
+      "away_record": "10-2",
+      "venue": "Lucas Oil Stadium",
+      "broadcasts": [
+        "Fox"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869534/ucla-indiana"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401869532",
+      "date_utc": "2026-12-06T01:00Z",
+      "name": "North Texas Mean Green at UTSA Roadrunners",
+      "short_name": "UNT @ UTSA",
+      "status": "Scheduled",
+      "status_short": "12/5 - 8:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "UTSA Roadrunners",
+      "away_team": "North Texas Mean Green",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "10-2",
+      "away_record": "8-4",
+      "venue": "Alamodome",
+      "broadcasts": [
+        "ABC"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869532/north-texas-utsa"
     }
   ],
   "errors": []
