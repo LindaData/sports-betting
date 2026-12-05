@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-05T03:12:52.754435Z",
+  "refreshed_at_utc": "2026-12-05T12:20:40.731299Z",
   "dates_requested": [
     "20261204",
     "20261205",
@@ -37,22 +37,22 @@
       "date_utc": "2026-12-05T00:00Z",
       "name": "Louisiana Tech Bulldogs at Georgia Southern Eagles",
       "short_name": "LT @ GASO",
-      "status": "In Progress",
-      "status_short": "7:22 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "7:22",
+      "clock": "0:00",
       "home_team": "Georgia Southern Eagles",
       "away_team": "Louisiana Tech Bulldogs",
       "home_score": "41",
       "away_score": "17",
-      "home_record": "8-4",
-      "away_record": "9-3",
+      "home_record": "9-4",
+      "away_record": "9-4",
       "venue": "Allen E. Paulson Stadium",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401869546"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869546/louisiana-tech-ga-southern"
     },
     {
       "sport": "cfb",
@@ -60,22 +60,22 @@
       "date_utc": "2026-12-05T01:00Z",
       "name": "Texas Tech Red Raiders at Utah Utes",
       "short_name": "TTU VS UTAH",
-      "status": "Halftime",
-      "status_short": "Halftime",
-      "state": "in",
-      "period": 2,
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
       "clock": "0:00",
       "home_team": "Utah Utes",
       "away_team": "Texas Tech Red Raiders",
-      "home_score": "14",
-      "away_score": "20",
-      "home_record": "12-0",
-      "away_record": "11-1",
+      "home_score": "34",
+      "away_score": "33",
+      "home_record": "13-0",
+      "away_record": "11-2",
       "venue": "AT&T Stadium",
       "broadcasts": [
         "ABC"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401869533"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah"
     },
     {
       "sport": "cfb",
@@ -83,22 +83,22 @@
       "date_utc": "2026-12-05T01:00Z",
       "name": "San Diego State Aztecs at Boise State Broncos",
       "short_name": "SDSU @ BOIS",
-      "status": "In Progress",
-      "status_short": "6:52 - 3rd",
-      "state": "in",
-      "period": 3,
-      "clock": "6:52",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "0:00",
       "home_team": "Boise State Broncos",
       "away_team": "San Diego State Aztecs",
-      "home_score": "21",
-      "away_score": "3",
-      "home_record": "10-2",
-      "away_record": "6-6",
+      "home_score": "28",
+      "away_score": "17",
+      "home_record": "11-2",
+      "away_record": "6-7",
       "venue": "Albertsons Stadium",
       "broadcasts": [
         "CBS"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401869542"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869542/san-diego-st-boise-st"
     },
     {
       "sport": "cfb",
@@ -106,22 +106,22 @@
       "date_utc": "2026-12-05T02:00Z",
       "name": "North Dakota State Bison at New Mexico Lobos",
       "short_name": "NDSU @ UNM",
-      "status": "In Progress",
-      "status_short": "13:51 - 2nd",
-      "state": "in",
-      "period": 2,
-      "clock": "13:51",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "0:00",
       "home_team": "New Mexico Lobos",
       "away_team": "North Dakota State Bison",
-      "home_score": "2",
-      "away_score": "3",
-      "home_record": "10-2",
-      "away_record": "10-2",
+      "home_score": "30",
+      "away_score": "27",
+      "home_record": "11-2",
+      "away_record": "10-3",
       "venue": "University Stadium (NM)",
       "broadcasts": [
         "Fox"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401874049"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874049/n-dakota-st-new-mexico"
     },
     {
       "sport": "cfb",

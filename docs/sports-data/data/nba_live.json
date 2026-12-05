@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-05T03:12:52.754435Z",
+  "refreshed_at_utc": "2026-12-05T12:20:40.731299Z",
   "dates_requested": [
     "20261204",
     "20261205",
@@ -37,23 +37,23 @@
       "date_utc": "2026-12-05T02:30Z",
       "name": "San Antonio Spurs at Dallas Mavericks",
       "short_name": "SA @ DAL",
-      "status": "In Progress",
-      "status_short": "4.7 - 1st",
-      "state": "in",
-      "period": 1,
-      "clock": "4.7",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "0.0",
       "home_team": "Dallas Mavericks",
       "away_team": "San Antonio Spurs",
-      "home_score": "30",
-      "away_score": "32",
-      "home_record": "12-9",
-      "away_record": "18-5",
+      "home_score": "122",
+      "away_score": "129",
+      "home_record": "12-10",
+      "away_record": "19-5",
       "venue": "American Airlines Center",
       "broadcasts": [
         "Prime Video",
         "DAZN SAS"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401909451"
+      "link": "https://www.espn.com/nba/game/_/gameId/401909451/spurs-mavericks"
     },
     {
       "sport": "nba",
