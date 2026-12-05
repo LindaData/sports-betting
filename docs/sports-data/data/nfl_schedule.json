@@ -1,26 +1,8 @@
 {
-  "dates_requested": "20261127-20261218",
+  "dates_requested": "20261128-20261219",
   "errors": [],
-  "event_count": 42,
+  "event_count": 43,
   "events": [
-    {
-      "away_score": 5,
-      "away_team": "Denver Broncos",
-      "away_team_id": "7",
-      "city": "Pittsburgh",
-      "date_utc": "2026-11-27T20:00Z",
-      "game_id": "401873083",
-      "home_score": 27,
-      "home_team": "Pittsburgh Steelers",
-      "home_team_id": "23",
-      "league": "National Football League",
-      "league_id": "nfl",
-      "season": "2026",
-      "sport": "nfl",
-      "status": "Final",
-      "status_code": "FT",
-      "venue": "Acrisure Stadium"
-    },
     {
       "away_score": 9,
       "away_team": "New Orleans Saints",
@@ -758,12 +740,48 @@
       "status": "Scheduled",
       "status_code": "pre",
       "venue": "SoFi Stadium"
+    },
+    {
+      "away_score": null,
+      "away_team": "Seattle Seahawks",
+      "away_team_id": "26",
+      "city": "Philadelphia",
+      "date_utc": "2026-12-19T22:00Z",
+      "game_id": "401873125",
+      "home_score": null,
+      "home_team": "Philadelphia Eagles",
+      "home_team_id": "21",
+      "league": "National Football League",
+      "league_id": "nfl",
+      "season": "2026",
+      "sport": "nfl",
+      "status": "Scheduled",
+      "status_code": "pre",
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "away_score": null,
+      "away_team": "Chicago Bears",
+      "away_team_id": "3",
+      "city": "Orchard Park",
+      "date_utc": "2026-12-20T01:20Z",
+      "game_id": "401873126",
+      "home_score": null,
+      "home_team": "Buffalo Bills",
+      "home_team_id": "2",
+      "league": "National Football League",
+      "league_id": "nfl",
+      "season": "2026",
+      "sport": "nfl",
+      "status": "Scheduled",
+      "status_code": "pre",
+      "venue": "Highmark Stadium"
     }
   ],
   "league": "NFL",
   "notes": [
-    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261127-20261218&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
+    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261128-20261219&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-04T18:17:15.683368Z",
+  "refreshed_at_utc": "2026-12-05T18:21:38.439118Z",
   "sport": "nfl"
 }

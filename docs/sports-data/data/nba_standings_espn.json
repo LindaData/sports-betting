@@ -1,6 +1,6 @@
 {
   "league": "NBA",
-  "refreshed_at_utc": "2026-12-04T18:17:15.683368Z",
+  "refreshed_at_utc": "2026-12-05T18:21:38.439118Z",
   "sport": "nba",
   "standings": [
     {
@@ -124,16 +124,16 @@
       "wins": 12
     },
     {
-      "form": "L2",
+      "form": "W1",
       "group": "Eastern Conference",
       "losses": 8,
-      "percentage": 0.61904764,
-      "played": 21,
+      "percentage": 0.6363636,
+      "played": 22,
       "position": 11,
       "sport": "nba",
       "team": "Atlanta Hawks",
       "team_id": "1",
-      "wins": 13
+      "wins": 14
     },
     {
       "form": "W2",
@@ -172,11 +172,11 @@
       "wins": 14
     },
     {
-      "form": "W2",
+      "form": "L1",
       "group": "Eastern Conference",
-      "losses": 5,
-      "percentage": 0.7826087,
-      "played": 23,
+      "losses": 6,
+      "percentage": 0.75,
+      "played": 24,
       "position": 15,
       "sport": "nba",
       "team": "Philadelphia 76ers",
@@ -280,11 +280,11 @@
       "wins": 11
     },
     {
-      "form": "L2",
+      "form": "L3",
       "group": "Western Conference",
-      "losses": 9,
-      "percentage": 0.5714286,
-      "played": 21,
+      "losses": 10,
+      "percentage": 0.54545456,
+      "played": 22,
       "position": 9,
       "sport": "nba",
       "team": "Dallas Mavericks",
@@ -352,16 +352,16 @@
       "wins": 17
     },
     {
-      "form": "W1",
+      "form": "W2",
       "group": "Western Conference",
       "losses": 5,
-      "percentage": 0.7826087,
-      "played": 23,
+      "percentage": 0.7916667,
+      "played": 24,
       "position": 15,
       "sport": "nba",
       "team": "San Antonio Spurs",
       "team_id": "24",
-      "wins": 18
+      "wins": 19
     }
   ],
   "standings_rows": 30

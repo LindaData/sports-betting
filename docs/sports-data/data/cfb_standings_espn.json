@@ -1,6 +1,6 @@
 {
   "league": "College Football",
-  "refreshed_at_utc": "2026-12-04T18:17:15.683368Z",
+  "refreshed_at_utc": "2026-12-05T18:21:38.439118Z",
   "sport": "cfb",
   "standings": [
     {
@@ -376,7 +376,7 @@
       "wins": 3
     },
     {
-      "form": "W12",
+      "form": "W13",
       "group": "Big 12 Conference",
       "losses": null,
       "percentage": 1.0,
@@ -385,10 +385,10 @@
       "sport": "cfb",
       "team": "Utah Utes",
       "team_id": "254",
-      "wins": 12
+      "wins": 13
     },
     {
-      "form": "W5",
+      "form": "L1",
       "group": "Big 12 Conference",
       "losses": null,
       "percentage": 0.8888889,
@@ -419,8 +419,8 @@
       "played": null,
       "position": 4,
       "sport": "cfb",
-      "team": "Houston Cougars",
-      "team_id": "248",
+      "team": "Arizona Wildcats",
+      "team_id": "12",
       "wins": 9
     },
     {
@@ -431,8 +431,8 @@
       "played": null,
       "position": 5,
       "sport": "cfb",
-      "team": "Arizona Wildcats",
-      "team_id": "12",
+      "team": "Houston Cougars",
+      "team_id": "248",
       "wins": 9
     },
     {
@@ -448,39 +448,27 @@
       "wins": 8
     },
     {
-      "form": "L3",
+      "form": "L2",
       "group": "Big 12 Conference",
       "losses": null,
       "percentage": 0.44444445,
       "played": null,
       "position": 7,
       "sport": "cfb",
-      "team": "Baylor Bears",
-      "team_id": "239",
+      "team": "Arizona State Sun Devils",
+      "team_id": "9",
       "wins": 6
     },
     {
-      "form": "L2",
+      "form": "L3",
       "group": "Big 12 Conference",
       "losses": null,
       "percentage": 0.44444445,
       "played": null,
       "position": 8,
       "sport": "cfb",
-      "team": "Arizona State Sun Devils",
-      "team_id": "9",
-      "wins": 6
-    },
-    {
-      "form": "L1",
-      "group": "Big 12 Conference",
-      "losses": null,
-      "percentage": 0.44444445,
-      "played": null,
-      "position": 9,
-      "sport": "cfb",
-      "team": "UCF Knights",
-      "team_id": "2116",
+      "team": "Baylor Bears",
+      "team_id": "239",
       "wins": 6
     },
     {
@@ -489,10 +477,22 @@
       "losses": null,
       "percentage": 0.44444445,
       "played": null,
-      "position": 10,
+      "position": 9,
       "sport": "cfb",
       "team": "Iowa State Cyclones",
       "team_id": "66",
+      "wins": 6
+    },
+    {
+      "form": "L1",
+      "group": "Big 12 Conference",
+      "losses": null,
+      "percentage": 0.44444445,
+      "played": null,
+      "position": 10,
+      "sport": "cfb",
+      "team": "UCF Knights",
+      "team_id": "2116",
       "wins": 6
     },
     {
@@ -784,7 +784,7 @@
       "wins": 3
     },
     {
-      "form": "W11",
+      "form": "L1",
       "group": "Conference USA",
       "losses": null,
       "percentage": 1.0,
@@ -796,7 +796,7 @@
       "wins": 11
     },
     {
-      "form": "W2",
+      "form": "W3",
       "group": "Conference USA",
       "losses": null,
       "percentage": 0.875,
@@ -805,7 +805,7 @@
       "sport": "cfb",
       "team": "Jacksonville State Gamecocks",
       "team_id": "55",
-      "wins": 9
+      "wins": 10
     },
     {
       "form": "W2",
@@ -1084,7 +1084,7 @@
       "wins": 2
     },
     {
-      "form": "W2",
+      "form": "W3",
       "group": "Mountain West Conference",
       "losses": null,
       "percentage": 0.875,
@@ -1093,10 +1093,10 @@
       "sport": "cfb",
       "team": "New Mexico Lobos",
       "team_id": "167",
-      "wins": 10
+      "wins": 11
     },
     {
-      "form": "W4",
+      "form": "L1",
       "group": "Mountain West Conference",
       "losses": null,
       "percentage": 0.75,
@@ -1204,7 +1204,7 @@
       "wins": 1
     },
     {
-      "form": "W1",
+      "form": "W2",
       "group": "Pac-12 Conference",
       "losses": null,
       "percentage": 0.85714287,
@@ -1213,7 +1213,7 @@
       "sport": "cfb",
       "team": "Boise State Broncos",
       "team_id": "68",
-      "wins": 10
+      "wins": 11
     },
     {
       "form": "L1",
@@ -1243,24 +1243,24 @@
       "form": "L1",
       "group": "Pac-12 Conference",
       "losses": null,
-      "percentage": 0.71428573,
+      "percentage": 0.42857143,
       "played": null,
       "position": 4,
       "sport": "cfb",
-      "team": "San Diego State Aztecs",
-      "team_id": "21",
+      "team": "Fresno State Bulldogs",
+      "team_id": "278",
       "wins": 6
     },
     {
-      "form": "L1",
+      "form": "L2",
       "group": "Pac-12 Conference",
       "losses": null,
-      "percentage": 0.42857143,
+      "percentage": 0.71428573,
       "played": null,
       "position": 5,
       "sport": "cfb",
-      "team": "Fresno State Bulldogs",
-      "team_id": "278",
+      "team": "San Diego State Aztecs",
+      "team_id": "21",
       "wins": 6
     },
     {
@@ -1504,7 +1504,7 @@
       "wins": 9
     },
     {
-      "form": "W6",
+      "form": "W7",
       "group": "Sun Belt Conference - Sun Belt - East",
       "losses": null,
       "percentage": 0.875,
@@ -1513,7 +1513,7 @@
       "sport": "cfb",
       "team": "Georgia Southern Eagles",
       "team_id": "290",
-      "wins": 8
+      "wins": 9
     },
     {
       "form": "L1",
@@ -1576,27 +1576,27 @@
       "wins": 3
     },
     {
-      "form": "L1",
-      "group": "Sun Belt Conference - Sun Belt - West",
-      "losses": null,
-      "percentage": 0.875,
-      "played": null,
-      "position": 1,
-      "sport": "cfb",
-      "team": "Louisiana Tech Bulldogs",
-      "team_id": "2348",
-      "wins": 9
-    },
-    {
       "form": "W4",
       "group": "Sun Belt Conference - Sun Belt - West",
       "losses": null,
       "percentage": 0.75,
       "played": null,
-      "position": 2,
+      "position": 1,
       "sport": "cfb",
       "team": "Louisiana Ragin' Cajuns",
       "team_id": "309",
+      "wins": 9
+    },
+    {
+      "form": "L2",
+      "group": "Sun Belt Conference - Sun Belt - West",
+      "losses": null,
+      "percentage": 0.875,
+      "played": null,
+      "position": 2,
+      "sport": "cfb",
+      "team": "Louisiana Tech Bulldogs",
+      "team_id": "2348",
       "wins": 9
     },
     {
