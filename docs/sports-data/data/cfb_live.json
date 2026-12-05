@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-05T12:20:40.731299Z",
+  "refreshed_at_utc": "2026-12-05T20:44:40.501153Z",
   "dates_requested": [
     "20261204",
     "20261205",
@@ -125,49 +125,49 @@
     },
     {
       "sport": "cfb",
-      "event_id": "401858318",
-      "date_utc": "2026-12-05T17:00Z",
-      "name": "Wake Forest Demon Deacons at Miami Hurricanes",
-      "short_name": "WAKE VS MIA",
-      "status": "Scheduled",
-      "status_short": "12/5 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
-      "home_team": "Miami Hurricanes",
-      "away_team": "Wake Forest Demon Deacons",
-      "home_score": "0",
-      "away_score": "0",
-      "home_record": "11-1",
-      "away_record": "11-1",
-      "venue": "Bank of America Stadium",
-      "broadcasts": [
-        "ABC"
-      ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami"
-    },
-    {
-      "sport": "cfb",
       "event_id": "401869536",
       "date_utc": "2026-12-05T17:00Z",
       "name": "Toledo Rockets at Buffalo Bulls",
       "short_name": "TOL VS BUFF",
-      "status": "Scheduled",
-      "status_short": "12/5 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "1:46 - 4th",
+      "state": "in",
+      "period": 4,
+      "clock": "1:46",
       "home_team": "Buffalo Bulls",
       "away_team": "Toledo Rockets",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "16",
+      "away_score": "17",
       "home_record": "9-3",
       "away_record": "10-2",
       "venue": "Ford Field",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401869536/toledo-buffalo"
+      "link": "https://www.espn.com/college-football/game?gameId=401869536"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401858318",
+      "date_utc": "2026-12-05T17:00Z",
+      "name": "Wake Forest Demon Deacons at Miami Hurricanes",
+      "short_name": "WAKE VS MIA",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "0:00",
+      "home_team": "Miami Hurricanes",
+      "away_team": "Wake Forest Demon Deacons",
+      "home_score": "31",
+      "away_score": "34",
+      "home_record": "11-2",
+      "away_record": "12-1",
+      "venue": "Bank of America Stadium",
+      "broadcasts": [
+        "ABC"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami"
     },
     {
       "sport": "cfb",
