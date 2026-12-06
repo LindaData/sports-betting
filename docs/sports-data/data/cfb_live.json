@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-06T01:57:57.596155Z",
+  "refreshed_at_utc": "2026-12-06T09:54:04.363276Z",
   "dates_requested": [
     "20261205",
     "20261206",
@@ -83,22 +83,22 @@
       "date_utc": "2026-12-06T01:00Z",
       "name": "UCLA Bruins at Indiana Hoosiers",
       "short_name": "UCLA VS IU",
-      "status": "In Progress",
-      "status_short": "15:00 - 2nd",
-      "state": "in",
-      "period": 2,
-      "clock": "15:00",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "0:00",
       "home_team": "Indiana Hoosiers",
       "away_team": "UCLA Bruins",
-      "home_score": "3",
-      "away_score": "7",
-      "home_record": "10-2",
-      "away_record": "10-2",
+      "home_score": "31",
+      "away_score": "21",
+      "home_record": "11-2",
+      "away_record": "10-3",
       "venue": "Lucas Oil Stadium",
       "broadcasts": [
         "Fox"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401869534"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869534/ucla-indiana"
     },
     {
       "sport": "cfb",
@@ -106,22 +106,22 @@
       "date_utc": "2026-12-06T01:00Z",
       "name": "North Texas Mean Green at UTSA Roadrunners",
       "short_name": "UNT @ UTSA",
-      "status": "In Progress",
-      "status_short": "12:34 - 2nd",
-      "state": "in",
-      "period": 2,
-      "clock": "12:34",
+      "status": "Final",
+      "status_short": "Final/OT",
+      "state": "post",
+      "period": 5,
+      "clock": "0:00",
       "home_team": "UTSA Roadrunners",
       "away_team": "North Texas Mean Green",
-      "home_score": "7",
-      "away_score": "7",
-      "home_record": "10-2",
-      "away_record": "8-4",
+      "home_score": "39",
+      "away_score": "38",
+      "home_record": "11-2",
+      "away_record": "8-5",
       "venue": "Alamodome",
       "broadcasts": [
         "ABC"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401869532"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869532/north-texas-utsa"
     }
   ],
   "errors": []
