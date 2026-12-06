@@ -1,6 +1,6 @@
 {
   "league": "NBA",
-  "refreshed_at_utc": "2026-12-05T18:21:38.439118Z",
+  "refreshed_at_utc": "2026-12-06T18:09:21.055825Z",
   "sport": "nba",
   "standings": [
     {
@@ -136,15 +136,15 @@
       "wins": 14
     },
     {
-      "form": "W2",
+      "form": "L1",
       "group": "Eastern Conference",
       "losses": 8,
       "percentage": 0.6363636,
       "played": 22,
       "position": 12,
       "sport": "nba",
-      "team": "Boston Celtics",
-      "team_id": "2",
+      "team": "Detroit Pistons",
+      "team_id": "8",
       "wins": 14
     },
     {
@@ -160,16 +160,16 @@
       "wins": 14
     },
     {
-      "form": "W2",
+      "form": "W3",
       "group": "Eastern Conference",
-      "losses": 7,
-      "percentage": 0.6666667,
-      "played": 21,
+      "losses": 8,
+      "percentage": 0.65217394,
+      "played": 23,
       "position": 14,
       "sport": "nba",
-      "team": "Detroit Pistons",
-      "team_id": "8",
-      "wins": 14
+      "team": "Boston Celtics",
+      "team_id": "2",
+      "wins": 15
     },
     {
       "form": "L1",
@@ -292,28 +292,28 @@
       "wins": 12
     },
     {
-      "form": "L3",
+      "form": "L1",
       "group": "Western Conference",
       "losses": 8,
       "percentage": 0.65217394,
       "played": 23,
       "position": 10,
       "sport": "nba",
-      "team": "Memphis Grizzlies",
-      "team_id": "29",
+      "team": "Portland Trail Blazers",
+      "team_id": "22",
       "wins": 15
     },
     {
       "form": "W1",
       "group": "Western Conference",
-      "losses": 7,
-      "percentage": 0.6818182,
-      "played": 22,
+      "losses": 8,
+      "percentage": 0.6666667,
+      "played": 24,
       "position": 11,
       "sport": "nba",
-      "team": "Portland Trail Blazers",
-      "team_id": "22",
-      "wins": 15
+      "team": "Memphis Grizzlies",
+      "team_id": "29",
+      "wins": 16
     },
     {
       "form": "W3",
