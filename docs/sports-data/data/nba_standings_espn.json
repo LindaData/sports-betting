@@ -1,14 +1,14 @@
 {
   "league": "NBA",
-  "refreshed_at_utc": "2026-12-06T18:09:21.055825Z",
+  "refreshed_at_utc": "2026-12-07T23:12:33.802267Z",
   "sport": "nba",
   "standings": [
     {
-      "form": "W3",
+      "form": "L1",
       "group": "Eastern Conference",
-      "losses": 18,
-      "percentage": 0.2173913,
-      "played": 23,
+      "losses": 19,
+      "percentage": 0.20833333,
+      "played": 24,
       "position": 1,
       "sport": "nba",
       "team": "Milwaukee Bucks",
@@ -40,16 +40,16 @@
       "wins": 6
     },
     {
-      "form": "L4",
+      "form": "W1",
       "group": "Eastern Conference",
       "losses": 15,
-      "percentage": 0.3181818,
-      "played": 22,
+      "percentage": 0.3478261,
+      "played": 23,
       "position": 4,
       "sport": "nba",
       "team": "Washington Wizards",
       "team_id": "27",
-      "wins": 7
+      "wins": 8
     },
     {
       "form": "W2",
@@ -88,11 +88,11 @@
       "wins": 8
     },
     {
-      "form": "W1",
+      "form": "L1",
       "group": "Eastern Conference",
-      "losses": 12,
-      "percentage": 0.45454547,
-      "played": 22,
+      "losses": 13,
+      "percentage": 0.4347826,
+      "played": 23,
       "position": 8,
       "sport": "nba",
       "team": "Cleveland Cavaliers",
@@ -100,23 +100,23 @@
       "wins": 10
     },
     {
-      "form": "W3",
+      "form": "W4",
       "group": "Eastern Conference",
       "losses": 10,
-      "percentage": 0.5,
-      "played": 20,
+      "percentage": 0.52380955,
+      "played": 21,
       "position": 9,
       "sport": "nba",
       "team": "Orlando Magic",
       "team_id": "19",
-      "wins": 10
+      "wins": 11
     },
     {
-      "form": "L4",
+      "form": "L5",
       "group": "Eastern Conference",
-      "losses": 10,
-      "percentage": 0.54545456,
-      "played": 22,
+      "losses": 11,
+      "percentage": 0.5217391,
+      "played": 23,
       "position": 10,
       "sport": "nba",
       "team": "New York Knicks",
@@ -184,11 +184,11 @@
       "wins": 18
     },
     {
-      "form": "L5",
+      "form": "L6",
       "group": "Western Conference",
-      "losses": 19,
-      "percentage": 0.0952381,
-      "played": 21,
+      "losses": 20,
+      "percentage": 0.09090909,
+      "played": 22,
       "position": 1,
       "sport": "nba",
       "team": "Sacramento Kings",
@@ -196,23 +196,23 @@
       "wins": 2
     },
     {
-      "form": "L1",
+      "form": "W1",
       "group": "Western Conference",
       "losses": 18,
-      "percentage": 0.2173913,
-      "played": 23,
+      "percentage": 0.25,
+      "played": 24,
       "position": 2,
       "sport": "nba",
       "team": "Utah Jazz",
       "team_id": "26",
-      "wins": 5
+      "wins": 6
     },
     {
-      "form": "L1",
+      "form": "L2",
       "group": "Western Conference",
-      "losses": 16,
-      "percentage": 0.23809524,
-      "played": 21,
+      "losses": 17,
+      "percentage": 0.22727273,
+      "played": 22,
       "position": 3,
       "sport": "nba",
       "team": "LA Clippers",
@@ -232,11 +232,11 @@
       "wins": 7
     },
     {
-      "form": "W1",
+      "form": "L1",
       "group": "Western Conference",
-      "losses": 11,
-      "percentage": 0.47619048,
-      "played": 21,
+      "losses": 12,
+      "percentage": 0.45454547,
+      "played": 22,
       "position": 5,
       "sport": "nba",
       "team": "Phoenix Suns",
@@ -244,11 +244,11 @@
       "wins": 10
     },
     {
-      "form": "L1",
+      "form": "L2",
       "group": "Western Conference",
-      "losses": 11,
-      "percentage": 0.5,
-      "played": 22,
+      "losses": 12,
+      "percentage": 0.47826087,
+      "played": 23,
       "position": 6,
       "sport": "nba",
       "team": "Oklahoma City Thunder",
@@ -270,25 +270,25 @@
     {
       "form": "L3",
       "group": "Western Conference",
-      "losses": 9,
-      "percentage": 0.55,
-      "played": 20,
-      "position": 8,
-      "sport": "nba",
-      "team": "Denver Nuggets",
-      "team_id": "7",
-      "wins": 11
-    },
-    {
-      "form": "L3",
-      "group": "Western Conference",
       "losses": 10,
       "percentage": 0.54545456,
       "played": 22,
-      "position": 9,
+      "position": 8,
       "sport": "nba",
       "team": "Dallas Mavericks",
       "team_id": "6",
+      "wins": 12
+    },
+    {
+      "form": "W1",
+      "group": "Western Conference",
+      "losses": 9,
+      "percentage": 0.5714286,
+      "played": 21,
+      "position": 9,
+      "sport": "nba",
+      "team": "Denver Nuggets",
+      "team_id": "7",
       "wins": 12
     },
     {
@@ -316,40 +316,40 @@
       "wins": 16
     },
     {
-      "form": "W3",
+      "form": "W4",
       "group": "Western Conference",
       "losses": 6,
-      "percentage": 0.73913044,
-      "played": 23,
+      "percentage": 0.75,
+      "played": 24,
       "position": 12,
       "sport": "nba",
       "team": "Minnesota Timberwolves",
       "team_id": "16",
-      "wins": 17
+      "wins": 18
     },
     {
-      "form": "W5",
+      "form": "W6",
       "group": "Western Conference",
       "losses": 5,
-      "percentage": 0.77272725,
-      "played": 22,
+      "percentage": 0.7826087,
+      "played": 23,
       "position": 13,
       "sport": "nba",
       "team": "Houston Rockets",
       "team_id": "10",
-      "wins": 17
+      "wins": 18
     },
     {
-      "form": "W1",
+      "form": "W2",
       "group": "Western Conference",
       "losses": 5,
-      "percentage": 0.77272725,
-      "played": 22,
+      "percentage": 0.7826087,
+      "played": 23,
       "position": 14,
       "sport": "nba",
       "team": "Los Angeles Lakers",
       "team_id": "13",
-      "wins": 17
+      "wins": 18
     },
     {
       "form": "W2",
