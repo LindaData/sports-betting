@@ -1,6 +1,6 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-07T00:26:47.862927Z",
+  "refreshed_at_utc": "2026-12-07T08:43:53.151555Z",
   "dates_requested": [
     "20261206",
     "20261207",
@@ -221,22 +221,22 @@
       "date_utc": "2026-12-06T21:25Z",
       "name": "Carolina Panthers at Minnesota Vikings",
       "short_name": "CAR @ MIN",
-      "status": "In Progress",
-      "status_short": "2:09 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "2:09",
+      "clock": "0:00",
       "home_team": "Minnesota Vikings",
       "away_team": "Carolina Panthers",
       "home_score": "30",
       "away_score": "17",
-      "home_record": "8-3",
-      "away_record": "6-5",
+      "home_record": "9-3",
+      "away_record": "6-6",
       "venue": "U.S. Bank Stadium",
       "broadcasts": [
         "CBS"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873106"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873106/panthers-vikings"
     },
     {
       "sport": "nfl",
@@ -244,22 +244,22 @@
       "date_utc": "2026-12-06T21:25Z",
       "name": "Buffalo Bills at New England Patriots",
       "short_name": "BUF @ NE",
-      "status": "In Progress",
-      "status_short": "1:56 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "1:56",
+      "clock": "0:00",
       "home_team": "New England Patriots",
       "away_team": "Buffalo Bills",
       "home_score": "26",
       "away_score": "24",
-      "home_record": "6-5",
-      "away_record": "10-1",
+      "home_record": "7-5",
+      "away_record": "10-2",
       "venue": "Gillette Stadium",
       "broadcasts": [
         "CBS"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873105"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873105/bills-patriots"
     },
     {
       "sport": "nfl",
@@ -267,17 +267,17 @@
       "date_utc": "2026-12-07T01:20Z",
       "name": "Houston Texans at Pittsburgh Steelers",
       "short_name": "HOU @ PIT",
-      "status": "Scheduled",
-      "status_short": "12/6 - 8:20 PM EST",
-      "state": "pre",
-      "period": 0,
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
       "clock": "0:00",
       "home_team": "Pittsburgh Steelers",
       "away_team": "Houston Texans",
-      "home_score": "0",
-      "away_score": "0",
-      "home_record": "7-4",
-      "away_record": "5-6",
+      "home_score": "13",
+      "away_score": "10",
+      "home_record": "8-4",
+      "away_record": "5-7",
       "venue": "Acrisure Stadium",
       "broadcasts": [
         "NBC"
