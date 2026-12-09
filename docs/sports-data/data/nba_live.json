@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-09T04:26:07.987335Z",
+  "refreshed_at_utc": "2026-12-09T18:10:25.633450Z",
   "dates_requested": [
     "20261208",
     "20261209",
@@ -37,22 +37,22 @@
       "date_utc": "2026-12-09T02:30Z",
       "name": "San Antonio Spurs at Memphis Grizzlies",
       "short_name": "SA @ MEM",
-      "status": "In Progress",
-      "status_short": "6:55 - 3rd",
-      "state": "in",
-      "period": 3,
-      "clock": "6:55",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "0.0",
       "home_team": "Memphis Grizzlies",
       "away_team": "San Antonio Spurs",
-      "home_score": "58",
-      "away_score": "74",
-      "home_record": "16-8",
-      "away_record": "19-5",
+      "home_score": "91",
+      "away_score": "109",
+      "home_record": "16-9",
+      "away_record": "20-5",
       "venue": "FedExForum",
       "broadcasts": [
         "Prime Video"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401937080"
+      "link": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies"
     },
     {
       "sport": "nba",

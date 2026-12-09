@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-09T04:26:07.987335Z",
+  "refreshed_at_utc": "2026-12-09T18:10:25.633450Z",
   "dates_requested": [
     "20261208",
     "20261209",
@@ -232,17 +232,17 @@
       "date_utc": "2026-12-09T03:00Z",
       "name": "Seattle Kraken at San Jose Sharks",
       "short_name": "SEA @ SJ",
-      "status": "In Progress",
-      "status_short": "7:30 - 2nd",
-      "state": "in",
-      "period": 2,
-      "clock": "7:30",
+      "status": "Final",
+      "status_short": "Final/OT",
+      "state": "post",
+      "period": 4,
+      "clock": "0:00",
       "home_team": "San Jose Sharks",
       "away_team": "Seattle Kraken",
-      "home_score": "1",
-      "away_score": "3",
-      "home_record": "13-17-3",
-      "away_record": "14-12-2",
+      "home_score": "5",
+      "away_score": "4",
+      "home_record": "14-17-3",
+      "away_record": "14-12-3",
       "venue": "SAP Center at San Jose",
       "broadcasts": [
         "ESPN+",
@@ -250,7 +250,7 @@
         "KONG",
         "Prime Video (Local)"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401892890"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401892890/kraken-sharks"
     },
     {
       "sport": "nhl",
@@ -317,7 +317,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "12-13-2",
-      "away_record": "13-17-3",
+      "away_record": "14-17-3",
       "venue": "crypto.com Arena",
       "broadcasts": [
         "TNT",
@@ -586,7 +586,7 @@
       "away_team": "Washington Capitals",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "14-12-2",
+      "home_record": "14-12-3",
       "away_record": "15-13-0",
       "venue": "Climate Pledge Arena",
       "broadcasts": [
