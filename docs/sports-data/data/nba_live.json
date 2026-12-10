@@ -1,59 +1,13 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-09T18:10:25.633450Z",
+  "refreshed_at_utc": "2026-12-10T07:45:34.921442Z",
   "dates_requested": [
-    "20261208",
     "20261209",
-    "20261210"
+    "20261210",
+    "20261211"
   ],
-  "event_count": 15,
+  "event_count": 14,
   "events": [
-    {
-      "sport": "nba",
-      "event_id": "401937079",
-      "date_utc": "2026-12-09T00:00Z",
-      "name": "Boston Celtics at Atlanta Hawks",
-      "short_name": "BOS @ ATL",
-      "status": "Final",
-      "status_short": "Final",
-      "state": "post",
-      "period": 4,
-      "clock": "0.0",
-      "home_team": "Atlanta Hawks",
-      "away_team": "Boston Celtics",
-      "home_score": "97",
-      "away_score": "111",
-      "home_record": "14-9",
-      "away_record": "16-8",
-      "venue": "State Farm Arena",
-      "broadcasts": [
-        "Prime Video"
-      ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks"
-    },
-    {
-      "sport": "nba",
-      "event_id": "401937080",
-      "date_utc": "2026-12-09T02:30Z",
-      "name": "San Antonio Spurs at Memphis Grizzlies",
-      "short_name": "SA @ MEM",
-      "status": "Final",
-      "status_short": "Final",
-      "state": "post",
-      "period": 4,
-      "clock": "0.0",
-      "home_team": "Memphis Grizzlies",
-      "away_team": "San Antonio Spurs",
-      "home_score": "91",
-      "away_score": "109",
-      "home_record": "16-9",
-      "away_record": "20-5",
-      "venue": "FedExForum",
-      "broadcasts": [
-        "Prime Video"
-      ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies"
-    },
     {
       "sport": "nba",
       "event_id": "401937107",
@@ -357,6 +311,29 @@
         "ClipperVision"
       ],
       "link": "https://www.espn.com/nba/game/_/gameId/401937117/rockets-clippers"
+    },
+    {
+      "sport": "nba",
+      "event_id": "401909456",
+      "date_utc": "2026-12-12T01:00Z",
+      "name": "San Antonio Spurs at Boston Celtics",
+      "short_name": "SA VS BOS",
+      "status": "Scheduled",
+      "status_short": "12/11 - 8:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0.0",
+      "home_team": "Boston Celtics",
+      "away_team": "San Antonio Spurs",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "",
+      "away_record": "",
+      "venue": "Hinkle Fieldhouse",
+      "broadcasts": [
+        "Prime Video"
+      ],
+      "link": "https://www.espn.com/nba/game/_/gameId/401909456/spurs-celtics"
     }
   ],
   "errors": []
