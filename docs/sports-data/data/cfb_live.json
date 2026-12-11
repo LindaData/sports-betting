@@ -1,12 +1,36 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-10T07:45:34.921442Z",
+  "refreshed_at_utc": "2026-12-11T00:52:16.902213Z",
   "dates_requested": [
-    "20261209",
     "20261210",
-    "20261211"
+    "20261211",
+    "20261212"
   ],
-  "event_count": 0,
-  "events": [],
+  "event_count": 1,
+  "events": [
+    {
+      "sport": "cfb",
+      "event_id": "401862844",
+      "date_utc": "2026-12-12T20:00Z",
+      "name": "Navy Midshipmen at Army Black Knights",
+      "short_name": "NAVY VS ARMY",
+      "status": "Scheduled",
+      "status_short": "12/12 - 3:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Army Black Knights",
+      "away_team": "Navy Midshipmen",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "6-5",
+      "away_record": "5-6",
+      "venue": "MetLife Stadium",
+      "broadcasts": [
+        "CBS"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401862844/navy-army"
+    }
+  ],
   "errors": []
 }
