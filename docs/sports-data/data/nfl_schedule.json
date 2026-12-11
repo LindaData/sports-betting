@@ -1,26 +1,8 @@
 {
-  "dates_requested": "20261203-20261224",
+  "dates_requested": "20261204-20261225",
   "errors": [],
-  "event_count": 46,
+  "event_count": 48,
   "events": [
-    {
-      "away_score": 17,
-      "away_team": "Kansas City Chiefs",
-      "away_team_id": "12",
-      "city": "Inglewood",
-      "date_utc": "2026-12-04T01:15Z",
-      "game_id": "401873096",
-      "home_score": 10,
-      "home_team": "Los Angeles Rams",
-      "home_team_id": "14",
-      "league": "National Football League",
-      "league_id": "nfl",
-      "season": "2026",
-      "sport": "nfl",
-      "status": "Final",
-      "status_code": "FT",
-      "venue": "SoFi Stadium"
-    },
     {
       "away_score": 20,
       "away_team": "Detroit Lions",
@@ -256,21 +238,21 @@
       "venue": "Lumen Field"
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team": "Minnesota Vikings",
       "away_team_id": "16",
       "city": "Foxborough",
       "date_utc": "2026-12-11T01:15Z",
       "game_id": "401873109",
-      "home_score": null,
+      "home_score": 3,
       "home_team": "New England Patriots",
       "home_team_id": "17",
       "league": "National Football League",
       "league_id": "nfl",
       "season": "2026",
       "sport": "nfl",
-      "status": "Scheduled",
-      "status_code": "pre",
+      "status": "In Progress",
+      "status_code": "in",
       "venue": "Gillette Stadium"
     },
     {
@@ -830,12 +812,66 @@
       "status": "Scheduled",
       "status_code": "pre",
       "venue": "Lincoln Financial Field"
+    },
+    {
+      "away_score": null,
+      "away_team": "Green Bay Packers",
+      "away_team_id": "9",
+      "city": "Chicago",
+      "date_utc": "2026-12-25T18:00Z",
+      "game_id": "401873141",
+      "home_score": null,
+      "home_team": "Chicago Bears",
+      "home_team_id": "3",
+      "league": "National Football League",
+      "league_id": "nfl",
+      "season": "2026",
+      "sport": "nfl",
+      "status": "Scheduled",
+      "status_code": "pre",
+      "venue": "Soldier Field"
+    },
+    {
+      "away_score": null,
+      "away_team": "Buffalo Bills",
+      "away_team_id": "2",
+      "city": "Denver",
+      "date_utc": "2026-12-25T21:30Z",
+      "game_id": "401873142",
+      "home_score": null,
+      "home_team": "Denver Broncos",
+      "home_team_id": "7",
+      "league": "National Football League",
+      "league_id": "nfl",
+      "season": "2026",
+      "sport": "nfl",
+      "status": "Scheduled",
+      "status_code": "pre",
+      "venue": "Empower Field at Mile High"
+    },
+    {
+      "away_score": null,
+      "away_team": "Los Angeles Rams",
+      "away_team_id": "14",
+      "city": "Seattle",
+      "date_utc": "2026-12-26T01:15Z",
+      "game_id": "401873143",
+      "home_score": null,
+      "home_team": "Seattle Seahawks",
+      "home_team_id": "26",
+      "league": "National Football League",
+      "league_id": "nfl",
+      "season": "2026",
+      "sport": "nfl",
+      "status": "Scheduled",
+      "status_code": "pre",
+      "venue": "Lumen Field"
     }
   ],
   "league": "NFL",
   "notes": [
-    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261203-20261224&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
+    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261204-20261225&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-10T00:18:15.232928Z",
+  "refreshed_at_utc": "2026-12-11T02:50:12.543924Z",
   "sport": "nfl"
 }
