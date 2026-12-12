@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-12T07:59:04.650903Z",
+  "refreshed_at_utc": "2026-12-12T23:44:46.834686Z",
   "dates_requested": [
     "20261211",
     "20261212",
@@ -14,17 +14,17 @@
       "date_utc": "2026-12-12T20:00Z",
       "name": "Navy Midshipmen at Army Black Knights",
       "short_name": "NAVY VS ARMY",
-      "status": "Scheduled",
-      "status_short": "12/12 - 3:00 PM EST",
-      "state": "pre",
-      "period": 0,
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
       "clock": "0:00",
       "home_team": "Army Black Knights",
       "away_team": "Navy Midshipmen",
-      "home_score": "0",
-      "away_score": "0",
-      "home_record": "6-5",
-      "away_record": "5-6",
+      "home_score": "27",
+      "away_score": "24",
+      "home_record": "7-5",
+      "away_record": "5-7",
       "venue": "MetLife Stadium",
       "broadcasts": [
         "CBS"

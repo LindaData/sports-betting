@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-12T07:59:04.650903Z",
+  "refreshed_at_utc": "2026-12-12T23:44:46.834686Z",
   "dates_requested": [
     "20261211",
     "20261212",
@@ -37,15 +37,15 @@
       "date_utc": "2026-12-12T22:00Z",
       "name": "Milwaukee Bucks at Memphis Grizzlies",
       "short_name": "MIL @ MEM",
-      "status": "Scheduled",
-      "status_short": "12/12 - 5:00 PM EST",
-      "state": "pre",
-      "period": 0,
+      "status": "End of Period",
+      "status_short": "End of 3rd",
+      "state": "in",
+      "period": 3,
       "clock": "0.0",
       "home_team": "Memphis Grizzlies",
       "away_team": "Milwaukee Bucks",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "98",
+      "away_score": "80",
       "home_record": "16-9",
       "away_record": "5-20",
       "venue": "FedExForum",
@@ -54,7 +54,7 @@
         "MyMi",
         "Bucks App"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910090/bucks-grizzlies"
+      "link": "https://www.espn.com/nba/game?gameId=401910090"
     },
     {
       "sport": "nba",
