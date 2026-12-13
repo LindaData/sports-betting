@@ -1,14 +1,14 @@
 {
   "league": "NBA",
-  "refreshed_at_utc": "2026-12-12T02:46:37.348102Z",
+  "refreshed_at_utc": "2026-12-13T01:28:43.933197Z",
   "sport": "nba",
   "standings": [
     {
-      "form": "L2",
+      "form": "L3",
       "group": "Eastern Conference",
-      "losses": 20,
-      "percentage": 0.2,
-      "played": 25,
+      "losses": 21,
+      "percentage": 0.1923077,
+      "played": 26,
       "position": 1,
       "sport": "nba",
       "team": "Milwaukee Bucks",
@@ -304,16 +304,16 @@
       "wins": 15
     },
     {
-      "form": "L1",
+      "form": "W1",
       "group": "Western Conference",
       "losses": 9,
-      "percentage": 0.64,
-      "played": 25,
+      "percentage": 0.65384614,
+      "played": 26,
       "position": 11,
       "sport": "nba",
       "team": "Memphis Grizzlies",
       "team_id": "29",
-      "wins": 16
+      "wins": 17
     },
     {
       "form": "L1",

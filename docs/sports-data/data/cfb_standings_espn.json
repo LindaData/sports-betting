@@ -1,6 +1,6 @@
 {
   "league": "College Football",
-  "refreshed_at_utc": "2026-12-12T02:46:37.348102Z",
+  "refreshed_at_utc": "2026-12-13T01:28:43.933197Z",
   "sport": "cfb",
   "standings": [
     {
@@ -52,12 +52,24 @@
       "wins": 8
     },
     {
+      "form": "W2",
+      "group": "American Conference",
+      "losses": null,
+      "percentage": 0.6666667,
+      "played": null,
+      "position": 5,
+      "sport": "cfb",
+      "team": "Army Black Knights",
+      "team_id": "349",
+      "wins": 7
+    },
+    {
       "form": "L1",
       "group": "American Conference",
       "losses": null,
       "percentage": 0.625,
       "played": null,
-      "position": 5,
+      "position": 6,
       "sport": "cfb",
       "team": "East Carolina Pirates",
       "team_id": "151",
@@ -69,7 +81,7 @@
       "losses": null,
       "percentage": 0.5,
       "played": null,
-      "position": 6,
+      "position": 7,
       "sport": "cfb",
       "team": "Tulsa Golden Hurricane",
       "team_id": "202",
@@ -81,23 +93,11 @@
       "losses": null,
       "percentage": 0.375,
       "played": null,
-      "position": 7,
+      "position": 8,
       "sport": "cfb",
       "team": "South Florida Bulls",
       "team_id": "58",
       "wins": 7
-    },
-    {
-      "form": "W1",
-      "group": "American Conference",
-      "losses": null,
-      "percentage": 0.625,
-      "played": null,
-      "position": 8,
-      "sport": "cfb",
-      "team": "Army Black Knights",
-      "team_id": "349",
-      "wins": 6
     },
     {
       "form": "L1",
@@ -124,10 +124,10 @@
       "wins": 6
     },
     {
-      "form": "W3",
+      "form": "L1",
       "group": "American Conference",
       "losses": null,
-      "percentage": 0.5,
+      "percentage": 0.44444445,
       "played": null,
       "position": 11,
       "sport": "cfb",
