@@ -1,6 +1,6 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-14T02:15:28.363944Z",
+  "refreshed_at_utc": "2026-12-14T17:45:33.605182Z",
   "dates_requested": [
     "20261213",
     "20261214",
@@ -290,22 +290,22 @@
       "date_utc": "2026-12-14T01:20Z",
       "name": "Buffalo Bills at Green Bay Packers",
       "short_name": "BUF @ GB",
-      "status": "In Progress",
-      "status_short": "13:11 - 2nd",
-      "state": "in",
-      "period": 2,
-      "clock": "13:11",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "0:00",
       "home_team": "Green Bay Packers",
       "away_team": "Buffalo Bills",
-      "home_score": "10",
-      "away_score": "7",
-      "home_record": "7-5",
-      "away_record": "10-2",
+      "home_score": "37",
+      "away_score": "40",
+      "home_record": "7-6",
+      "away_record": "11-2",
       "venue": "Lambeau Field",
       "broadcasts": [
         "NBC"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873122"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers"
     },
     {
       "sport": "nfl",

@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-14T02:15:28.363944Z",
+  "refreshed_at_utc": "2026-12-14T17:45:33.605182Z",
   "dates_requested": [
     "20261213",
     "20261214",
@@ -105,23 +105,23 @@
       "date_utc": "2026-12-14T00:00Z",
       "name": "LA Clippers at San Antonio Spurs",
       "short_name": "LAC @ SA",
-      "status": "In Progress",
-      "status_short": "2:13 - 4th",
-      "state": "in",
-      "period": 4,
-      "clock": "2:13",
+      "status": "Final",
+      "status_short": "Final/OT",
+      "state": "post",
+      "period": 5,
+      "clock": "0.0",
       "home_team": "San Antonio Spurs",
       "away_team": "LA Clippers",
-      "home_score": "92",
-      "away_score": "94",
-      "home_record": "20-5",
-      "away_record": "5-18",
+      "home_score": "111",
+      "away_score": "106",
+      "home_record": "21-5",
+      "away_record": "5-19",
       "venue": "Frost Bank Center",
       "broadcasts": [
         "DAZN SAS",
         "ClipperVision"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910102"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910102/clippers-spurs"
     },
     {
       "sport": "nba",
@@ -129,23 +129,23 @@
       "date_utc": "2026-12-14T02:00Z",
       "name": "New Orleans Pelicans at Sacramento Kings",
       "short_name": "NO @ SAC",
-      "status": "In Progress",
-      "status_short": "9:46 - 1st",
-      "state": "in",
-      "period": 1,
-      "clock": "9:46",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "12:00",
       "home_team": "Sacramento Kings",
       "away_team": "New Orleans Pelicans",
-      "home_score": "10",
-      "away_score": "0",
-      "home_record": "3-20",
-      "away_record": "7-18",
+      "home_score": "110",
+      "away_score": "122",
+      "home_record": "3-21",
+      "away_record": "8-18",
       "venue": "Golden 1 Center",
       "broadcasts": [
         "GCSEN",
         "Pelicans.com"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910103"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910103/pelicans-kings"
     },
     {
       "sport": "nba",
@@ -393,7 +393,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "18-6",
-      "away_record": "7-18",
+      "away_record": "8-18",
       "venue": "crypto.com Arena",
       "broadcasts": [
         "NBA TV",
@@ -420,7 +420,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "10-15",
-      "away_record": "20-5",
+      "away_record": "21-5",
       "venue": "Rocket Arena",
       "broadcasts": [
         "NBC"
