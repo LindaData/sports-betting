@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-16T06:50:56.929659Z",
+  "refreshed_at_utc": "2026-12-16T17:40:35.543803Z",
   "dates_requested": [
     "20261215",
     "20261216",
@@ -37,22 +37,22 @@
       "date_utc": "2026-12-16T04:00Z",
       "name": "Denver Nuggets at Portland Trail Blazers",
       "short_name": "DEN @ POR",
-      "status": "In Progress",
-      "status_short": "1:29 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "1:29",
+      "clock": "12:00",
       "home_team": "Portland Trail Blazers",
       "away_team": "Denver Nuggets",
-      "home_score": "105",
-      "away_score": "118",
-      "home_record": "15-10",
-      "away_record": "13-10",
+      "home_score": "111",
+      "away_score": "120",
+      "home_record": "15-11",
+      "away_record": "14-10",
       "venue": "Moda Center",
       "broadcasts": [
         "NBC"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910116"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910116/nuggets-trail-blazers"
     },
     {
       "sport": "nba",
@@ -378,7 +378,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "10-15",
-      "away_record": "15-10",
+      "away_record": "15-11",
       "venue": "Gainbridge Fieldhouse",
       "broadcasts": [
         "BlazerVision"
@@ -425,7 +425,7 @@
       "away_team": "Atlanta Hawks",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "13-10",
+      "home_record": "14-10",
       "away_record": "15-10",
       "venue": "Ball Arena",
       "broadcasts": [],
