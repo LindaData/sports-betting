@@ -724,21 +724,21 @@
       "venue": "Rocket Arena"
     },
     {
-      "away_score": 12,
+      "away_score": 120,
       "away_team": "Denver Nuggets",
       "away_team_id": "7",
       "city": "Portland",
       "date_utc": "2026-12-16T04:00Z",
       "game_id": "401910116",
-      "home_score": 15,
+      "home_score": 111,
       "home_team": "Portland Trail Blazers",
       "home_team_id": "22",
       "league": "National Basketball Association",
       "league_id": "nba",
       "season": "2027",
       "sport": "nba",
-      "status": "In Progress",
-      "status_code": "in",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "Moda Center"
     },
     {
@@ -2798,6 +2798,6 @@
   "notes": [
     "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261209-20261230&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-16T04:30:13.198349Z",
+  "refreshed_at_utc": "2026-12-16T19:35:46.379704Z",
   "sport": "nba"
 }

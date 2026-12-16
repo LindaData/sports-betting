@@ -1,6 +1,6 @@
 {
   "league": "NHL",
-  "refreshed_at_utc": "2026-12-16T04:30:13.198349Z",
+  "refreshed_at_utc": "2026-12-16T19:35:46.379704Z",
   "sport": "nhl",
   "standings": [
     {
@@ -100,40 +100,40 @@
       "wins": 18
     },
     {
+      "form": "W1",
+      "group": "Eastern Conference",
+      "losses": 11,
+      "percentage": 0.45454545454545453,
+      "played": 33,
+      "position": 9,
+      "sport": "nhl",
+      "team": "New York Islanders",
+      "team_id": "12",
+      "wins": 15
+    },
+    {
       "form": "W3",
       "group": "Eastern Conference",
       "losses": 13,
       "percentage": 0.47058823529411764,
       "played": 34,
-      "position": 9,
+      "position": 10,
       "sport": "nhl",
       "team": "Buffalo Sabres",
       "team_id": "2",
       "wins": 16
     },
     {
-      "form": "L4",
-      "group": "Eastern Conference",
-      "losses": 11,
-      "percentage": 0.4375,
-      "played": 32,
-      "position": 10,
-      "sport": "nhl",
-      "team": "New York Islanders",
-      "team_id": "12",
-      "wins": 14
-    },
-    {
-      "form": "W4",
+      "form": "W5",
       "group": "Eastern Conference",
       "losses": 13,
-      "percentage": 0.5666666666666667,
-      "played": 30,
+      "percentage": 0.5806451612903226,
+      "played": 31,
       "position": 11,
       "sport": "nhl",
       "team": "Washington Capitals",
       "team_id": "23",
-      "wins": 17
+      "wins": 18
     },
     {
       "form": "W2",
@@ -244,11 +244,11 @@
       "wins": 20
     },
     {
-      "form": "W3",
+      "form": "L1",
       "group": "Western Conference",
-      "losses": 9,
-      "percentage": 0.6451612903225806,
-      "played": 31,
+      "losses": 10,
+      "percentage": 0.625,
+      "played": 32,
       "position": 5,
       "sport": "nhl",
       "team": "Dallas Stars",
@@ -258,26 +258,26 @@
     {
       "form": "L1",
       "group": "Western Conference",
-      "losses": 10,
-      "percentage": 0.5,
-      "played": 34,
-      "position": 6,
-      "sport": "nhl",
-      "team": "Nashville Predators",
-      "team_id": "27",
-      "wins": 17
-    },
-    {
-      "form": "W3",
-      "group": "Western Conference",
       "losses": 13,
-      "percentage": 0.5428571428571428,
-      "played": 35,
-      "position": 7,
+      "percentage": 0.5277777777777778,
+      "played": 36,
+      "position": 6,
       "sport": "nhl",
       "team": "Utah Mammoth",
       "team_id": "129764",
       "wins": 19
+    },
+    {
+      "form": "L1",
+      "group": "Western Conference",
+      "losses": 10,
+      "percentage": 0.5,
+      "played": 34,
+      "position": 7,
+      "sport": "nhl",
+      "team": "Nashville Predators",
+      "team_id": "27",
+      "wins": 17
     },
     {
       "form": "W1",

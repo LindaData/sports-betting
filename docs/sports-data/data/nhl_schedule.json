@@ -886,7 +886,7 @@
       "venue": "Grand Casino Arena"
     },
     {
-      "away_score": 2,
+      "away_score": 3,
       "away_team": "New York Islanders",
       "away_team_id": "12",
       "city": "Salt Lake City",
@@ -899,12 +899,12 @@
       "league_id": "nhl",
       "season": "2027",
       "sport": "nhl",
-      "status": "In Progress",
-      "status_code": "in",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "Delta Center"
     },
     {
-      "away_score": 2,
+      "away_score": 3,
       "away_team": "Washington Capitals",
       "away_team_id": "23",
       "city": "Dallas",
@@ -917,8 +917,8 @@
       "league_id": "nhl",
       "season": "2027",
       "sport": "nhl",
-      "status": "End of Period",
-      "status_code": "in",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "American Airlines Center"
     },
     {
@@ -2636,6 +2636,6 @@
   "notes": [
     "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261209-20261230&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-16T04:30:13.198349Z",
+  "refreshed_at_utc": "2026-12-16T19:35:46.379704Z",
   "sport": "nhl"
 }

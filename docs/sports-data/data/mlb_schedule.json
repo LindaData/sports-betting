@@ -7,6 +7,6 @@
   "notes": [
     "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard?dates=20261209-20261230&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-16T04:30:13.198349Z",
+  "refreshed_at_utc": "2026-12-16T19:35:46.379704Z",
   "sport": "mlb"
 }

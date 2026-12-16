@@ -130,21 +130,21 @@
       "venue": "Cramton Bowl"
     },
     {
-      "away_score": 23,
+      "away_score": 35,
       "away_team": "Buffalo Bulls",
       "away_team_id": "2084",
       "city": "Frisco",
       "date_utc": "2026-12-16T02:00Z",
       "game_id": "401874404",
-      "home_score": 28,
+      "home_score": 44,
       "home_team": "North Texas Mean Green",
       "home_team_id": "249",
       "league": "NCAA - Football",
       "league_id": "college-football",
       "season": "2026",
       "sport": "cfb",
-      "status": "In Progress",
-      "status_code": "in",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "Ford Center At The Star"
     },
     {
@@ -746,6 +746,6 @@
   "notes": [
     "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261209-20261230&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-16T04:30:13.198349Z",
+  "refreshed_at_utc": "2026-12-16T19:35:46.379704Z",
   "sport": "cfb"
 }
