@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-17T03:55:43.794161Z",
+  "refreshed_at_utc": "2026-12-17T10:42:35.643793Z",
   "dates_requested": [
     "20261216",
     "20261217",
@@ -272,23 +272,23 @@
       "date_utc": "2026-12-17T01:30Z",
       "name": "Milwaukee Bucks at Houston Rockets",
       "short_name": "MIL @ HOU",
-      "status": "In Progress",
-      "status_short": "1:54 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "1:54",
+      "clock": "12:00",
       "home_team": "Houston Rockets",
       "away_team": "Milwaukee Bucks",
-      "home_score": "113",
-      "away_score": "97",
-      "home_record": "19-7",
-      "away_record": "5-22",
+      "home_score": "122",
+      "away_score": "111",
+      "home_record": "20-7",
+      "away_record": "5-23",
       "venue": "Toyota Center (Houston)",
       "broadcasts": [
         "MyMi",
         "Bucks App"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910128"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910128/bucks-rockets"
     },
     {
       "sport": "nba",
@@ -296,17 +296,17 @@
       "date_utc": "2026-12-17T02:47Z",
       "name": "Los Angeles Lakers at Minnesota Timberwolves",
       "short_name": "LAL @ MIN",
-      "status": "Halftime",
-      "status_short": "Halftime",
-      "state": "in",
-      "period": 2,
-      "clock": "0.0",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "12:00",
       "home_team": "Minnesota Timberwolves",
       "away_team": "Los Angeles Lakers",
-      "home_score": "57",
-      "away_score": "67",
-      "home_record": "20-7",
-      "away_record": "19-6",
+      "home_score": "118",
+      "away_score": "121",
+      "home_record": "20-8",
+      "away_record": "20-6",
       "venue": "Target Center",
       "broadcasts": [
         "ESPN",
@@ -314,7 +314,7 @@
         "Spectrum Sports Net +",
         "DAZN MIN"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910129"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves"
     },
     {
       "sport": "nba",
@@ -562,7 +562,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "19-9",
-      "away_record": "19-7",
+      "away_record": "20-7",
       "venue": "FedExForum",
       "broadcasts": [
         "DAZN MEM"
@@ -584,7 +584,7 @@
       "away_team": "Phoenix Suns",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "5-22",
+      "home_record": "5-23",
       "away_record": "12-14",
       "venue": "Fiserv Forum",
       "broadcasts": [
@@ -610,8 +610,8 @@
       "away_team": "Los Angeles Lakers",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "20-7",
-      "away_record": "19-6",
+      "home_record": "20-8",
+      "away_record": "20-6",
       "venue": "Target Center",
       "broadcasts": [
         "Spectrum Sports Net",
