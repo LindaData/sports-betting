@@ -1,6 +1,6 @@
 {
   "league": "College Football",
-  "refreshed_at_utc": "2026-12-16T19:35:46.379704Z",
+  "refreshed_at_utc": "2026-12-17T15:59:47.750702Z",
   "sport": "cfb",
   "standings": [
     {
@@ -1240,7 +1240,7 @@
       "wins": 7
     },
     {
-      "form": "L1",
+      "form": "W1",
       "group": "Pac-12 Conference",
       "losses": null,
       "percentage": 0.42857143,
@@ -1249,7 +1249,7 @@
       "sport": "cfb",
       "team": "Fresno State Bulldogs",
       "team_id": "278",
-      "wins": 6
+      "wins": 7
     },
     {
       "form": "L2",
@@ -1600,7 +1600,7 @@
       "wins": 9
     },
     {
-      "form": "W3",
+      "form": "L1",
       "group": "Sun Belt Conference - Sun Belt - West",
       "losses": null,
       "percentage": 0.625,
