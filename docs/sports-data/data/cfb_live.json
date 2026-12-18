@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-18T11:46:18.549864Z",
+  "refreshed_at_utc": "2026-12-18T17:06:35.734944Z",
   "dates_requested": [
     "20261217",
     "20261218",
@@ -14,22 +14,22 @@
       "date_utc": "2026-12-18T16:00Z",
       "name": "UConn Huskies at Florida Atlantic Owls",
       "short_name": "CONN @ FAU",
-      "status": "Scheduled",
-      "status_short": "12/18 - 11:00 AM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "9:16 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "9:16",
       "home_team": "Florida Atlantic Owls",
       "away_team": "UConn Huskies",
       "home_score": "0",
-      "away_score": "0",
+      "away_score": "14",
       "home_record": "8-4",
       "away_record": "7-5",
       "venue": "Flagler Credit Union Stadium",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874405/uconn-fau"
+      "link": "https://www.espn.com/college-football/game?gameId=401874405"
     },
     {
       "sport": "cfb",
