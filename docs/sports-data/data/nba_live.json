@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-18T17:06:35.734944Z",
+  "refreshed_at_utc": "2026-12-18T21:14:42.354732Z",
   "dates_requested": [
     "20261217",
     "20261218",
@@ -96,6 +96,7 @@
       "away_record": "14-12",
       "venue": "Spectrum Center",
       "broadcasts": [
+        "NBA League Pass",
         "KSBI",
         "Thunder App"
       ],
@@ -120,6 +121,7 @@
       "away_record": "15-12",
       "venue": "Capital One Arena",
       "broadcasts": [
+        "NBA League Pass",
         "MNMT"
       ],
       "link": "https://www.espn.com/nba/game/_/gameId/401910135/knicks-wizards"
@@ -166,6 +168,7 @@
       "away_record": "7-21",
       "venue": "TD Garden",
       "broadcasts": [
+        "NBA League Pass",
         "KJZZ-TV",
         "Jazz+"
       ],
@@ -190,6 +193,7 @@
       "away_record": "13-12",
       "venue": "Barclays Center",
       "broadcasts": [
+        "NBA League Pass",
         "DAZN (YES)"
       ],
       "link": "https://www.espn.com/nba/game/_/gameId/401910137/magic-nets"
@@ -212,7 +216,9 @@
       "home_record": "15-11",
       "away_record": "11-16",
       "venue": "Little Caesars Arena",
-      "broadcasts": [],
+      "broadcasts": [
+        "NBA League Pass"
+      ],
       "link": "https://www.espn.com/nba/game/_/gameId/401910138/cavaliers-pistons"
     },
     {
@@ -234,6 +240,7 @@
       "away_record": "5-20",
       "venue": "Kaseya Center",
       "broadcasts": [
+        "NBA League Pass",
         "ClipperVision"
       ],
       "link": "https://www.espn.com/nba/game/_/gameId/401910134/clippers-heat"
@@ -257,6 +264,7 @@
       "away_record": "20-7",
       "venue": "FedExForum",
       "broadcasts": [
+        "NBA League Pass",
         "DAZN MEM"
       ],
       "link": "https://www.espn.com/nba/game/_/gameId/401910140/rockets-grizzlies"
@@ -280,6 +288,7 @@
       "away_record": "12-14",
       "venue": "Fiserv Forum",
       "broadcasts": [
+        "NBA League Pass",
         "Suns Live",
         "Arizona's Family 3TV",
         "MyMi",
@@ -306,6 +315,7 @@
       "away_record": "20-6",
       "venue": "Target Center",
       "broadcasts": [
+        "NBA League Pass",
         "Spectrum Sports Net",
         "Spectrum Sports Net +"
       ],
@@ -330,6 +340,7 @@
       "away_record": "3-22",
       "venue": "Smoothie King Center",
       "broadcasts": [
+        "NBA League Pass",
         "GCSEN",
         "Pelicans.com"
       ],
@@ -354,6 +365,7 @@
       "away_record": "11-15",
       "venue": "Frost Bank Center",
       "broadcasts": [
+        "NBA League Pass",
         "DAZN SAS"
       ],
       "link": "https://www.espn.com/nba/game/_/gameId/401910144/bulls-spurs"
@@ -377,6 +389,7 @@
       "away_record": "16-11",
       "venue": "Spectrum Center",
       "broadcasts": [
+        "NBA League Pass",
         "KUNP 16",
         "BlazerVision"
       ],
@@ -400,7 +413,9 @@
       "home_record": "16-10",
       "away_record": "13-12",
       "venue": "State Farm Arena",
-      "broadcasts": [],
+      "broadcasts": [
+        "NBA League Pass"
+      ],
       "link": "https://www.espn.com/nba/game/_/gameId/401910146/magic-hawks"
     },
     {
@@ -422,6 +437,7 @@
       "away_record": "11-15",
       "venue": "American Airlines Center",
       "broadcasts": [
+        "NBA League Pass",
         "KFAA-TV",
         "MavsTV"
       ],
