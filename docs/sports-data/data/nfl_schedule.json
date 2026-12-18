@@ -1,26 +1,8 @@
 {
-  "dates_requested": "20261210-20261231",
+  "dates_requested": "20261211-20270101",
   "errors": [],
-  "event_count": 48,
+  "event_count": 47,
   "events": [
-    {
-      "away_score": 10,
-      "away_team": "Minnesota Vikings",
-      "away_team_id": "16",
-      "city": "Foxborough",
-      "date_utc": "2026-12-11T01:15Z",
-      "game_id": "401873109",
-      "home_score": 9,
-      "home_team": "New England Patriots",
-      "home_team_id": "17",
-      "league": "National Football League",
-      "league_id": "nfl",
-      "season": "2026",
-      "sport": "nfl",
-      "status": "Final",
-      "status_code": "FT",
-      "venue": "Gillette Stadium"
-    },
     {
       "away_score": 20,
       "away_team": "Kansas City Chiefs",
@@ -274,21 +256,21 @@
       "venue": "EverBank Stadium"
     },
     {
-      "away_score": null,
+      "away_score": 31,
       "away_team": "San Francisco 49ers",
       "away_team_id": "25",
       "city": "Inglewood",
       "date_utc": "2026-12-18T01:15Z",
       "game_id": "401873124",
-      "home_score": null,
+      "home_score": 21,
       "home_team": "Los Angeles Chargers",
       "home_team_id": "24",
       "league": "National Football League",
       "league_id": "nfl",
       "season": "2026",
       "sport": "nfl",
-      "status": "Scheduled",
-      "status_code": "pre",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "SoFi Stadium"
     },
     {
@@ -870,8 +852,8 @@
   ],
   "league": "NFL",
   "notes": [
-    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261210-20261231&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
+    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261211-20270101&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-17T15:59:47.750702Z",
+  "refreshed_at_utc": "2026-12-18T15:55:26.846618Z",
   "sport": "nfl"
 }

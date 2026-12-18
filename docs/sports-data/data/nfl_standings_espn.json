@@ -1,30 +1,30 @@
 {
   "league": "NFL",
-  "refreshed_at_utc": "2026-12-17T15:59:47.750702Z",
+  "refreshed_at_utc": "2026-12-18T15:55:26.846618Z",
   "sport": "nfl",
   "standings": [
-    {
-      "form": "W1",
-      "group": "American Football Conference",
-      "losses": 11,
-      "percentage": 0.15384616,
-      "played": 13,
-      "position": 1,
-      "sport": "nfl",
-      "team": "Los Angeles Chargers",
-      "team_id": "24",
-      "wins": 2
-    },
     {
       "form": "L1",
       "group": "American Football Conference",
       "losses": 11,
       "percentage": 0.15384616,
       "played": 13,
-      "position": 2,
+      "position": 1,
       "sport": "nfl",
       "team": "Tennessee Titans",
       "team_id": "10",
+      "wins": 2
+    },
+    {
+      "form": "L1",
+      "group": "American Football Conference",
+      "losses": 12,
+      "percentage": 0.14285715,
+      "played": 14,
+      "position": 2,
+      "sport": "nfl",
+      "team": "Los Angeles Chargers",
+      "team_id": "24",
       "wins": 2
     },
     {
@@ -196,16 +196,16 @@
       "wins": 4
     },
     {
-      "form": "W6",
+      "form": "W7",
       "group": "National Football Conference",
       "losses": 1,
-      "percentage": 0.9230769,
-      "played": 13,
+      "percentage": 0.9285714,
+      "played": 14,
       "position": 1,
       "sport": "nfl",
       "team": "San Francisco 49ers",
       "team_id": "25",
-      "wins": 12
+      "wins": 13
     },
     {
       "form": "W1",
