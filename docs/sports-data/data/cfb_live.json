@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-19T19:29:39.786346Z",
+  "refreshed_at_utc": "2026-12-19T22:27:29.897457Z",
   "dates_requested": [
     "20261218",
     "20261219",
@@ -83,23 +83,23 @@
       "date_utc": "2026-12-19T17:00Z",
       "name": "Iowa Hawkeyes at Tennessee Volunteers",
       "short_name": "IOWA @ TENN",
-      "status": "In Progress",
-      "status_short": "4:49 - 3rd",
-      "state": "in",
-      "period": 3,
-      "clock": "4:49",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "0:00",
       "home_team": "Tennessee Volunteers",
       "away_team": "Iowa Hawkeyes",
-      "home_score": "10",
-      "away_score": "16",
-      "home_record": "10-2",
-      "away_record": "10-2",
+      "home_score": "24",
+      "away_score": "25",
+      "home_record": "10-3",
+      "away_record": "11-2",
       "venue": "Neyland Stadium",
       "broadcasts": [
         "ABC",
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401874296"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tennessee"
     },
     {
       "sport": "cfb",
@@ -107,14 +107,14 @@
       "date_utc": "2026-12-19T20:30Z",
       "name": "Boise State Broncos at Texas Longhorns",
       "short_name": "BOIS @ TEX",
-      "status": "Scheduled",
-      "status_short": "12/19 - 3:30 PM EST",
-      "state": "pre",
-      "period": 0,
+      "status": "Halftime",
+      "status_short": "Halftime",
+      "state": "in",
+      "period": 2,
       "clock": "0:00",
       "home_team": "Texas Longhorns",
       "away_team": "Boise State Broncos",
-      "home_score": "0",
+      "home_score": "24",
       "away_score": "0",
       "home_record": "10-3",
       "away_record": "11-2",
@@ -122,7 +122,7 @@
       "broadcasts": [
         "TNT"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas"
+      "link": "https://www.espn.com/college-football/game?gameId=401874297"
     },
     {
       "sport": "cfb",
@@ -130,22 +130,22 @@
       "date_utc": "2026-12-19T21:00Z",
       "name": "South Dakota Coyotes at South Dakota State Jackrabbits",
       "short_name": "SDAK @ SDST",
-      "status": "Scheduled",
-      "status_short": "12/19 - 4:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "0:22 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "0:22",
       "home_team": "South Dakota State Jackrabbits",
       "away_team": "South Dakota Coyotes",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "28",
+      "away_score": "7",
       "home_record": "12-2",
       "away_record": "11-3",
       "venue": "Dana J. Dykhouse Stadium",
       "broadcasts": [
         "ABC"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401935634/south-dakota-s-dakota-st"
+      "link": "https://www.espn.com/college-football/game?gameId=401935634"
     },
     {
       "sport": "cfb",
