@@ -1,6 +1,6 @@
 {
   "league": "College Football",
-  "refreshed_at_utc": "2026-12-18T15:55:26.846618Z",
+  "refreshed_at_utc": "2026-12-19T15:07:40.503944Z",
   "sport": "cfb",
   "standings": [
     {
@@ -16,24 +16,12 @@
       "wins": 11
     },
     {
-      "form": "W2",
-      "group": "American Conference",
-      "losses": null,
-      "percentage": 0.625,
-      "played": null,
-      "position": 2,
-      "sport": "cfb",
-      "team": "Florida Atlantic Owls",
-      "team_id": "2226",
-      "wins": 8
-    },
-    {
       "form": "L2",
       "group": "American Conference",
       "losses": null,
       "percentage": 0.625,
       "played": null,
-      "position": 3,
+      "position": 2,
       "sport": "cfb",
       "team": "Memphis Tigers",
       "team_id": "235",
@@ -45,11 +33,23 @@
       "losses": null,
       "percentage": 0.75,
       "played": null,
-      "position": 4,
+      "position": 3,
       "sport": "cfb",
       "team": "North Texas Mean Green",
       "team_id": "249",
       "wins": 9
+    },
+    {
+      "form": "L1",
+      "group": "American Conference",
+      "losses": null,
+      "percentage": 0.625,
+      "played": null,
+      "position": 4,
+      "sport": "cfb",
+      "team": "Florida Atlantic Owls",
+      "team_id": "2226",
+      "wins": 8
     },
     {
       "form": "W1",
@@ -400,7 +400,7 @@
       "wins": 11
     },
     {
-      "form": "W3",
+      "form": "W4",
       "group": "Big 12 Conference",
       "losses": null,
       "percentage": 0.7777778,
@@ -409,7 +409,7 @@
       "sport": "cfb",
       "team": "BYU Cougars",
       "team_id": "252",
-      "wins": 10
+      "wins": 11
     },
     {
       "form": "W2",
@@ -496,7 +496,7 @@
       "wins": 6
     },
     {
-      "form": "L1",
+      "form": "L2",
       "group": "Big 12 Conference",
       "losses": null,
       "percentage": 0.33333334,
@@ -568,28 +568,28 @@
       "wins": 4
     },
     {
-      "form": "W2",
+      "form": "W5",
       "group": "Big Ten Conference",
       "losses": null,
       "percentage": 0.7777778,
       "played": null,
       "position": 1,
       "sport": "cfb",
-      "team": "Indiana Hoosiers",
-      "team_id": "84",
-      "wins": 11
+      "team": "Iowa Hawkeyes",
+      "team_id": "2294",
+      "wins": 10
     },
     {
-      "form": "W5",
+      "form": "L1",
       "group": "Big Ten Conference",
       "losses": null,
       "percentage": 0.7777778,
       "played": null,
       "position": 2,
       "sport": "cfb",
-      "team": "Iowa Hawkeyes",
-      "team_id": "2294",
-      "wins": 10
+      "team": "Indiana Hoosiers",
+      "team_id": "84",
+      "wins": 11
     },
     {
       "form": "L3",
@@ -916,7 +916,7 @@
       "wins": 11
     },
     {
-      "form": "W3",
+      "form": "W4",
       "group": "FBS Independents",
       "losses": null,
       "percentage": 0.0,
@@ -925,7 +925,7 @@
       "sport": "cfb",
       "team": "UConn Huskies",
       "team_id": "41",
-      "wins": 7
+      "wins": 8
     },
     {
       "form": "W7",
@@ -1336,7 +1336,7 @@
       "wins": 10
     },
     {
-      "form": "L1",
+      "form": "W1",
       "group": "Southeastern Conference",
       "losses": null,
       "percentage": 0.6666667,
@@ -1345,7 +1345,7 @@
       "sport": "cfb",
       "team": "Alabama Crimson Tide",
       "team_id": "333",
-      "wins": 9
+      "wins": 10
     },
     {
       "form": "W4",
