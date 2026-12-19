@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-19T00:45:10.185216Z",
+  "refreshed_at_utc": "2026-12-19T05:50:02.931772Z",
   "dates_requested": [
     "20261218",
     "20261219",
@@ -60,17 +60,17 @@
       "date_utc": "2026-12-19T01:00Z",
       "name": "Indiana Hoosiers at BYU Cougars",
       "short_name": "IU @ BYU",
-      "status": "Scheduled",
-      "status_short": "12/18 - 8:00 PM EST",
-      "state": "pre",
-      "period": 0,
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
       "clock": "0:00",
       "home_team": "BYU Cougars",
       "away_team": "Indiana Hoosiers",
-      "home_score": "0",
-      "away_score": "0",
-      "home_record": "10-2",
-      "away_record": "11-2",
+      "home_score": "31",
+      "away_score": "21",
+      "home_record": "11-2",
+      "away_record": "11-3",
       "venue": "LaVell Edwards Stadium",
       "broadcasts": [
         "ESPN"
