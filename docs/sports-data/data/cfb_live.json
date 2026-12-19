@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-19T15:57:54.344859Z",
+  "refreshed_at_utc": "2026-12-19T19:29:39.786346Z",
   "dates_requested": [
     "20261218",
     "20261219",
@@ -83,15 +83,15 @@
       "date_utc": "2026-12-19T17:00Z",
       "name": "Iowa Hawkeyes at Tennessee Volunteers",
       "short_name": "IOWA @ TENN",
-      "status": "Scheduled",
-      "status_short": "12/19 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "4:49 - 3rd",
+      "state": "in",
+      "period": 3,
+      "clock": "4:49",
       "home_team": "Tennessee Volunteers",
       "away_team": "Iowa Hawkeyes",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "10",
+      "away_score": "16",
       "home_record": "10-2",
       "away_record": "10-2",
       "venue": "Neyland Stadium",
@@ -99,7 +99,7 @@
         "ABC",
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tennessee"
+      "link": "https://www.espn.com/college-football/game?gameId=401874296"
     },
     {
       "sport": "cfb",

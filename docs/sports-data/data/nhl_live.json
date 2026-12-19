@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-19T15:57:54.344859Z",
+  "refreshed_at_utc": "2026-12-19T19:29:39.786346Z",
   "dates_requested": [
     "20261218",
     "20261219",
@@ -218,15 +218,15 @@
       "date_utc": "2026-12-19T17:00Z",
       "name": "Boston Bruins at New Jersey Devils",
       "short_name": "BOS @ NJ",
-      "status": "Scheduled",
-      "status_short": "12/19 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "6:21 - 3rd",
+      "state": "in",
+      "period": 3,
+      "clock": "6:21",
       "home_team": "New Jersey Devils",
       "away_team": "Boston Bruins",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "4",
+      "away_score": "1",
       "home_record": "26-9-0",
       "away_record": "19-14-1",
       "venue": "Prudential Center",
@@ -235,7 +235,7 @@
         "MSGSN",
         "NESN"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401892961/bruins-devils"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401892961"
     },
     {
       "sport": "nhl",
@@ -243,15 +243,15 @@
       "date_utc": "2026-12-19T18:00Z",
       "name": "Calgary Flames at Florida Panthers",
       "short_name": "CGY @ FLA",
-      "status": "Scheduled",
-      "status_short": "12/19 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "6:22 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "6:22",
       "home_team": "Florida Panthers",
       "away_team": "Calgary Flames",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "4",
+      "away_score": "1",
       "home_record": "20-10-5",
       "away_record": "14-18-4",
       "venue": "Amerant Bank Arena",
@@ -259,7 +259,7 @@
         "Scripps Sports",
         "NHL Net"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401892962/flames-panthers"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401892962"
     },
     {
       "sport": "nhl",
