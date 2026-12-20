@@ -1,6 +1,6 @@
 {
   "league": "College Football",
-  "refreshed_at_utc": "2026-12-19T15:07:40.503944Z",
+  "refreshed_at_utc": "2026-12-20T15:24:53.870981Z",
   "sport": "cfb",
   "standings": [
     {
@@ -184,7 +184,7 @@
       "wins": 12
     },
     {
-      "form": "L1",
+      "form": "W1",
       "group": "Atlantic Coast Conference",
       "losses": null,
       "percentage": 1.0,
@@ -193,7 +193,7 @@
       "sport": "cfb",
       "team": "Miami Hurricanes",
       "team_id": "2390",
-      "wins": 11
+      "wins": 12
     },
     {
       "form": "L1",
@@ -388,27 +388,27 @@
       "wins": 13
     },
     {
-      "form": "L1",
-      "group": "Big 12 Conference",
-      "losses": null,
-      "percentage": 0.8888889,
-      "played": null,
-      "position": 2,
-      "sport": "cfb",
-      "team": "Texas Tech Red Raiders",
-      "team_id": "2641",
-      "wins": 11
-    },
-    {
       "form": "W4",
       "group": "Big 12 Conference",
       "losses": null,
       "percentage": 0.7777778,
       "played": null,
-      "position": 3,
+      "position": 2,
       "sport": "cfb",
       "team": "BYU Cougars",
       "team_id": "252",
+      "wins": 11
+    },
+    {
+      "form": "L2",
+      "group": "Big 12 Conference",
+      "losses": null,
+      "percentage": 0.8888889,
+      "played": null,
+      "position": 3,
+      "sport": "cfb",
+      "team": "Texas Tech Red Raiders",
+      "team_id": "2641",
       "wins": 11
     },
     {
@@ -568,7 +568,7 @@
       "wins": 4
     },
     {
-      "form": "W5",
+      "form": "W6",
       "group": "Big Ten Conference",
       "losses": null,
       "percentage": 0.7777778,
@@ -577,7 +577,7 @@
       "sport": "cfb",
       "team": "Iowa Hawkeyes",
       "team_id": "2294",
-      "wins": 10
+      "wins": 11
     },
     {
       "form": "L1",
@@ -1204,7 +1204,7 @@
       "wins": 1
     },
     {
-      "form": "W2",
+      "form": "L1",
       "group": "Pac-12 Conference",
       "losses": null,
       "percentage": 0.85714287,
@@ -1312,16 +1312,16 @@
       "wins": 12
     },
     {
-      "form": "W4",
+      "form": "W1",
       "group": "Southeastern Conference",
       "losses": null,
       "percentage": 0.7777778,
       "played": null,
       "position": 2,
       "sport": "cfb",
-      "team": "Tennessee Volunteers",
-      "team_id": "2633",
-      "wins": 10
+      "team": "Texas Longhorns",
+      "team_id": "251",
+      "wins": 11
     },
     {
       "form": "L1",
@@ -1331,8 +1331,8 @@
       "played": null,
       "position": 3,
       "sport": "cfb",
-      "team": "Texas Longhorns",
-      "team_id": "251",
+      "team": "Tennessee Volunteers",
+      "team_id": "2633",
       "wins": 10
     },
     {
