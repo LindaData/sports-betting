@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-20T12:57:40.278799Z",
+  "refreshed_at_utc": "2026-12-20T17:35:59.231252Z",
   "dates_requested": [
     "20261219",
     "20261220",
@@ -233,26 +233,26 @@
       "sport": "nhl",
       "event_id": "401891811",
       "date_utc": "2026-12-20T13:00Z",
-      "name": "Chicago Blackhawks at Ottawa Senators",
-      "short_name": "CHI @ OTT",
-      "status": "Scheduled",
-      "status_short": "12/20 - 8:00 AM EST",
-      "state": "pre",
-      "period": 0,
+      "name": "Ottawa Senators at Chicago Blackhawks",
+      "short_name": "OTT @ CHI",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 3,
       "clock": "0:00",
-      "home_team": "Ottawa Senators",
-      "away_team": "Chicago Blackhawks",
-      "home_score": "0",
-      "away_score": "0",
-      "home_record": "22-10-5",
-      "away_record": "13-20-2",
+      "home_team": "Chicago Blackhawks",
+      "away_team": "Ottawa Senators",
+      "home_score": "2",
+      "away_score": "5",
+      "home_record": "13-21-2",
+      "away_record": "23-10-5",
       "venue": "PSD Bank Dome",
       "broadcasts": [
         "ESPN+",
         "NHL Net",
         "CHSN"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401891811/blackhawks-senators"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401891811/senators-blackhawks"
     },
     {
       "sport": "nhl",
