@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-20T17:35:59.231252Z",
+  "refreshed_at_utc": "2026-12-20T20:55:13.662788Z",
   "dates_requested": [
     "20261219",
     "20261220",
@@ -112,15 +112,15 @@
       "date_utc": "2026-12-20T20:00Z",
       "name": "Washington Wizards at Brooklyn Nets",
       "short_name": "WSH @ BKN",
-      "status": "Scheduled",
-      "status_short": "12/20 - 3:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "6:20 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "6:20",
       "home_team": "Brooklyn Nets",
       "away_team": "Washington Wizards",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "33",
+      "away_score": "43",
       "home_record": "9-18",
       "away_record": "10-18",
       "venue": "Barclays Center",
@@ -129,7 +129,7 @@
         "MNMT",
         "DAZN (YES)"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910149/wizards-nets"
+      "link": "https://www.espn.com/nba/game?gameId=401910149"
     },
     {
       "sport": "nba",
@@ -137,22 +137,22 @@
       "date_utc": "2026-12-20T20:30Z",
       "name": "Houston Rockets at Toronto Raptors",
       "short_name": "HOU @ TOR",
-      "status": "Scheduled",
-      "status_short": "12/20 - 3:30 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "5:33 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "5:33",
       "home_team": "Toronto Raptors",
       "away_team": "Houston Rockets",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "16",
+      "away_score": "16",
       "home_record": "11-16",
       "away_record": "21-7",
       "venue": "Scotiabank Arena",
       "broadcasts": [
         "NBA League Pass"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910150/rockets-raptors"
+      "link": "https://www.espn.com/nba/game?gameId=401910150"
     },
     {
       "sport": "nba",
