@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-20T01:16:10.563853Z",
+  "refreshed_at_utc": "2026-12-20T06:45:15.210773Z",
   "dates_requested": [
     "20261219",
     "20261220",
@@ -84,22 +84,22 @@
       "date_utc": "2026-12-20T00:30Z",
       "name": "Texas Tech Red Raiders at Miami Hurricanes",
       "short_name": "TTU @ MIA",
-      "status": "In Progress",
-      "status_short": "2:38 - 1st",
-      "state": "in",
-      "period": 1,
-      "clock": "2:38",
+      "status": "Final",
+      "status_short": "Final/2OT",
+      "state": "post",
+      "period": 6,
+      "clock": "0:00",
       "home_team": "Miami Hurricanes",
       "away_team": "Texas Tech Red Raiders",
-      "home_score": "0",
-      "away_score": "0",
-      "home_record": "11-2",
-      "away_record": "11-2",
+      "home_score": "35",
+      "away_score": "33",
+      "home_record": "12-2",
+      "away_record": "11-3",
       "venue": "Hard Rock Stadium",
       "broadcasts": [
         "TNT"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401874298"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874298/texas-tech-miami"
     },
     {
       "sport": "cfb",
@@ -107,22 +107,22 @@
       "date_utc": "2026-12-20T01:00Z",
       "name": "Stephen F. Austin Lumberjacks at Montana State Bobcats",
       "short_name": "SFA @ MTST",
-      "status": "In Progress",
-      "status_short": "12:53 - 1st",
-      "state": "in",
-      "period": 1,
-      "clock": "12:53",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "0:00",
       "home_team": "Montana State Bobcats",
       "away_team": "Stephen F. Austin Lumberjacks",
-      "home_score": "0",
-      "away_score": "0",
-      "home_record": "13-1",
-      "away_record": "13-1",
+      "home_score": "32",
+      "away_score": "20",
+      "home_record": "14-1",
+      "away_record": "13-2",
       "venue": "Bobcat Stadium (MT)",
       "broadcasts": [
         "ESPN2"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401935635"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401935635/sf-austin-montana-st"
     },
     {
       "sport": "cfb",
