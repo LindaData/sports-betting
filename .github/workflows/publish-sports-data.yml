@@ -2,17 +2,11 @@ name: Publish sports data
 
 run-name: Publish NBA and MLB data
 
+# Turned off: the API-Sports account is suspended. The NBA/MLB Sports Hub page
+# is now built from ESPN data by publish-multisport.yml. Manual runs still work
+# if API-Sports access comes back.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "25 9 * * *"
-  push:
-    branches:
-      - main
-    paths:
-      - "scripts/publish_sports_data.py"
-      - "scripts/publish_sports_data_free.py"
-      - ".github/workflows/publish-sports-data.yml"
 
 permissions:
   contents: write

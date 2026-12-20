@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - scripts/publish_multisport_espn.py
+      - scripts/build_sports_hub_espn.py
       - .github/workflows/publish-multisport.yml
 
 permissions:
@@ -32,6 +33,9 @@ jobs:
       - name: Publish multi-sport data from ESPN
         run: python scripts/publish_multisport_espn.py
 
+      - name: Build NBA/MLB Sports Hub page from ESPN data
+        run: python scripts/build_sports_hub_espn.py
+
       - name: Commit published Sports Hub files
         shell: bash
         run: |
@@ -47,7 +51,8 @@ jobs:
                   docs/sports-data/data/mlb_standings_espn.json \
                   docs/sports-data/data/nhl_standings_espn.json \
                   docs/sports-data/data/cfb_standings_espn.json \
-                  docs/sports-data/data/multisport_manifest.json
+                  docs/sports-data/data/multisport_manifest.json \
+                  docs/sports-data/index.html
           if git diff --cached --quiet; then
             echo "No multi-sport data changes."
             exit 0
