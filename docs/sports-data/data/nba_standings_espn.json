@@ -1,6 +1,6 @@
 {
   "league": "NBA",
-  "refreshed_at_utc": "2026-12-21T03:50:48.295661Z",
+  "refreshed_at_utc": "2026-12-21T19:22:47.828834Z",
   "sport": "nba",
   "standings": [
     {
@@ -64,24 +64,12 @@
       "wins": 12
     },
     {
-      "form": "L1",
-      "group": "Eastern Conference",
-      "losses": 16,
-      "percentage": 0.4074074,
-      "played": 27,
-      "position": 6,
-      "sport": "nba",
-      "team": "Indiana Pacers",
-      "team_id": "11",
-      "wins": 11
-    },
-    {
       "form": "W2",
       "group": "Eastern Conference",
       "losses": 16,
       "percentage": 0.42857143,
       "played": 28,
-      "position": 7,
+      "position": 6,
       "sport": "nba",
       "team": "Toronto Raptors",
       "team_id": "28",
@@ -93,10 +81,22 @@
       "losses": 16,
       "percentage": 0.42857143,
       "played": 28,
-      "position": 8,
+      "position": 7,
       "sport": "nba",
       "team": "Chicago Bulls",
       "team_id": "4",
+      "wins": 12
+    },
+    {
+      "form": "W1",
+      "group": "Eastern Conference",
+      "losses": 16,
+      "percentage": 0.42857143,
+      "played": 28,
+      "position": 8,
+      "sport": "nba",
+      "team": "Indiana Pacers",
+      "team_id": "11",
       "wins": 12
     },
     {
@@ -196,28 +196,28 @@
       "wins": 4
     },
     {
+      "form": "L7",
+      "group": "Western Conference",
+      "losses": 22,
+      "percentage": 0.18518518,
+      "played": 27,
+      "position": 2,
+      "sport": "nba",
+      "team": "LA Clippers",
+      "team_id": "12",
+      "wins": 5
+    },
+    {
       "form": "L5",
       "group": "Western Conference",
       "losses": 23,
       "percentage": 0.23333333,
       "played": 30,
-      "position": 2,
+      "position": 3,
       "sport": "nba",
       "team": "Utah Jazz",
       "team_id": "26",
       "wins": 7
-    },
-    {
-      "form": "L6",
-      "group": "Western Conference",
-      "losses": 21,
-      "percentage": 0.1923077,
-      "played": 26,
-      "position": 3,
-      "sport": "nba",
-      "team": "LA Clippers",
-      "team_id": "12",
-      "wins": 5
     },
     {
       "form": "L4",

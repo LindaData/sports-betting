@@ -976,21 +976,21 @@
       "venue": "Ball Arena"
     },
     {
-      "away_score": null,
+      "away_score": 0,
       "away_team": "Washington Capitals",
       "away_team_id": "23",
       "city": "Toronto",
       "date_utc": "2026-12-21T19:00Z",
       "game_id": "401892978",
-      "home_score": null,
+      "home_score": 0,
       "home_team": "Toronto Maple Leafs",
       "home_team_id": "21",
       "league": "National Hockey League",
       "league_id": "nhl",
       "season": "2027",
       "sport": "nhl",
-      "status": "Scheduled",
-      "status_code": "pre",
+      "status": "In Progress",
+      "status_code": "in",
       "venue": "Scotiabank Arena"
     },
     {
@@ -2708,6 +2708,6 @@
   "notes": [
     "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261214-20270104&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-21T03:50:48.295661Z",
+  "refreshed_at_utc": "2026-12-21T19:22:47.828834Z",
   "sport": "nhl"
 }

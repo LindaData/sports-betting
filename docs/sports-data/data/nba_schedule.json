@@ -976,21 +976,21 @@
       "venue": "Fiserv Forum"
     },
     {
-      "away_score": 45,
+      "away_score": 132,
       "away_team": "Indiana Pacers",
       "away_team_id": "11",
       "city": "Inglewood",
       "date_utc": "2026-12-21T03:00Z",
       "game_id": "401910158",
-      "home_score": 45,
+      "home_score": 124,
       "home_team": "LA Clippers",
       "home_team_id": "12",
       "league": "National Basketball Association",
       "league_id": "nba",
       "season": "2027",
       "sport": "nba",
-      "status": "In Progress",
-      "status_code": "in",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "Intuit Dome"
     },
     {
@@ -2996,6 +2996,6 @@
   "notes": [
     "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214-20270104&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-21T03:50:48.295661Z",
+  "refreshed_at_utc": "2026-12-21T19:22:47.828834Z",
   "sport": "nba"
 }

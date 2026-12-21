@@ -274,21 +274,21 @@
       "venue": "SoFi Stadium"
     },
     {
-      "away_score": 24,
+      "away_score": 27,
       "away_team": "Detroit Lions",
       "away_team_id": "8",
       "city": "Minneapolis",
       "date_utc": "2026-12-21T01:20Z",
       "game_id": "401873138",
-      "home_score": 17,
+      "home_score": 24,
       "home_team": "Minnesota Vikings",
       "home_team_id": "16",
       "league": "National Football League",
       "league_id": "nfl",
       "season": "2026",
       "sport": "nfl",
-      "status": "In Progress",
-      "status_code": "in",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "U.S. Bank Stadium"
     },
     {
@@ -890,6 +890,6 @@
   "notes": [
     "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261214-20270104&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-21T03:50:48.295661Z",
+  "refreshed_at_utc": "2026-12-21T19:22:47.828834Z",
   "sport": "nfl"
 }
