@@ -5,6 +5,8 @@ One-time setup, ~10 minutes:
 1. In [Supabase](https://supabase.com/dashboard) create a project (free tier)
    named e.g. `lindadata-sports`.
 2. SQL Editor → paste and run `schema.sql` from this directory.
+   Then add your sign-in email to the owner allowlist:
+   `insert into app_owners (email) values ('you@example.com');`
 3. Authentication → Providers → enable **Email** (magic link / OTP). Disable
    sign-ups after your first login (Auth → Settings → "Allow new users to
    sign up" off) — RLS already restricts data to the allowlisted email, this
@@ -15,7 +17,7 @@ One-time setup, ~10 minutes:
    - `VITE_SUPABASE_ANON_KEY`
 
 The anon key is safe to expose in the frontend — RLS means it grants nothing
-unless the signed-in email matches the allowlist in `schema.sql`.
+unless the signed-in email is in the `app_owners` table.
 
 Migrating the old ledger: the bankroll page's CSV export from the deployed
 game-stat-pulse app imports into `wagers` (the desk will grow an import
