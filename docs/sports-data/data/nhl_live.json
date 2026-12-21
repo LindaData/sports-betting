@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-21T14:24:02.628450Z",
+  "refreshed_at_utc": "2026-12-21T22:09:57.315701Z",
   "dates_requested": [
     "20261220",
     "20261221",
@@ -240,22 +240,21 @@
       "date_utc": "2026-12-21T19:00Z",
       "name": "Washington Capitals at Toronto Maple Leafs",
       "short_name": "WSH @ TOR",
-      "status": "Scheduled",
-      "status_short": "12/21 - 2:00 PM EST",
-      "state": "pre",
-      "period": 0,
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 3,
       "clock": "0:00",
       "home_team": "Toronto Maple Leafs",
       "away_team": "Washington Capitals",
       "home_score": "0",
-      "away_score": "0",
-      "home_record": "12-19-6",
-      "away_record": "18-15-0",
+      "away_score": "3",
+      "home_record": "12-20-6",
+      "away_record": "19-15-0",
       "venue": "Scotiabank Arena",
       "broadcasts": [
         "ESPN+",
-        "NHL Net",
-        "MNMT"
+        "NHL Net"
       ],
       "link": "https://www.espn.com/nhl/game/_/gameId/401892978/capitals-maple-leafs"
     },
@@ -498,7 +497,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "13-18-5",
-      "away_record": "12-19-6",
+      "away_record": "12-20-6",
       "venue": "Little Caesars Arena",
       "broadcasts": [
         "ESPN+",
