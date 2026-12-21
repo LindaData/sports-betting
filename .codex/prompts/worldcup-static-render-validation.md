@@ -2,7 +2,6 @@
 
 Repo: `LindaData/world-cup-2026-betting-model`
 Issue: `#8`
-Priority: secondary. HVAC project remains higher priority.
 
 ## Mission
 Validate and finish the static World Cup site readability cleanup that was merged in PR #7. Keep this project as a static Quarto/GitHub Pages report. Do not convert it into Shiny, Next.js, Streamlit, or a live API app.
@@ -232,7 +231,7 @@ Closes #8.
 - [ ] No secrets/raw data committed
 
 ## Notes
-HVAC remains the higher-priority project. This PR only validates the World Cup static report.
+This PR only validates the World Cup static report.
 ```
 
 ## Stop conditions

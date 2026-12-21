@@ -7,7 +7,6 @@ This repo is the LindaData World Cup 2026 forecasting project. It should stay pu
 ## Operating Priority
 
 - Project state: active research / public forecasting site.
-- Portfolio priority: secondary to HVAC Copilot and the universal review layer unless ChefHands explicitly reprioritizes it.
 - Delivery standard: mobile-first, prediction-first, concise, and understandable without reading the technical reports.
 
 ## Executive Routing

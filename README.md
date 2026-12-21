@@ -129,4 +129,4 @@ Local film-study tools are for private review of video files the owner has the r
 
 ## Current Priority
 
-Maintain this as a clean LindaData project hub while keeping the HVAC project as the broader current company priority unless the owner explicitly changes priority.
+Maintain this as a clean LindaData project hub.
