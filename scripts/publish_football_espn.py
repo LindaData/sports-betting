@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import json
 import os
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
@@ -36,6 +36,46 @@ def fetch_json(url: str) -> dict[str, Any]:
             return json.loads(response.read().decode("utf-8"))
     except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as exc:
         raise RuntimeError(f"Could not fetch {url}: {exc}") from exc
+
+
+# ESPN answers HTTP 400 to a whole-year range (dates=20260101-20261231), which
+# broke every scheduled run after Jul 13. Default to the 2026 tournament window
+# (Jun 11 to Jul 19) and fall back to one request per day if the range fails,
+# the same approach publish_multisport_espn.py uses.
+DEFAULT_DATES = f"{SEASON}0611-{SEASON}0719"
+
+
+def window_days(window: str) -> list[str]:
+    """Expand a YYYYMMDD-YYYYMMDD window (or a single YYYYMMDD day) into days."""
+    start_s, _, end_s = window.partition("-")
+    start = datetime.strptime(start_s, "%Y%m%d")
+    end = datetime.strptime(end_s or start_s, "%Y%m%d")
+    return [(start + timedelta(days=i)).strftime("%Y%m%d") for i in range((end - start).days + 1)]
+
+
+def fetch_scoreboard(window: str) -> dict[str, Any]:
+    """Fetch the scoreboard for the window, walking it a day at a time on failure."""
+    try:
+        return fetch_json(f"{SCOREBOARD_URL}?dates={window}&limit=1000")
+    except RuntimeError as range_exc:
+        events: list[dict[str, Any]] = []
+        seen: set[str] = set()
+        ok_days = 0
+        for day in window_days(window):
+            try:
+                payload = fetch_json(f"{SCOREBOARD_URL}?dates={day}&limit=100")
+            except RuntimeError:
+                continue
+            ok_days += 1
+            for event in payload.get("events") or []:
+                key = str(event.get("id"))
+                if key not in seen:
+                    seen.add(key)
+                    events.append(event)
+        if not ok_days:
+            raise RuntimeError(f"range request failed ({range_exc}) and every per-day request failed too")
+        print(f"Range request failed ({range_exc}); used {ok_days} per-day requests.")
+        return {"events": events}
 
 
 def normalize_fixture(event: dict[str, Any]) -> dict[str, Any]:
@@ -161,9 +201,9 @@ def write_json(path: Path, value: Any) -> None:
 def main() -> int:
     output = Path(os.environ.get("SPORTS_HUB_DATA_DIR", "docs/sports-data/data"))
     raw = Path(os.environ.get("FOOTBALL_ESPN_RAW_DIR", "data/raw/football_espn/latest"))
-    date_range = os.environ.get("FOOTBALL_ESPN_DATES", f"{SEASON}0101-{SEASON}1231")
+    date_range = os.environ.get("FOOTBALL_ESPN_DATES", DEFAULT_DATES)
 
-    scoreboard = fetch_json(f"{SCOREBOARD_URL}?dates={date_range}&limit=1000")
+    scoreboard = fetch_scoreboard(date_range)
     standings_payload = fetch_json(f"{STANDINGS_URL}?season={SEASON}")
 
     fixtures = [normalize_fixture(event) for event in scoreboard.get("events") or []]
