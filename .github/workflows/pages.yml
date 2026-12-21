@@ -4,6 +4,12 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+  # The data jobs commit with the workflow token, and those commits never
+  # trigger this push event, so the live site stopped updating after Sep 27.
+  # Redeploy once a day after the daily data jobs have usually finished
+  # (their scheduled runs tend to land between 12:30 and 19:30 UTC).
+  schedule:
+    - cron: "15 21 * * *"
 
 permissions:
   contents: read
