@@ -1,59 +1,13 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-20T20:55:13.662788Z",
+  "refreshed_at_utc": "2026-12-21T00:02:06.779333Z",
   "dates_requested": [
-    "20261219",
     "20261220",
-    "20261221"
+    "20261221",
+    "20261222"
   ],
-  "event_count": 15,
+  "event_count": 13,
   "events": [
-    {
-      "sport": "nfl",
-      "event_id": "401873125",
-      "date_utc": "2026-12-19T22:00Z",
-      "name": "Seattle Seahawks at Philadelphia Eagles",
-      "short_name": "SEA @ PHI",
-      "status": "Final",
-      "status_short": "Final",
-      "state": "post",
-      "period": 4,
-      "clock": "0:00",
-      "home_team": "Philadelphia Eagles",
-      "away_team": "Seattle Seahawks",
-      "home_score": "17",
-      "away_score": "25",
-      "home_record": "4-10",
-      "away_record": "9-5",
-      "venue": "Lincoln Financial Field",
-      "broadcasts": [
-        "Fox"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles"
-    },
-    {
-      "sport": "nfl",
-      "event_id": "401873126",
-      "date_utc": "2026-12-20T01:20Z",
-      "name": "Chicago Bears at Buffalo Bills",
-      "short_name": "CHI @ BUF",
-      "status": "Final",
-      "status_short": "Final",
-      "state": "post",
-      "period": 4,
-      "clock": "0:00",
-      "home_team": "Buffalo Bills",
-      "away_team": "Chicago Bears",
-      "home_score": "34",
-      "away_score": "28",
-      "home_record": "12-2",
-      "away_record": "11-3",
-      "venue": "Highmark Stadium",
-      "broadcasts": [
-        "CBS"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873126/bears-bills"
-    },
     {
       "sport": "nfl",
       "event_id": "401873133",
@@ -83,22 +37,22 @@
       "date_utc": "2026-12-20T18:00Z",
       "name": "Indianapolis Colts at Tennessee Titans",
       "short_name": "IND @ TEN",
-      "status": "In Progress",
-      "status_short": "2:40 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "2:40",
+      "clock": "0:00",
       "home_team": "Tennessee Titans",
       "away_team": "Indianapolis Colts",
       "home_score": "20",
       "away_score": "14",
-      "home_record": "2-11",
-      "away_record": "4-9",
+      "home_record": "3-11",
+      "away_record": "4-10",
       "venue": "Nissan Stadium",
       "broadcasts": [
         "CBS"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873131"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans"
     },
     {
       "sport": "nfl",
@@ -106,22 +60,22 @@
       "date_utc": "2026-12-20T18:00Z",
       "name": "Cleveland Browns at New York Giants",
       "short_name": "CLE @ NYG",
-      "status": "In Progress",
-      "status_short": "1:46 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "1:46",
+      "clock": "0:00",
       "home_team": "New York Giants",
       "away_team": "Cleveland Browns",
       "home_score": "21",
       "away_score": "13",
-      "home_record": "7-5-1",
-      "away_record": "8-5",
+      "home_record": "8-5-1",
+      "away_record": "8-6",
       "venue": "MetLife Stadium",
       "broadcasts": [
         "CBS"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873130"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873130/browns-giants"
     },
     {
       "sport": "nfl",
@@ -129,22 +83,22 @@
       "date_utc": "2026-12-20T18:00Z",
       "name": "Baltimore Ravens at Pittsburgh Steelers",
       "short_name": "BAL @ PIT",
-      "status": "In Progress",
-      "status_short": "2:00 - 4th",
-      "state": "in",
-      "period": 4,
-      "clock": "2:00",
+      "status": "Final",
+      "status_short": "Final/OT",
+      "state": "post",
+      "period": 5,
+      "clock": "0:00",
       "home_team": "Pittsburgh Steelers",
       "away_team": "Baltimore Ravens",
       "home_score": "13",
-      "away_score": "10",
-      "home_record": "8-5",
-      "away_record": "4-9",
+      "away_score": "13",
+      "home_record": "8-5-1",
+      "away_record": "4-9-1",
       "venue": "Acrisure Stadium",
       "broadcasts": [
         "CBS"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873128"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873128/ravens-steelers"
     },
     {
       "sport": "nfl",
@@ -152,22 +106,22 @@
       "date_utc": "2026-12-20T18:00Z",
       "name": "New Orleans Saints at Tampa Bay Buccaneers",
       "short_name": "NO @ TB",
-      "status": "In Progress",
-      "status_short": "8:07 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "8:07",
+      "clock": "0:00",
       "home_team": "Tampa Bay Buccaneers",
       "away_team": "New Orleans Saints",
       "home_score": "20",
-      "away_score": "25",
-      "home_record": "5-8",
-      "away_record": "3-10",
+      "away_score": "32",
+      "home_record": "5-9",
+      "away_record": "4-10",
       "venue": "Raymond James Stadium",
       "broadcasts": [
         "Fox"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873134"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873134/saints-buccaneers"
     },
     {
       "sport": "nfl",
@@ -175,22 +129,22 @@
       "date_utc": "2026-12-20T18:00Z",
       "name": "Atlanta Falcons at Washington Commanders",
       "short_name": "ATL @ WSH",
-      "status": "In Progress",
-      "status_short": "0:55 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "0:55",
+      "clock": "0:00",
       "home_team": "Washington Commanders",
       "away_team": "Atlanta Falcons",
       "home_score": "21",
-      "away_score": "14",
-      "home_record": "6-6-1",
-      "away_record": "3-10",
+      "away_score": "22",
+      "home_record": "6-7-1",
+      "away_record": "4-10",
       "venue": "Northwest Stadium",
       "broadcasts": [
         "Fox"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873127"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873127/falcons-commanders"
     },
     {
       "sport": "nfl",
@@ -198,22 +152,22 @@
       "date_utc": "2026-12-20T18:00Z",
       "name": "Cincinnati Bengals at Carolina Panthers",
       "short_name": "CIN @ CAR",
-      "status": "In Progress",
-      "status_short": "5:51 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "5:51",
+      "clock": "0:00",
       "home_team": "Carolina Panthers",
       "away_team": "Cincinnati Bengals",
       "home_score": "45",
       "away_score": "20",
-      "home_record": "7-6",
-      "away_record": "9-4",
+      "home_record": "8-6",
+      "away_record": "9-5",
       "venue": "Bank of America Stadium",
       "broadcasts": [
         "Fox"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873129"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers"
     },
     {
       "sport": "nfl",
@@ -221,22 +175,22 @@
       "date_utc": "2026-12-20T18:00Z",
       "name": "Jacksonville Jaguars at Houston Texans",
       "short_name": "JAX @ HOU",
-      "status": "In Progress",
-      "status_short": "7:45 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "7:45",
+      "clock": "0:00",
       "home_team": "Houston Texans",
       "away_team": "Jacksonville Jaguars",
       "home_score": "10",
       "away_score": "16",
-      "home_record": "5-8",
-      "away_record": "9-4",
+      "home_record": "5-9",
+      "away_record": "10-4",
       "venue": "Reliant Stadium",
       "broadcasts": [
         "CBS"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873132"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873132/jaguars-texans"
     },
     {
       "sport": "nfl",
@@ -244,22 +198,22 @@
       "date_utc": "2026-12-20T21:05Z",
       "name": "New York Jets at Arizona Cardinals",
       "short_name": "NYJ @ ARI",
-      "status": "Scheduled",
-      "status_short": "12/20 - 4:05 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "3:23 - 4th",
+      "state": "in",
+      "period": 4,
+      "clock": "3:23",
       "home_team": "Arizona Cardinals",
       "away_team": "New York Jets",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "14",
+      "away_score": "35",
       "home_record": "4-9",
       "away_record": "4-9",
       "venue": "State Farm Stadium",
       "broadcasts": [
         "Fox"
       ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873135/jets-cardinals"
+      "link": "https://www.espn.com/nfl/game?gameId=401873135"
     },
     {
       "sport": "nfl",
@@ -267,22 +221,22 @@
       "date_utc": "2026-12-20T21:25Z",
       "name": "Denver Broncos at Las Vegas Raiders",
       "short_name": "DEN @ LV",
-      "status": "Scheduled",
-      "status_short": "12/20 - 4:25 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "8:50 - 4th",
+      "state": "in",
+      "period": 4,
+      "clock": "8:50",
       "home_team": "Las Vegas Raiders",
       "away_team": "Denver Broncos",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "30",
+      "away_score": "24",
       "home_record": "5-8",
       "away_record": "10-3",
       "venue": "Allegiant Stadium",
       "broadcasts": [
         "CBS"
       ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873137/broncos-raiders"
+      "link": "https://www.espn.com/nfl/game?gameId=401873137"
     },
     {
       "sport": "nfl",
@@ -290,22 +244,22 @@
       "date_utc": "2026-12-20T21:25Z",
       "name": "Dallas Cowboys at Los Angeles Rams",
       "short_name": "DAL @ LAR",
-      "status": "Scheduled",
-      "status_short": "12/20 - 4:25 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "5:09 - 4th",
+      "state": "in",
+      "period": 4,
+      "clock": "5:09",
       "home_team": "Los Angeles Rams",
       "away_team": "Dallas Cowboys",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "30",
+      "away_score": "20",
       "home_record": "7-6",
       "away_record": "5-8",
       "venue": "SoFi Stadium",
       "broadcasts": [
         "CBS"
       ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873136/cowboys-rams"
+      "link": "https://www.espn.com/nfl/game?gameId=401873136"
     },
     {
       "sport": "nfl",
