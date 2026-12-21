@@ -46,6 +46,8 @@ website:
         text: Archive
       - href: reports/00_data_overview.qmd
         text: Coverage
+      - href: sports-data/index.html
+        text: Sports Hub
       - text: Model Lab
         menu:
           - href: reports/10_model_challengers.qmd

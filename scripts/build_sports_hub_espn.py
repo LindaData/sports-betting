@@ -1,13 +1,15 @@
 """Build the Sports Data Hub page (docs/sports-data/index.html) from ESPN feeds.
 
-Reads the NBA and MLB files that publish_multisport_espn.py already writes:
+Reads the files the publish jobs already write to docs/sports-data/data/:
 
-- docs/sports-data/data/nba_schedule.json, mlb_schedule.json
-- docs/sports-data/data/nba_standings_espn.json, mlb_standings_espn.json
+- {nba,mlb,nfl,nhl,cfb}_schedule.json and _standings_espn.json (multi-sport ESPN job)
+- *_live.json and live_manifest.json (live scoreboards job)
+- football_fixtures.json and football_standings.json (World Cup job)
+- every other file in the folder, listed under "All data files"
 
-and renders the same page layout the API-Sports publisher used, keeping the
-#basketball and #baseball anchors so existing links still work. No network
-access or API key is needed.
+and renders one page that reaches all of them, keeping the #basketball and
+#baseball anchors so existing links still work. No network access or API key
+is needed.
 
 Run: python scripts/build_sports_hub_espn.py
 """
@@ -29,6 +31,30 @@ PAGE_PATH = Path(os.environ.get("SPORTS_HUB_PAGE", DATA_DIR.parent / "index.html
 SECTIONS = [
     {"anchor": "basketball", "key": "nba", "label": "NBA Basketball"},
     {"anchor": "baseball", "key": "mlb", "label": "MLB Baseball"},
+    {"anchor": "nfl", "key": "nfl", "label": "NFL Football"},
+    {"anchor": "hockey", "key": "nhl", "label": "NHL Hockey"},
+    {"anchor": "college-football", "key": "cfb", "label": "College Football"},
+]
+
+# live feed key -> label, in display order
+LIVE_FEEDS = [
+    ("nba", "NBA"),
+    ("nfl", "NFL"),
+    ("nhl", "NHL"),
+    ("cfb", "College Football"),
+    ("mlb", "MLB"),
+    ("football", "Soccer"),
+]
+LIVE_LIMIT = 80
+
+# Files from the suspended API-Sports publisher; kept for reference only.
+LEGACY_PREFIXES = ("basketball_", "baseball_")
+
+WORLD_CUP_REPORTS = [
+    ("../reports/08_matchday_predictions.html", "Predictions and bracket"),
+    ("../reports/11_game_archive.html", "Game archive"),
+    ("../reports/10_model_challengers.html", "Model challengers"),
+    ("../reports/00_data_overview.html", "Data coverage"),
 ]
 
 RECENT_LIMIT = 15
@@ -150,6 +176,146 @@ def section_html(section: dict[str, str], schedule: dict[str, Any], standings: d
 """
 
 
+LIVE_FIELDS = [
+    ("sport_label", "League"),
+    ("date_utc", "UTC date"),
+    ("status", "Status"),
+    ("away_team", "Away"),
+    ("away_score", "Score"),
+    ("home_team", "Home"),
+    ("home_score", "Score"),
+]
+WORLD_CUP_GAME_FIELDS = [
+    ("date_utc", "UTC date"),
+    ("status", "Status"),
+    ("home_team", "Home"),
+    ("home_score", "Score"),
+    ("away_team", "Away"),
+    ("away_score", "Score"),
+]
+WORLD_CUP_STANDINGS_FIELDS = [
+    ("group", "Group"),
+    ("position", "Pos"),
+    ("team", "Team"),
+    ("played", "Played"),
+    ("wins", "W"),
+    ("draws", "D"),
+    ("losses", "L"),
+    ("goal_difference", "GD"),
+    ("points", "Pts"),
+]
+
+
+def load_list(path: Path) -> list[dict[str, Any]]:
+    if not path.exists():
+        return []
+    with path.open("r", encoding="utf-8") as handle:
+        data = json.load(handle)
+    return [row for row in data if isinstance(row, dict)] if isinstance(data, list) else []
+
+
+def live_section_html(data_dir: Path) -> tuple[str, list[Any]]:
+    rows: list[dict[str, Any]] = []
+    links = []
+    refreshed = []
+    for key, label in LIVE_FEEDS:
+        feed = load_json(data_dir / f"{key}_live.json")
+        if not feed:
+            continue
+        refreshed.append(feed.get("refreshed_at_utc"))
+        links.append(f'<a href="data/{key}_live.json">{html.escape(label)} live JSON</a>')
+        for event in feed.get("events") or []:
+            if isinstance(event, dict):
+                rows.append(dict(event, sport_label=label, status=event.get("status_short") or event.get("status")))
+    rows.sort(key=lambda r: (parse_utc(r.get("date_utc")) or datetime.max.replace(tzinfo=timezone.utc)))
+    shown = rows[:LIVE_LIMIT]
+    if (data_dir / "live_manifest.json").exists():
+        links.append('<a href="data/live_manifest.json">Live manifest</a>')
+    newest = max((str(v) for v in refreshed if v), default="")
+    note = f"Refreshed {html.escape(newest)}. " if newest else ""
+    more = f" Showing the first {LIVE_LIMIT} of {len(rows)}." if len(rows) > LIVE_LIMIT else ""
+    body = f"""
+<section id="live" class="panel">
+  <div class="panel-head"><div><span class="kicker">live</span><h2>Live Scoreboards</h2></div>
+  <div class="metrics"><span><b>{len(rows)}</b> games yesterday, today and tomorrow</span></div></div>
+  <p>{note}Source: ESPN public scoreboards. The JSON files refresh about every 30 minutes; this table updates once a day with the page.{more}</p>
+  <div class="downloads">{''.join(links)}</div>
+  {table_html(shown, LIVE_FIELDS, "No live scoreboard files published yet.")}
+</section>
+"""
+    return body, refreshed
+
+
+def world_cup_section_html(data_dir: Path) -> tuple[str, list[Any]]:
+    fixtures = load_list(data_dir / "football_fixtures.json")
+    standings = load_list(data_dir / "football_standings.json")
+    manifest = load_json(data_dir / "football_manifest.json")
+    dated = sorted(fixtures, key=lambda f: str(f.get("date_utc") or ""), reverse=True)
+    finished = [f for f in dated if f.get("home_score") is not None]
+    final = dated[0] if dated else {}
+    champion = ""
+    if final and final.get("home_score") is not None and final.get("away_score") is not None:
+        try:
+            home, away = int(final["home_score"]), int(final["away_score"])
+        except (TypeError, ValueError):
+            home = away = 0
+        if home != away:
+            champion = final.get("home_team") if home > away else final.get("away_team")
+    standings_sorted = sorted(standings, key=lambda r: (str(r.get("group", "")), int(r.get("position") or 99)))
+    downloads = [
+        ("data/football_fixtures.json", "Fixtures JSON"),
+        ("data/football_standings.json", "Group standings JSON"),
+        ("data/football_manifest.json", "Manifest"),
+        ("data/model_predictions.json", "Model predictions JSON"),
+        ("data/model_champion.json", "Model champion JSON"),
+    ]
+    links = "".join(
+        f'<a href="{href}">{html.escape(label)}</a>' for href, label in downloads if (data_dir / Path(href).name).exists()
+    )
+    reports = "".join(f'<a href="{href}">{html.escape(label)}</a>' for href, label in WORLD_CUP_REPORTS)
+    champion_metric = f"<span><b>{html.escape(str(champion))}</b> champion</span>" if champion else ""
+    body = f"""
+<section id="world-cup" class="panel">
+  <div class="panel-head"><div><span class="kicker">world cup 2026</span><h2>FIFA World Cup 2026</h2></div>
+  <div class="metrics"><span><b>{len(finished)}</b> of {len(fixtures)} matches played</span>{champion_metric}</div></div>
+  <p>Tournament ran Jun 11 to Jul 19, 2026. Source: ESPN. Refreshed {html.escape(str(manifest.get('refreshed_at_utc') or 'n/a'))}.</p>
+  <div class="downloads">{links}</div>
+  <div class="downloads">{reports}</div>
+  <h3>Last 16 matches</h3>
+  {table_html(dated[:16], WORLD_CUP_GAME_FIELDS, "No World Cup fixtures published yet.")}
+  <details><summary>Group standings</summary>
+  {table_html(standings_sorted, WORLD_CUP_STANDINGS_FIELDS, "No group standings published yet.")}
+  </details>
+</section>
+"""
+    return body, [manifest.get("refreshed_at_utc")]
+
+
+def files_section_html(data_dir: Path) -> str:
+    if not data_dir.exists():
+        return ""
+    files = sorted(p.relative_to(data_dir).as_posix() for p in data_dir.rglob("*") if p.is_file())
+    current = [f for f in files if not f.startswith(LEGACY_PREFIXES)]
+    legacy = [f for f in files if f.startswith(LEGACY_PREFIXES)]
+
+    def items(names: list[str]) -> str:
+        return "".join(f'<li><a href="data/{html.escape(n)}">{html.escape(n)}</a></li>' for n in names)
+
+    legacy_html = (
+        f"<h3>Older API-Sports files</h3><p class=\"empty\">No longer updated since the API-Sports account was suspended.</p><ul class=\"files\">{items(legacy)}</ul>"
+        if legacy
+        else ""
+    )
+    return f"""
+<section id="files" class="panel">
+  <div class="panel-head"><div><span class="kicker">downloads</span><h2>All data files</h2></div>
+  <div class="metrics"><span><b>{len(files)}</b> files</span></div></div>
+  <ul class="files">{items(current)}</ul>
+  {legacy_html}
+</section>
+"""
+
+
 STYLE = (
     ":root{--ink:#102a43;--muted:#627d98;--line:#d9e2ec;--bg:#f5f7fa;--card:#fff;--accent:#0b7285}*{box-sizing:border-box}"
     "body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink)}"
@@ -167,6 +333,8 @@ STYLE = (
     "th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}"
     "th{background:#f0f4f8;position:sticky;top:0}tr:last-child td{border-bottom:0}.empty{color:var(--muted)}"
     "footer{text-align:center;color:var(--muted);padding:24px}"
+    "details{margin-top:18px}summary{cursor:pointer;font-weight:600}"
+    ".files{columns:2 260px;padding-left:18px}.files li{margin:4px 0}"
 )
 
 
@@ -178,6 +346,10 @@ def render_page(data_dir: Path, now: datetime) -> str:
         standings = load_json(data_dir / f"{section['key']}_standings_espn.json")
         refreshed_values += [schedule.get("refreshed_at_utc"), standings.get("refreshed_at_utc")]
         sections.append(section_html(section, schedule, standings, now))
+    live_html, live_refreshed = live_section_html(data_dir)
+    world_cup_html, world_cup_refreshed = world_cup_section_html(data_dir)
+    sections = [live_html] + sections + [world_cup_html, files_section_html(data_dir)]
+    refreshed_values += live_refreshed
     refreshed = max((str(v) for v in refreshed_values if v), default="unknown")
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -185,7 +357,7 @@ def render_page(data_dir: Path, now: datetime) -> str:
 <style>
 {STYLE}
 </style></head><body>
-<header><div><h1>Sports Data Hub</h1><p>ESPN public feeds normalized and published from GitHub Actions. Last refreshed {html.escape(refreshed)}.</p><nav><a href="../">World Cup model</a><a href="#basketball">Basketball</a><a href="#baseball">Baseball</a><a href="data/multisport_manifest.json">Manifest</a></nav></div></header>
+<header><div><h1>Sports Data Hub</h1><p>ESPN public feeds normalized and published from GitHub Actions. Last refreshed {html.escape(refreshed)}.</p><nav><a href="#live">Live</a><a href="#basketball">NBA</a><a href="#baseball">MLB</a><a href="#nfl">NFL</a><a href="#hockey">NHL</a><a href="#college-football">College football</a><a href="#world-cup">World Cup</a><a href="#files">All data files</a><a href="../">LindaData home</a></nav></div></header>
 <main>{''.join(sections)}</main><footer>LindaData - Public summaries only; no API credentials are used or published.</footer>
 </body></html>
 """
