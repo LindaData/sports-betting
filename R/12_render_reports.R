@@ -75,7 +75,6 @@ if (has_sports_data && dir.exists(sports_data_backup)) {
   )
 }
 static_docs <- c(
-  file.path("docs_static", "GITHUB_ACCOUNT_UX_REVIEW.md"),
   file.path("docs_static", "github_actions_remote_runner.md")
 )
 for (static_doc in static_docs[file.exists(static_docs)]) {
