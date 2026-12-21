@@ -73,7 +73,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main
+          # Commit first, then rebase: pulling with the fresh files still
+          # unstaged fails ("cannot pull with rebase: You have unstaged changes").
           git add docs/sports-data/data/football_fixtures.json \
                   docs/sports-data/data/football_standings.json \
                   docs/sports-data/data/football_manifest.json
@@ -82,4 +83,5 @@ jobs:
             exit 0
           fi
           git commit -m "data: refresh football Sports Hub feed"
+          git pull --rebase --autostash origin main
           git push
