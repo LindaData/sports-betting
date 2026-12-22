@@ -1,12 +1,12 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-21T22:09:57.315701Z",
+  "refreshed_at_utc": "2026-12-22T03:24:12.340436Z",
   "dates_requested": [
-    "20261220",
     "20261221",
-    "20261222"
+    "20261222",
+    "20261223"
   ],
-  "event_count": 5,
+  "event_count": 9,
   "events": [
     {
       "sport": "cfb",
@@ -37,22 +37,22 @@
       "date_utc": "2026-12-21T19:30Z",
       "name": "Western Michigan Broncos at Texas State Bobcats",
       "short_name": "WMU VS TXST",
-      "status": "In Progress",
-      "status_short": "5:18 - 3rd",
-      "state": "in",
-      "period": 3,
-      "clock": "5:18",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "0:00",
       "home_team": "Texas State Bobcats",
       "away_team": "Western Michigan Broncos",
-      "home_score": "44",
-      "away_score": "10",
-      "home_record": "7-5",
-      "away_record": "8-4",
+      "home_score": "65",
+      "away_score": "17",
+      "home_record": "8-5",
+      "away_record": "8-5",
       "venue": "Albertsons Stadium",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401874408"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874408/w-michigan-texas-st"
     },
     {
       "sport": "cfb",
@@ -122,6 +122,98 @@
         "ESPN"
       ],
       "link": "https://www.espn.com/college-football/game/_/gameId/401874411/arizona-st-washington"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401874412",
+      "date_utc": "2026-12-23T19:00Z",
+      "name": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
+      "short_name": "UL VS JXST",
+      "status": "Scheduled",
+      "status_short": "12/23 - 2:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Jacksonville State Gamecocks",
+      "away_team": "Louisiana Ragin' Cajuns",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "10-3",
+      "away_record": "9-3",
+      "venue": "Caesars Superdome",
+      "broadcasts": [
+        "ESPN"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874412/louisiana-jax-state"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401874413",
+      "date_utc": "2026-12-23T22:30Z",
+      "name": "UTSA Roadrunners at Air Force Falcons",
+      "short_name": "UTSA VS AFA",
+      "status": "Scheduled",
+      "status_short": "12/23 - 5:30 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Air Force Falcons",
+      "away_team": "UTSA Roadrunners",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "9-3",
+      "away_record": "11-2",
+      "venue": "Amon G. Carter Stadium",
+      "broadcasts": [
+        "ESPN"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874413/utsa-air-force"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401915245",
+      "date_utc": "2026-12-24T00:30Z",
+      "name": "Stanford Cardinal at Oregon State Beavers",
+      "short_name": "STAN VS ORST",
+      "status": "Scheduled",
+      "status_short": "12/23 - 7:30 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Oregon State Beavers",
+      "away_team": "Stanford Cardinal",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "7-5",
+      "away_record": "7-5",
+      "venue": "Snapdragon Stadium",
+      "broadcasts": [
+        "CW"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401915245/stanford-oregon-st"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401874414",
+      "date_utc": "2026-12-24T02:00Z",
+      "name": "Liberty Flames at New Mexico Lobos",
+      "short_name": "LIB VS UNM",
+      "status": "Scheduled",
+      "status_short": "12/23 - 9:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "New Mexico Lobos",
+      "away_team": "Liberty Flames",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "11-2",
+      "away_record": "11-2",
+      "venue": "Ford Center At The Star",
+      "broadcasts": [
+        "ESPN"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874414/liberty-new-mexico"
     }
   ],
   "errors": []
