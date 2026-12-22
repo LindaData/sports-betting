@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-22T03:24:12.340436Z",
+  "refreshed_at_utc": "2026-12-22T10:34:40.025626Z",
   "dates_requested": [
     "20261221",
     "20261222",
@@ -89,24 +89,24 @@
       "date_utc": "2026-12-22T02:00Z",
       "name": "Utah Mammoth at Vancouver Canucks",
       "short_name": "UTA @ VAN",
-      "status": "In Progress",
-      "status_short": "9:20 - 2nd",
-      "state": "in",
-      "period": 2,
-      "clock": "9:20",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 3,
+      "clock": "0:00",
       "home_team": "Vancouver Canucks",
       "away_team": "Utah Mammoth",
-      "home_score": "2",
-      "away_score": "0",
-      "home_record": "7-29-2",
-      "away_record": "20-13-5",
+      "home_score": "5",
+      "away_score": "1",
+      "home_record": "8-29-2",
+      "away_record": "20-14-5",
       "venue": "Rogers Arena",
       "broadcasts": [
         "ESPN+",
         "Utah 16",
         "Mammoth+"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401892981"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401892981/mammoth-canucks"
     },
     {
       "sport": "nhl",
@@ -114,24 +114,24 @@
       "date_utc": "2026-12-22T03:00Z",
       "name": "Carolina Hurricanes at Vegas Golden Knights",
       "short_name": "CAR @ VGK",
-      "status": "In Progress",
-      "status_short": "9:04 - 1st",
-      "state": "in",
-      "period": 1,
-      "clock": "9:04",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 3,
+      "clock": "0:00",
       "home_team": "Vegas Golden Knights",
       "away_team": "Carolina Hurricanes",
-      "home_score": "3",
-      "away_score": "0",
-      "home_record": "19-8-9",
-      "away_record": "27-5-3",
+      "home_score": "4",
+      "away_score": "1",
+      "home_record": "20-8-9",
+      "away_record": "27-6-3",
       "venue": "T-Mobile Arena",
       "broadcasts": [
         "ESPN+",
         "CARNHL",
         "Scripps Sports"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401892982"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401892982/hurricanes-golden-knights"
     },
     {
       "sport": "nhl",
@@ -369,7 +369,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "17-18-3",
-      "away_record": "19-8-9",
+      "away_record": "20-8-9",
       "venue": "Honda Center",
       "broadcasts": [
         "TNT",

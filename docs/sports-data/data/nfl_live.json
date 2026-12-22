@@ -1,6 +1,6 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-22T03:24:12.340436Z",
+  "refreshed_at_utc": "2026-12-22T10:34:40.025626Z",
   "dates_requested": [
     "20261221",
     "20261222",
@@ -14,23 +14,23 @@
       "date_utc": "2026-12-22T01:15Z",
       "name": "New England Patriots at Kansas City Chiefs",
       "short_name": "NE @ KC",
-      "status": "In Progress",
-      "status_short": "3:06 - 3rd",
-      "state": "in",
-      "period": 3,
-      "clock": "3:06",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "0:00",
       "home_team": "Kansas City Chiefs",
       "away_team": "New England Patriots",
       "home_score": "20",
-      "away_score": "13",
-      "home_record": "9-4",
-      "away_record": "7-6",
+      "away_score": "23",
+      "home_record": "9-5",
+      "away_record": "8-6",
       "venue": "Arrowhead Stadium",
       "broadcasts": [
         "ESPN",
         "ABC"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873139"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs"
     }
   ],
   "errors": []
