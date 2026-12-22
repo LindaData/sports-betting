@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-22T17:46:51.572493Z",
+  "refreshed_at_utc": "2026-12-22T22:37:55.926841Z",
   "dates_requested": [
     "20261221",
     "20261222",
@@ -60,17 +60,17 @@
       "date_utc": "2026-12-22T18:30Z",
       "name": "Delaware Blue Hens at Miami (OH) RedHawks",
       "short_name": "DEL VS M-OH",
-      "status": "Scheduled",
-      "status_short": "12/22 - 1:30 PM EST",
-      "state": "pre",
-      "period": 0,
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
       "clock": "0:00",
       "home_team": "Miami (OH) RedHawks",
       "away_team": "Delaware Blue Hens",
-      "home_score": "0",
-      "away_score": "0",
-      "home_record": "8-4",
-      "away_record": "6-6",
+      "home_score": "28",
+      "away_score": "9",
+      "home_record": "9-4",
+      "away_record": "6-7",
       "venue": "Juan Ram\u00f3n Loubriel Stadium",
       "broadcasts": [
         "ESPN"
@@ -83,22 +83,22 @@
       "date_utc": "2026-12-22T22:00Z",
       "name": "Toledo Rockets at Georgia Southern Eagles",
       "short_name": "TOL VS GASO",
-      "status": "Scheduled",
-      "status_short": "12/22 - 5:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "2:37 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "2:37",
       "home_team": "Georgia Southern Eagles",
       "away_team": "Toledo Rockets",
       "home_score": "0",
-      "away_score": "0",
+      "away_score": "3",
       "home_record": "9-4",
       "away_record": "11-2",
       "venue": "Acrisure Bounce House",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874410/toledo-ga-southern"
+      "link": "https://www.espn.com/college-football/game?gameId=401874410"
     },
     {
       "sport": "cfb",
