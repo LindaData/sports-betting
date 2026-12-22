@@ -144,7 +144,7 @@ def iter_standing_groups(node: dict[str, Any], name_parts: list[str]) -> Iterato
 def normalize_standings(sport: dict[str, str], payload: dict[str, Any]) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
     for group_name, entries in iter_standing_groups(payload, []):
-        for index, entry in enumerate(entries):
+        for entry in entries:
             if not isinstance(entry, dict):
                 continue
             team = entry.get("team") or {}
@@ -193,19 +193,36 @@ def normalize_standings(sport: dict[str, str], payload: dict[str, Any]) -> list[
                     return f"L{-raw}"
                 return None
 
+            # College football has no top-level "losses", "gamesPlayed" or
+            # "winPercent"; its overall record is only the "overall" (type
+            # "total") summary, e.g. "11-2". Read that record so losses and
+            # the win percentage don't come out blank or conference-only.
+            record_wins, record_losses, record_ties = overall_record(stats)
             wins = num("wins")
+            if wins is None:
+                wins = record_wins
             losses = num("losses")
+            if losses is None:
+                losses = record_losses
+            ties = num("ties")
+            if ties is None:
+                ties = record_ties
             played = num("gamesPlayed")
             if played is None and wins is not None and losses is not None:
-                played = wins + losses + (num("ties") or 0) + (num("otLosses", "OTLosses") or 0)
-            percentage = fraction("winPercent", "leagueWinPercent", "divisionWinPercent")
+                played = wins + losses + (ties or 0) + (num("otLosses", "OTLosses") or 0)
+            # Only the overall win percentage: "leagueWinPercent" and
+            # "divisionWinPercent" are conference/division-only records.
+            percentage = fraction("winPercent")
             if percentage is None and wins is not None and played:
-                percentage = wins / played
-            position = num("rank", "playoffSeat", "divisionRank")
+                percentage = (wins + 0.5 * (ties or 0)) / played
+            # ESPN calls it "playoffSeed"; 0 means unseeded.
+            position = num("playoffSeed", "playoffSeat", "rank", "divisionRank")
+            if position is not None and position <= 0:
+                position = None
             rows.append(
                 {
                     "sport": sport["key"],
-                    "position": position if position is not None else index + 1,
+                    "position": position,
                     "group": group_name,
                     "team_id": str(team.get("id") or ""),
                     "team": team.get("displayName") or team.get("name") or "",
@@ -216,8 +233,43 @@ def normalize_standings(sport: dict[str, str], payload: dict[str, Any]) -> list[
                     "form": streak(),
                 }
             )
-    rows.sort(key=lambda r: (r["group"], r["position"] if r["position"] is not None else 999))
+    fill_missing_positions(rows)
+    rows.sort(key=lambda r: (r["group"], r["position"]))
     return rows
+
+
+def overall_record(stats: dict[str, dict[str, Any]]) -> tuple[int | None, int | None, int | None]:
+    """Parse the overall "W-L" or "W-L-T" record summary, if ESPN gives one."""
+    for key in ("overall", "total", "Total"):
+        item = stats.get(key)
+        if not item:
+            continue
+        text = str(item.get("summary") or item.get("displayValue") or "").strip()
+        parts = text.split("-")
+        if len(parts) in (2, 3) and all(part.strip().isdigit() for part in parts):
+            numbers = [int(part) for part in parts]
+            return numbers[0], numbers[1], numbers[2] if len(numbers) == 3 else None
+    return None, None, None
+
+
+def fill_missing_positions(rows: list[dict[str, Any]]) -> None:
+    """Rank a group by win percentage when ESPN gives no seed for some of its teams.
+
+    ESPN lists entries worst record first, so falling back to list order put
+    the last-place team at position 1.
+    """
+    groups: dict[str, list[dict[str, Any]]] = {}
+    for row in rows:
+        groups.setdefault(row["group"], []).append(row)
+    for members in groups.values():
+        if all(row["position"] is not None for row in members):
+            continue
+        ranked = sorted(
+            members,
+            key=lambda r: (-(r["percentage"] or 0.0), -(r["wins"] or 0), r["team"]),
+        )
+        for place, row in enumerate(ranked, start=1):
+            row["position"] = place
 
 
 def write_json(path: Path, value: Any) -> None:
