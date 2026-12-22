@@ -1,5 +1,5 @@
 {
-  "dates_requested": "20261214-20270104",
+  "dates_requested": "20261215-20270105",
   "errors": [],
   "event_count": 46,
   "events": [
@@ -220,21 +220,21 @@
       "venue": "Brooks Stadium (SC)"
     },
     {
-      "away_score": null,
+      "away_score": 17,
       "away_team": "Western Michigan Broncos",
       "away_team_id": "2711",
       "city": "Boise",
       "date_utc": "2026-12-21T19:30Z",
       "game_id": "401874408",
-      "home_score": null,
+      "home_score": 65,
       "home_team": "Texas State Bobcats",
       "home_team_id": "326",
       "league": "NCAA - Football",
       "league_id": "college-football",
       "season": "2026",
       "sport": "cfb",
-      "status": "Scheduled",
-      "status_code": "pre",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "Albertsons Stadium"
     },
     {
@@ -834,8 +834,8 @@
   ],
   "league": "College Football",
   "notes": [
-    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261214-20270104&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
+    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261215-20270105&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-21T19:22:47.828834Z",
+  "refreshed_at_utc": "2026-12-22T04:00:54.104966Z",
   "sport": "cfb"
 }

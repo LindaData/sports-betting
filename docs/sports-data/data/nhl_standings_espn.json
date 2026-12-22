@@ -1,6 +1,6 @@
 {
   "league": "NHL",
-  "refreshed_at_utc": "2026-12-21T19:22:47.828834Z",
+  "refreshed_at_utc": "2026-12-22T04:00:54.104966Z",
   "sport": "nhl",
   "standings": [
     {
@@ -40,11 +40,11 @@
       "wins": 23
     },
     {
-      "form": "W1",
+      "form": "L1",
       "group": "Eastern Conference",
-      "losses": 10,
-      "percentage": 0.5833333333333334,
-      "played": 36,
+      "losses": 11,
+      "percentage": 0.5675675675675675,
+      "played": 37,
       "position": 4,
       "sport": "nhl",
       "team": "Florida Panthers",
@@ -124,23 +124,23 @@
       "wins": 18
     },
     {
-      "form": "L2",
+      "form": "W1",
       "group": "Eastern Conference",
       "losses": 15,
-      "percentage": 0.5454545454545454,
-      "played": 33,
+      "percentage": 0.5588235294117647,
+      "played": 34,
       "position": 11,
       "sport": "nhl",
       "team": "Washington Capitals",
       "team_id": "23",
-      "wins": 18
+      "wins": 19
     },
     {
-      "form": "W5",
+      "form": "L1",
       "group": "Eastern Conference",
       "losses": 17,
-      "percentage": 0.39473684210526316,
-      "played": 38,
+      "percentage": 0.38461538461538464,
+      "played": 39,
       "position": 12,
       "sport": "nhl",
       "team": "Philadelphia Flyers",
@@ -148,16 +148,16 @@
       "wins": 15
     },
     {
-      "form": "W2",
+      "form": "W3",
       "group": "Eastern Conference",
       "losses": 17,
-      "percentage": 0.47058823529411764,
-      "played": 34,
+      "percentage": 0.4857142857142857,
+      "played": 35,
       "position": 13,
       "sport": "nhl",
       "team": "Columbus Blue Jackets",
       "team_id": "29",
-      "wins": 16
+      "wins": 17
     },
     {
       "form": "W1",
@@ -184,11 +184,11 @@
       "wins": 13
     },
     {
-      "form": "L4",
+      "form": "L5",
       "group": "Eastern Conference",
-      "losses": 19,
-      "percentage": 0.32432432432432434,
-      "played": 37,
+      "losses": 20,
+      "percentage": 0.3157894736842105,
+      "played": 38,
       "position": 16,
       "sport": "nhl",
       "team": "Toronto Maple Leafs",
@@ -280,16 +280,16 @@
       "wins": 21
     },
     {
-      "form": "W2",
+      "form": "W3",
       "group": "Western Conference",
       "losses": 14,
-      "percentage": 0.5135135135135135,
-      "played": 37,
+      "percentage": 0.5263157894736842,
+      "played": 38,
       "position": 8,
       "sport": "nhl",
       "team": "St. Louis Blues",
       "team_id": "19",
-      "wins": 19
+      "wins": 20
     },
     {
       "form": "L1",
