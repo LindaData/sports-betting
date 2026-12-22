@@ -67,7 +67,40 @@ def test_render_page_with_offseason_and_escaping() -> None:
     assert "API-Sports" not in page
 
 
+def test_render_page_reaches_every_feed() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        data = Path(tmp)
+        (data / "nfl_schedule.json").write_text(json.dumps({"dates_requested": "x", "events": []}))
+        (data / "nhl_live.json").write_text(json.dumps({
+            "refreshed_at_utc": "2026-12-21T05:58:37Z",
+            "events": [{"date_utc": "2026-12-21T00:00Z", "status_short": "Final", "home_team": "Hawks",
+                        "away_team": "Stars", "home_score": 3, "away_score": 2}],
+        }))
+        (data / "live_manifest.json").write_text(json.dumps({"feeds": {}}))
+        (data / "football_fixtures.json").write_text(json.dumps([
+            {"date_utc": "2026-07-19T19:00Z", "status": "Final Score - After Extra Time",
+             "home_team": "Spain", "away_team": "Argentina", "home_score": 1, "away_score": 0},
+            {"date_utc": "2026-07-18T21:00Z", "status": "Scheduled",
+             "home_team": "France", "away_team": "England", "home_score": None, "away_score": None},
+        ]))
+        (data / "football_standings.json").write_text(json.dumps([
+            {"group": "Group A", "position": 1, "team": "Mexico", "points": 9}]))
+        (data / "odds").mkdir()
+        (data / "odds" / "latest.json").write_text("{}")
+        (data / "basketball_snapshot.json").write_text("{}")
+        page = render_page(data, NOW)
+    for anchor in ("live", "nfl", "hockey", "college-football", "world-cup", "files"):
+        assert f'id="{anchor}"' in page, anchor
+    assert "Hawks" in page and "NHL live JSON" in page and "data/live_manifest.json" in page
+    assert "<b>Spain</b> champion" in page and "<b>1</b> of 2 matches played" in page
+    assert "Mexico" in page and "data/football_fixtures.json" in page
+    assert 'href="data/odds/latest.json"' in page
+    assert "Older API-Sports files" in page and "data/basketball_snapshot.json" in page
+    assert "Last refreshed 2026-12-21T05:58:37Z" in page
+
+
 if __name__ == "__main__":
     test_select_games_orders_recent_then_upcoming()
     test_render_page_with_offseason_and_escaping()
+    test_render_page_reaches_every_feed()
     print("ok")
