@@ -202,21 +202,21 @@
       "venue": "Bobcat Stadium (MT)"
     },
     {
-      "away_score": null,
+      "away_score": 45,
       "away_team": "App State Mountaineers",
       "away_team_id": "2026",
       "city": "Conway",
       "date_utc": "2026-12-21T16:00Z",
       "game_id": "401874407",
-      "home_score": null,
+      "home_score": 10,
       "home_team": "Middle Tennessee Blue Raiders",
       "home_team_id": "2393",
       "league": "NCAA - Football",
       "league_id": "college-football",
       "season": "2026",
       "sport": "cfb",
-      "status": "Scheduled",
-      "status_code": "pre",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "Brooks Stadium (SC)"
     },
     {
@@ -836,6 +836,6 @@
   "notes": [
     "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261214-20270104&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-21T03:50:48.295661Z",
+  "refreshed_at_utc": "2026-12-21T19:22:47.828834Z",
   "sport": "cfb"
 }
