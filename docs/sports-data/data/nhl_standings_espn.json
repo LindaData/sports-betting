@@ -1,14 +1,14 @@
 {
   "league": "NHL",
-  "refreshed_at_utc": "2026-12-22T04:00:54.104966Z",
+  "refreshed_at_utc": "2026-12-22T17:08:50.400107Z",
   "sport": "nhl",
   "standings": [
     {
-      "form": "W1",
+      "form": "L1",
       "group": "Eastern Conference",
-      "losses": 5,
-      "percentage": 0.7714285714285715,
-      "played": 35,
+      "losses": 6,
+      "percentage": 0.75,
+      "played": 36,
       "position": 1,
       "sport": "nhl",
       "team": "Carolina Hurricanes",
@@ -232,16 +232,16 @@
       "wins": 22
     },
     {
-      "form": "L4",
+      "form": "W1",
       "group": "Western Conference",
       "losses": 8,
-      "percentage": 0.5277777777777778,
-      "played": 36,
+      "percentage": 0.5405405405405406,
+      "played": 37,
       "position": 4,
       "sport": "nhl",
       "team": "Vegas Golden Knights",
       "team_id": "37",
-      "wins": 19
+      "wins": 20
     },
     {
       "form": "W2",
@@ -256,11 +256,11 @@
       "wins": 19
     },
     {
-      "form": "L1",
+      "form": "L2",
       "group": "Western Conference",
-      "losses": 13,
-      "percentage": 0.5263157894736842,
-      "played": 38,
+      "losses": 14,
+      "percentage": 0.5128205128205128,
+      "played": 39,
       "position": 6,
       "sport": "nhl",
       "team": "Utah Mammoth",
@@ -376,16 +376,16 @@
       "wins": 13
     },
     {
-      "form": "L3",
+      "form": "W1",
       "group": "Western Conference",
       "losses": 29,
-      "percentage": 0.18421052631578946,
-      "played": 38,
+      "percentage": 0.20512820512820512,
+      "played": 39,
       "position": 16,
       "sport": "nhl",
       "team": "Vancouver Canucks",
       "team_id": "22",
-      "wins": 7
+      "wins": 8
     }
   ],
   "standings_rows": 32

@@ -940,39 +940,39 @@
       "venue": "Frost Bank Center"
     },
     {
-      "away_score": 46,
+      "away_score": 108,
       "away_team": "Indiana Pacers",
       "away_team_id": "11",
       "city": "Los Angeles",
       "date_utc": "2026-12-22T03:00Z",
       "game_id": "401910167",
-      "home_score": 48,
+      "home_score": 109,
       "home_team": "Los Angeles Lakers",
       "home_team_id": "13",
       "league": "National Basketball Association",
       "league_id": "nba",
       "season": "2027",
       "sport": "nba",
-      "status": "In Progress",
-      "status_code": "in",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "crypto.com Arena"
     },
     {
-      "away_score": 29,
+      "away_score": 126,
       "away_team": "Denver Nuggets",
       "away_team_id": "7",
       "city": "Inglewood",
       "date_utc": "2026-12-22T03:30Z",
       "game_id": "401910168",
-      "home_score": 18,
+      "home_score": 88,
       "home_team": "LA Clippers",
       "home_team_id": "12",
       "league": "National Basketball Association",
       "league_id": "nba",
       "season": "2027",
       "sport": "nba",
-      "status": "In Progress",
-      "status_code": "in",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "Intuit Dome"
     },
     {
@@ -2960,6 +2960,6 @@
   "notes": [
     "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261215-20270105&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-22T04:00:54.104966Z",
+  "refreshed_at_utc": "2026-12-22T17:08:50.400107Z",
   "sport": "nba"
 }

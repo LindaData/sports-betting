@@ -1,6 +1,6 @@
 {
   "league": "NBA",
-  "refreshed_at_utc": "2026-12-22T04:00:54.104966Z",
+  "refreshed_at_utc": "2026-12-22T17:08:50.400107Z",
   "sport": "nba",
   "standings": [
     {
@@ -64,12 +64,24 @@
       "wins": 12
     },
     {
+      "form": "L1",
+      "group": "Eastern Conference",
+      "losses": 17,
+      "percentage": 0.41379312,
+      "played": 29,
+      "position": 6,
+      "sport": "nba",
+      "team": "Indiana Pacers",
+      "team_id": "11",
+      "wins": 12
+    },
+    {
       "form": "W2",
       "group": "Eastern Conference",
       "losses": 17,
       "percentage": 0.43333334,
       "played": 30,
-      "position": 6,
+      "position": 7,
       "sport": "nba",
       "team": "Cleveland Cavaliers",
       "team_id": "5",
@@ -81,22 +93,10 @@
       "losses": 16,
       "percentage": 0.42857143,
       "played": 28,
-      "position": 7,
+      "position": 8,
       "sport": "nba",
       "team": "Toronto Raptors",
       "team_id": "28",
-      "wins": 12
-    },
-    {
-      "form": "W1",
-      "group": "Eastern Conference",
-      "losses": 16,
-      "percentage": 0.42857143,
-      "played": 28,
-      "position": 8,
-      "sport": "nba",
-      "team": "Indiana Pacers",
-      "team_id": "11",
       "wins": 12
     },
     {
@@ -196,11 +196,11 @@
       "wins": 4
     },
     {
-      "form": "L7",
+      "form": "L8",
       "group": "Western Conference",
-      "losses": 22,
-      "percentage": 0.18518518,
-      "played": 27,
+      "losses": 23,
+      "percentage": 0.17857143,
+      "played": 28,
       "position": 2,
       "sport": "nba",
       "team": "LA Clippers",
@@ -244,24 +244,12 @@
       "wins": 15
     },
     {
-      "form": "L2",
-      "group": "Western Conference",
-      "losses": 12,
-      "percentage": 0.53846157,
-      "played": 26,
-      "position": 6,
-      "sport": "nba",
-      "team": "Denver Nuggets",
-      "team_id": "7",
-      "wins": 14
-    },
-    {
       "form": "W1",
       "group": "Western Conference",
       "losses": 13,
       "percentage": 0.53571427,
       "played": 28,
-      "position": 7,
+      "position": 6,
       "sport": "nba",
       "team": "Oklahoma City Thunder",
       "team_id": "25",
@@ -273,10 +261,22 @@
       "losses": 13,
       "percentage": 0.53571427,
       "played": 28,
-      "position": 8,
+      "position": 7,
       "sport": "nba",
       "team": "Golden State Warriors",
       "team_id": "9",
+      "wins": 15
+    },
+    {
+      "form": "W1",
+      "group": "Western Conference",
+      "losses": 12,
+      "percentage": 0.5555556,
+      "played": 27,
+      "position": 8,
+      "sport": "nba",
+      "team": "Denver Nuggets",
+      "team_id": "7",
       "wins": 15
     },
     {
@@ -340,16 +340,16 @@
       "wins": 21
     },
     {
-      "form": "W4",
+      "form": "W5",
       "group": "Western Conference",
       "losses": 6,
-      "percentage": 0.78571427,
-      "played": 28,
+      "percentage": 0.79310346,
+      "played": 29,
       "position": 14,
       "sport": "nba",
       "team": "Los Angeles Lakers",
       "team_id": "13",
-      "wins": 22
+      "wins": 23
     },
     {
       "form": "W2",
