@@ -25,6 +25,7 @@ from publish_multisport_espn import (  # noqa: E402
 
 NFL = next(s for s in SPORTS if s["key"] == "nfl")
 NBA = next(s for s in SPORTS if s["key"] == "nba")
+CFB = next(s for s in SPORTS if s["key"] == "cfb")
 
 SCHEDULE_FIELDS = [
     "sport", "game_id", "date_utc", "status", "status_code", "league_id",
@@ -123,6 +124,51 @@ FLAT_STANDINGS_PAYLOAD = {  # single ungrouped table directly under "standings"
 }
 
 
+# Real ESPN shapes seen Dec 22, 2026 (trimmed).
+# College football: no top-level losses/gamesPlayed/winPercent; leagueWinPercent
+# is the conference record; the overall record is only the "overall" summary.
+def cfb_entry(team_id, name, wins, overall, conf_pct, seed, sub_wins):
+    return {
+        "team": {"id": team_id, "displayName": name},
+        "stats": [
+            {"name": "leagueWinPercent", "type": "leaguewinpercent", "value": conf_pct},
+            {"name": "playoffSeed", "type": "playoffseed", "value": seed},
+            {"name": "streak", "type": "streak", "value": 4.0, "displayValue": "W4"},
+            {"name": "wins", "type": "wins", "value": wins},
+            {"name": "overall", "type": "total", "abbreviation": "overall",
+             "displayValue": overall, "summary": overall},
+            {"name": "wins", "type": "homerecord_wins", "value": sub_wins},
+            {"name": "Home", "type": "homerecord", "displayValue": "7-0", "summary": "7-0"},
+        ],
+    }
+
+
+CFB_STANDINGS_PAYLOAD = {
+    "children": [
+        {"name": "American Conference", "standings": {"entries": [
+            cfb_entry("2636", "UTSA Roadrunners", 11.0, "11-2", 0.875, 1.0, 7.0),
+            cfb_entry("235", "Memphis Tigers", 8.0, "8-4", 0.625, 2.0, 5.0),
+        ]}},
+        {"name": "FBS Independents", "standings": {"entries": [
+            cfb_entry("87", "Notre Dame Fighting Irish", 11.0, "11-1", 0.0, 0.0, 6.0),
+            cfb_entry("2006", "UConn Huskies", 6.0, "6-6", 0.0, 0.0, 4.0),
+        ]}},
+    ],
+}
+
+# NBA lists entries worst record first; the real order comes from playoffSeed.
+NBA_WORST_FIRST_PAYLOAD = {
+    "children": [{"name": "Eastern Conference", "standings": {"entries": [
+        {"team": {"id": "15", "displayName": "Milwaukee Bucks"}, "stats": [
+            {"name": "wins", "value": 5}, {"name": "losses", "value": 25},
+            {"name": "winPercent", "value": 0.16666667}, {"name": "playoffSeed", "value": 15}]},
+        {"team": {"id": "2", "displayName": "Boston Celtics"}, "stats": [
+            {"name": "wins", "value": 21}, {"name": "losses", "value": 8},
+            {"name": "winPercent", "value": 0.724}, {"name": "playoffSeed", "value": 1}]},
+    ]}}],
+}
+
+
 def check(label: str, condition: bool) -> None:
     print(f"  {'ok' if condition else 'FAIL'}: {label}")
     if not condition:
@@ -173,6 +219,22 @@ def main() -> int:
     flat = normalize_standings(NBA, FLAT_STANDINGS_PAYLOAD)
     check("flat payload -> Overall group", len(flat) == 1 and flat[0]["group"] == "Overall")
     check("empty payload -> empty list", normalize_standings(NBA, {}) == [])
+
+    print("college football standings")
+    cfb = {row["team"]: row for row in normalize_standings(CFB, CFB_STANDINGS_PAYLOAD)}
+    utsa = cfb["UTSA Roadrunners"]
+    check("cfb losses from overall record", utsa["wins"] == 11 and utsa["losses"] == 2)
+    check("cfb played from overall record", utsa["played"] == 13)
+    check("cfb percentage is overall, not conference", abs(utsa["percentage"] - 11 / 13) < 1e-9)
+    check("cfb position from playoffSeed", utsa["position"] == 1 and cfb["Memphis Tigers"]["position"] == 2)
+    irish = cfb["Notre Dame Fighting Irish"]
+    check("independent gets real record", irish["losses"] == 1 and abs(irish["percentage"] - 11 / 12) < 1e-9)
+    check("unseeded group ranked by win %", irish["position"] == 1 and cfb["UConn Huskies"]["position"] == 2)
+
+    print("worst-first entry order")
+    east = normalize_standings(NBA, NBA_WORST_FIRST_PAYLOAD)
+    check("playoffSeed beats ESPN's list order", [r["team"] for r in east] == ["Boston Celtics", "Milwaukee Bucks"])
+    check("seed kept as position", east[1]["position"] == 15)
 
     test_scoreboard_fallback()
 
