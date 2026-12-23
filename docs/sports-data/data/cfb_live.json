@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-23T16:56:39.710615Z",
+  "refreshed_at_utc": "2026-12-23T21:47:25.557645Z",
   "dates_requested": [
     "20261222",
     "20261223",
@@ -83,22 +83,22 @@
       "date_utc": "2026-12-23T19:00Z",
       "name": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
       "short_name": "UL VS JXST",
-      "status": "Scheduled",
-      "status_short": "12/23 - 2:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "9:22 - 4th",
+      "state": "in",
+      "period": 4,
+      "clock": "9:22",
       "home_team": "Jacksonville State Gamecocks",
       "away_team": "Louisiana Ragin' Cajuns",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "18",
+      "away_score": "31",
       "home_record": "10-3",
       "away_record": "9-3",
       "venue": "Caesars Superdome",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874412/louisiana-jax-state"
+      "link": "https://www.espn.com/college-football/game?gameId=401874412"
     },
     {
       "sport": "cfb",
