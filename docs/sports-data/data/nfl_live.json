@@ -1,36 +1,35 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-22T22:37:55.926841Z",
+  "refreshed_at_utc": "2026-12-23T02:59:35.923527Z",
   "dates_requested": [
-    "20261221",
     "20261222",
-    "20261223"
+    "20261223",
+    "20261224"
   ],
   "event_count": 1,
   "events": [
     {
       "sport": "nfl",
-      "event_id": "401873139",
-      "date_utc": "2026-12-22T01:15Z",
-      "name": "New England Patriots at Kansas City Chiefs",
-      "short_name": "NE @ KC",
-      "status": "Final",
-      "status_short": "Final",
-      "state": "post",
-      "period": 4,
+      "event_id": "401873140",
+      "date_utc": "2026-12-25T01:15Z",
+      "name": "Houston Texans at Philadelphia Eagles",
+      "short_name": "HOU @ PHI",
+      "status": "Scheduled",
+      "status_short": "12/24 - 8:15 PM EST",
+      "state": "pre",
+      "period": 0,
       "clock": "0:00",
-      "home_team": "Kansas City Chiefs",
-      "away_team": "New England Patriots",
-      "home_score": "20",
-      "away_score": "23",
-      "home_record": "9-5",
-      "away_record": "8-6",
-      "venue": "Arrowhead Stadium",
+      "home_team": "Philadelphia Eagles",
+      "away_team": "Houston Texans",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "4-10",
+      "away_record": "5-9",
+      "venue": "Lincoln Financial Field",
       "broadcasts": [
-        "ESPN",
-        "ABC"
+        "Prime Video"
       ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles"
     }
   ],
   "errors": []

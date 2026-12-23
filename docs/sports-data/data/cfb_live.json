@@ -1,59 +1,13 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-22T22:37:55.926841Z",
+  "refreshed_at_utc": "2026-12-23T02:59:35.923527Z",
   "dates_requested": [
-    "20261221",
     "20261222",
-    "20261223"
+    "20261223",
+    "20261224"
   ],
   "event_count": 9,
   "events": [
-    {
-      "sport": "cfb",
-      "event_id": "401874407",
-      "date_utc": "2026-12-21T16:00Z",
-      "name": "App State Mountaineers at Middle Tennessee Blue Raiders",
-      "short_name": "APP VS MTSU",
-      "status": "Final",
-      "status_short": "Final",
-      "state": "post",
-      "period": 4,
-      "clock": "0:00",
-      "home_team": "Middle Tennessee Blue Raiders",
-      "away_team": "App State Mountaineers",
-      "home_score": "10",
-      "away_score": "45",
-      "home_record": "7-6",
-      "away_record": "8-5",
-      "venue": "Brooks Stadium (SC)",
-      "broadcasts": [
-        "ESPN"
-      ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874407/app-state-mtsu"
-    },
-    {
-      "sport": "cfb",
-      "event_id": "401874408",
-      "date_utc": "2026-12-21T19:30Z",
-      "name": "Western Michigan Broncos at Texas State Bobcats",
-      "short_name": "WMU VS TXST",
-      "status": "Final",
-      "status_short": "Final",
-      "state": "post",
-      "period": 4,
-      "clock": "0:00",
-      "home_team": "Texas State Bobcats",
-      "away_team": "Western Michigan Broncos",
-      "home_score": "65",
-      "away_score": "17",
-      "home_record": "8-5",
-      "away_record": "8-5",
-      "venue": "Albertsons Stadium",
-      "broadcasts": [
-        "ESPN"
-      ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874408/w-michigan-texas-st"
-    },
     {
       "sport": "cfb",
       "event_id": "401874409",
@@ -83,45 +37,45 @@
       "date_utc": "2026-12-22T22:00Z",
       "name": "Toledo Rockets at Georgia Southern Eagles",
       "short_name": "TOL VS GASO",
-      "status": "In Progress",
-      "status_short": "2:37 - 1st",
-      "state": "in",
-      "period": 1,
-      "clock": "2:37",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
+      "clock": "0:00",
       "home_team": "Georgia Southern Eagles",
       "away_team": "Toledo Rockets",
-      "home_score": "0",
-      "away_score": "3",
-      "home_record": "9-4",
-      "away_record": "11-2",
+      "home_score": "21",
+      "away_score": "13",
+      "home_record": "10-4",
+      "away_record": "11-3",
       "venue": "Acrisure Bounce House",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401874410"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874410/toledo-ga-southern"
     },
     {
       "sport": "cfb",
       "event_id": "401874411",
-      "date_utc": "2026-12-23T01:30Z",
+      "date_utc": "2026-12-23T01:40Z",
       "name": "Arizona State Sun Devils at Washington Huskies",
       "short_name": "ASU VS WASH",
-      "status": "Scheduled",
-      "status_short": "12/22 - 8:30 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "5:04 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "5:04",
       "home_team": "Washington Huskies",
       "away_team": "Arizona State Sun Devils",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "21",
+      "away_score": "14",
       "home_record": "8-4",
       "away_record": "6-6",
       "venue": "Independence Stadium",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874411/arizona-st-washington"
+      "link": "https://www.espn.com/college-football/game?gameId=401874411"
     },
     {
       "sport": "cfb",
@@ -214,6 +168,52 @@
         "ESPN"
       ],
       "link": "https://www.espn.com/college-football/game/_/gameId/401874414/liberty-new-mexico"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401874415",
+      "date_utc": "2026-12-24T19:30Z",
+      "name": "Wyoming Cowboys at Tulane Green Wave",
+      "short_name": "WYO VS TULN",
+      "status": "Scheduled",
+      "status_short": "12/24 - 2:30 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Tulane Green Wave",
+      "away_team": "Wyoming Cowboys",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "6-6",
+      "away_record": "7-5",
+      "venue": "University Stadium (NM)",
+      "broadcasts": [
+        "ESPN"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874415/wyoming-tulane"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401874416",
+      "date_utc": "2026-12-25T00:00Z",
+      "name": "San Diego State Aztecs at UNLV Rebels",
+      "short_name": "SDSU VS UNLV",
+      "status": "Scheduled",
+      "status_short": "12/24 - 7:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "UNLV Rebels",
+      "away_team": "San Diego State Aztecs",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "8-4",
+      "away_record": "6-7",
+      "venue": "Clarence T.C. Ching Athletics Complex",
+      "broadcasts": [
+        "ESPN"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874416/san-diego-st-unlv"
     }
   ],
   "errors": []
