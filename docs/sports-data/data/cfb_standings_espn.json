@@ -1,6 +1,6 @@
 {
   "league": "College Football",
-  "refreshed_at_utc": "2026-12-23T00:15:02.442472Z",
+  "refreshed_at_utc": "2026-12-23T16:49:56.171760Z",
   "sport": "cfb",
   "standings": [
     {
@@ -448,27 +448,27 @@
       "wins": 8
     },
     {
-      "form": "L2",
+      "form": "L3",
       "group": "Big 12 Conference",
       "losses": 6,
       "percentage": 0.5,
       "played": 12,
       "position": 7,
       "sport": "cfb",
-      "team": "Arizona State Sun Devils",
-      "team_id": "9",
+      "team": "Baylor Bears",
+      "team_id": "239",
       "wins": 6
     },
     {
-      "form": "L3",
+      "form": "L1",
       "group": "Big 12 Conference",
       "losses": 6,
       "percentage": 0.5,
       "played": 12,
       "position": 8,
       "sport": "cfb",
-      "team": "Baylor Bears",
-      "team_id": "239",
+      "team": "UCF Knights",
+      "team_id": "2116",
       "wins": 6
     },
     {
@@ -484,15 +484,15 @@
       "wins": 6
     },
     {
-      "form": "L1",
+      "form": "L3",
       "group": "Big 12 Conference",
-      "losses": 6,
-      "percentage": 0.5,
-      "played": 12,
+      "losses": 7,
+      "percentage": 0.46153846153846156,
+      "played": 13,
       "position": 10,
       "sport": "cfb",
-      "team": "UCF Knights",
-      "team_id": "2116",
+      "team": "Arizona State Sun Devils",
+      "team_id": "9",
       "wins": 6
     },
     {
@@ -652,16 +652,16 @@
       "wins": 8
     },
     {
-      "form": "W3",
+      "form": "W4",
       "group": "Big Ten Conference",
       "losses": 4,
-      "percentage": 0.6666666666666666,
-      "played": 12,
+      "percentage": 0.6923076923076923,
+      "played": 13,
       "position": 8,
       "sport": "cfb",
       "team": "Washington Huskies",
       "team_id": "264",
-      "wins": 8
+      "wins": 9
     },
     {
       "form": "L1",
@@ -928,11 +928,11 @@
       "wins": 8
     },
     {
-      "form": "W7",
+      "form": "L1",
       "group": "Mid-American Conference",
-      "losses": 2,
-      "percentage": 0.8461538461538461,
-      "played": 13,
+      "losses": 3,
+      "percentage": 0.7857142857142857,
+      "played": 14,
       "position": 1,
       "sport": "cfb",
       "team": "Toledo Rockets",
@@ -1492,16 +1492,16 @@
       "wins": 4
     },
     {
-      "form": "W7",
+      "form": "W8",
       "group": "Sun Belt Conference - Sun Belt - East",
       "losses": 4,
-      "percentage": 0.6923076923076923,
-      "played": 13,
+      "percentage": 0.7142857142857143,
+      "played": 14,
       "position": 1,
       "sport": "cfb",
       "team": "Georgia Southern Eagles",
       "team_id": "290",
-      "wins": 9
+      "wins": 10
     },
     {
       "form": "W1",
