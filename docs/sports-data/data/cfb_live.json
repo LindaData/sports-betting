@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-24T16:40:32.106187Z",
+  "refreshed_at_utc": "2026-12-24T21:44:20.398429Z",
   "dates_requested": [
     "20261223",
     "20261224",
@@ -106,22 +106,22 @@
       "date_utc": "2026-12-24T19:30Z",
       "name": "Wyoming Cowboys at Tulane Green Wave",
       "short_name": "WYO VS TULN",
-      "status": "Scheduled",
-      "status_short": "12/24 - 2:30 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "4:51 - 3rd",
+      "state": "in",
+      "period": 3,
+      "clock": "4:51",
       "home_team": "Tulane Green Wave",
       "away_team": "Wyoming Cowboys",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "10",
+      "away_score": "27",
       "home_record": "6-6",
       "away_record": "7-5",
       "venue": "University Stadium (NM)",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874415/wyoming-tulane"
+      "link": "https://www.espn.com/college-football/game?gameId=401874415"
     },
     {
       "sport": "cfb",
