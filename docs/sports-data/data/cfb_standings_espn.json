@@ -1,14 +1,14 @@
 {
   "league": "College Football",
-  "refreshed_at_utc": "2026-12-23T16:49:56.171760Z",
+  "refreshed_at_utc": "2026-12-24T16:48:00.338186Z",
   "sport": "cfb",
   "standings": [
     {
-      "form": "W4",
+      "form": "L1",
       "group": "American Conference",
-      "losses": 2,
-      "percentage": 0.8461538461538461,
-      "played": 13,
+      "losses": 3,
+      "percentage": 0.7857142857142857,
+      "played": 14,
       "position": 1,
       "sport": "cfb",
       "team": "UTSA Roadrunners",
@@ -220,27 +220,27 @@
       "wins": 8
     },
     {
-      "form": "L3",
+      "form": "W4",
       "group": "Atlantic Coast Conference",
       "losses": 5,
-      "percentage": 0.5833333333333334,
-      "played": 12,
+      "percentage": 0.6153846153846154,
+      "played": 13,
       "position": 5,
       "sport": "cfb",
-      "team": "SMU Mustangs",
-      "team_id": "2567",
-      "wins": 7
+      "team": "Stanford Cardinal",
+      "team_id": "24",
+      "wins": 8
     },
     {
-      "form": "W3",
+      "form": "L3",
       "group": "Atlantic Coast Conference",
       "losses": 5,
       "percentage": 0.5833333333333334,
       "played": 12,
       "position": 6,
       "sport": "cfb",
-      "team": "Stanford Cardinal",
-      "team_id": "24",
+      "team": "SMU Mustangs",
+      "team_id": "2567",
       "wins": 7
     },
     {
@@ -784,11 +784,11 @@
       "wins": 3
     },
     {
-      "form": "L1",
+      "form": "L2",
       "group": "Conference USA",
-      "losses": 2,
-      "percentage": 0.8461538461538461,
-      "played": 13,
+      "losses": 3,
+      "percentage": 0.7857142857142857,
+      "played": 14,
       "position": 1,
       "sport": "cfb",
       "team": "Liberty Flames",
@@ -796,11 +796,11 @@
       "wins": 11
     },
     {
-      "form": "W3",
+      "form": "L1",
       "group": "Conference USA",
-      "losses": 3,
-      "percentage": 0.7692307692307693,
-      "played": 13,
+      "losses": 4,
+      "percentage": 0.7142857142857143,
+      "played": 14,
       "position": 2,
       "sport": "cfb",
       "team": "Jacksonville State Gamecocks",
@@ -1084,16 +1084,16 @@
       "wins": 2
     },
     {
-      "form": "W3",
+      "form": "W4",
       "group": "Mountain West Conference",
       "losses": 2,
-      "percentage": 0.8461538461538461,
-      "played": 13,
+      "percentage": 0.8571428571428571,
+      "played": 14,
       "position": 1,
       "sport": "cfb",
       "team": "New Mexico Lobos",
       "team_id": "167",
-      "wins": 11
+      "wins": 12
     },
     {
       "form": "L1",
@@ -1132,16 +1132,16 @@
       "wins": 7
     },
     {
-      "form": "L1",
+      "form": "W1",
       "group": "Mountain West Conference",
       "losses": 3,
-      "percentage": 0.75,
-      "played": 12,
+      "percentage": 0.7692307692307693,
+      "played": 13,
       "position": 5,
       "sport": "cfb",
       "team": "Air Force Falcons",
       "team_id": "2005",
-      "wins": 9
+      "wins": 10
     },
     {
       "form": "L1",
@@ -1240,11 +1240,11 @@
       "wins": 8
     },
     {
-      "form": "W2",
+      "form": "L1",
       "group": "Pac-12 Conference",
-      "losses": 5,
-      "percentage": 0.5833333333333334,
-      "played": 12,
+      "losses": 6,
+      "percentage": 0.5384615384615384,
+      "played": 13,
       "position": 4,
       "sport": "cfb",
       "team": "Oregon State Beavers",
@@ -1509,7 +1509,7 @@
       "losses": 3,
       "percentage": 0.75,
       "played": 12,
-      "position": 3,
+      "position": 4,
       "sport": "cfb",
       "team": "James Madison Dukes",
       "team_id": "256",
@@ -1588,16 +1588,16 @@
       "wins": 9
     },
     {
-      "form": "W4",
+      "form": "W5",
       "group": "Sun Belt Conference - Sun Belt - West",
       "losses": 3,
-      "percentage": 0.75,
-      "played": 12,
-      "position": 4,
+      "percentage": 0.7692307692307693,
+      "played": 13,
+      "position": 3,
       "sport": "cfb",
       "team": "Louisiana Ragin' Cajuns",
       "team_id": "309",
-      "wins": 9
+      "wins": 10
     },
     {
       "form": "L1",
