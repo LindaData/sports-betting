@@ -1,10 +1,10 @@
 {
   "sport": "football",
-  "refreshed_at_utc": "2026-12-24T21:44:20.398429Z",
+  "refreshed_at_utc": "2026-12-25T01:59:25.280703Z",
   "dates_requested": [
-    "20261223",
     "20261224",
-    "20261225"
+    "20261225",
+    "20261226"
   ],
   "event_count": 0,
   "events": [],

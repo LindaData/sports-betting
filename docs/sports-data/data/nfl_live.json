@@ -1,12 +1,12 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-24T21:44:20.398429Z",
+  "refreshed_at_utc": "2026-12-25T01:59:25.280703Z",
   "dates_requested": [
-    "20261223",
     "20261224",
-    "20261225"
+    "20261225",
+    "20261226"
   ],
-  "event_count": 4,
+  "event_count": 6,
   "events": [
     {
       "sport": "nfl",
@@ -14,22 +14,22 @@
       "date_utc": "2026-12-25T01:15Z",
       "name": "Houston Texans at Philadelphia Eagles",
       "short_name": "HOU @ PHI",
-      "status": "Scheduled",
-      "status_short": "12/24 - 8:15 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "11:20 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "11:20",
       "home_team": "Philadelphia Eagles",
       "away_team": "Houston Texans",
       "home_score": "0",
-      "away_score": "0",
+      "away_score": "7",
       "home_record": "4-10",
       "away_record": "5-9",
       "venue": "Lincoln Financial Field",
       "broadcasts": [
         "Prime Video"
       ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles"
+      "link": "https://www.espn.com/nfl/game?gameId=401873140"
     },
     {
       "sport": "nfl",
@@ -99,6 +99,52 @@
         "Fox"
       ],
       "link": "https://www.espn.com/nfl/game/_/gameId/401873143/rams-seahawks"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873145",
+      "date_utc": "2026-12-26T21:30Z",
+      "name": "Cincinnati Bengals at Indianapolis Colts",
+      "short_name": "CIN @ IND",
+      "status": "Scheduled",
+      "status_short": "12/26 - 4:30 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Indianapolis Colts",
+      "away_team": "Cincinnati Bengals",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "4-10",
+      "away_record": "9-5",
+      "venue": "Lucas Oil Stadium",
+      "broadcasts": [
+        "NFL Net"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873147",
+      "date_utc": "2026-12-27T01:00Z",
+      "name": "Washington Commanders at Minnesota Vikings",
+      "short_name": "WSH @ MIN",
+      "status": "Scheduled",
+      "status_short": "12/26 - 8:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Minnesota Vikings",
+      "away_team": "Washington Commanders",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "10-4",
+      "away_record": "6-7-1",
+      "venue": "U.S. Bank Stadium",
+      "broadcasts": [
+        "NFL Net"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings"
     }
   ],
   "errors": []
