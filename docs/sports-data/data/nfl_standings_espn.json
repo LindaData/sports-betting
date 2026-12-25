@@ -1,6 +1,6 @@
 {
   "league": "NFL",
-  "refreshed_at_utc": "2026-12-24T16:48:00.338186Z",
+  "refreshed_at_utc": "2026-12-25T16:48:02.077034Z",
   "sport": "nfl",
   "standings": [
     {
@@ -100,16 +100,16 @@
       "wins": 8
     },
     {
-      "form": "L3",
+      "form": "W1",
       "group": "American Football Conference",
       "losses": 9,
-      "percentage": 0.35714287,
-      "played": 14,
+      "percentage": 0.4,
+      "played": 15,
       "position": 9,
       "sport": "nfl",
       "team": "Houston Texans",
       "team_id": "34",
-      "wins": 5
+      "wins": 6
     },
     {
       "form": "L2",
@@ -376,11 +376,11 @@
       "wins": 4
     },
     {
-      "form": "L3",
+      "form": "L4",
       "group": "National Football Conference",
-      "losses": 10,
-      "percentage": 0.2857143,
-      "played": 14,
+      "losses": 11,
+      "percentage": 0.26666668,
+      "played": 15,
       "position": 16,
       "sport": "nfl",
       "team": "Philadelphia Eagles",

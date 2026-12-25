@@ -1,5 +1,5 @@
 {
-  "dates_requested": "20261217-20270107",
+  "dates_requested": "20261218-20270108",
   "errors": [],
   "event_count": 43,
   "events": [
@@ -310,39 +310,39 @@
       "venue": "Ford Center At The Star"
     },
     {
-      "away_score": null,
+      "away_score": 34,
       "away_team": "Wyoming Cowboys",
       "away_team_id": "2751",
       "city": "Albuquerque",
       "date_utc": "2026-12-24T19:30Z",
       "game_id": "401874415",
-      "home_score": null,
+      "home_score": 26,
       "home_team": "Tulane Green Wave",
       "home_team_id": "2655",
       "league": "NCAA - Football",
       "league_id": "college-football",
       "season": "2026",
       "sport": "cfb",
-      "status": "Scheduled",
-      "status_code": "pre",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "University Stadium (NM)"
     },
     {
-      "away_score": null,
+      "away_score": 25,
       "away_team": "San Diego State Aztecs",
       "away_team_id": "21",
       "city": "Honolulu",
       "date_utc": "2026-12-25T00:00Z",
       "game_id": "401874416",
-      "home_score": null,
+      "home_score": 47,
       "home_team": "UNLV Rebels",
       "home_team_id": "2439",
       "league": "NCAA - Football",
       "league_id": "college-football",
       "season": "2026",
       "sport": "cfb",
-      "status": "Scheduled",
-      "status_code": "pre",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "Clarence T.C. Ching Athletics Complex"
     },
     {
@@ -780,8 +780,8 @@
   ],
   "league": "College Football",
   "notes": [
-    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261217-20270107&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
+    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261218-20270108&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-24T16:48:00.338186Z",
+  "refreshed_at_utc": "2026-12-25T16:48:02.077034Z",
   "sport": "cfb"
 }

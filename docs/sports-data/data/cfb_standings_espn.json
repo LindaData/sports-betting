@@ -1,6 +1,6 @@
 {
   "league": "College Football",
-  "refreshed_at_utc": "2026-12-24T16:48:00.338186Z",
+  "refreshed_at_utc": "2026-12-25T16:48:02.077034Z",
   "sport": "cfb",
   "standings": [
     {
@@ -88,27 +88,27 @@
       "wins": 8
     },
     {
-      "form": "L1",
+      "form": "L2",
       "group": "American Conference",
       "losses": 6,
       "percentage": 0.5,
       "played": 12,
       "position": 8,
       "sport": "cfb",
-      "team": "Tulane Green Wave",
-      "team_id": "2655",
+      "team": "UAB Blazers",
+      "team_id": "5",
       "wins": 6
     },
     {
       "form": "L2",
       "group": "American Conference",
-      "losses": 6,
-      "percentage": 0.5,
-      "played": 12,
+      "losses": 7,
+      "percentage": 0.46153846153846156,
+      "played": 13,
       "position": 9,
       "sport": "cfb",
-      "team": "UAB Blazers",
-      "team_id": "5",
+      "team": "Tulane Green Wave",
+      "team_id": "2655",
       "wins": 6
     },
     {
@@ -1108,28 +1108,28 @@
       "wins": 10
     },
     {
-      "form": "W3",
+      "form": "W4",
       "group": "Mountain West Conference",
       "losses": 4,
-      "percentage": 0.6666666666666666,
-      "played": 12,
+      "percentage": 0.6923076923076923,
+      "played": 13,
       "position": 3,
       "sport": "cfb",
       "team": "UNLV Rebels",
       "team_id": "2439",
-      "wins": 8
+      "wins": 9
     },
     {
-      "form": "L2",
+      "form": "W1",
       "group": "Mountain West Conference",
       "losses": 5,
-      "percentage": 0.5833333333333334,
-      "played": 12,
+      "percentage": 0.6153846153846154,
+      "played": 13,
       "position": 4,
       "sport": "cfb",
       "team": "Wyoming Cowboys",
       "team_id": "2751",
-      "wins": 7
+      "wins": 8
     },
     {
       "form": "W1",
@@ -1216,11 +1216,11 @@
       "wins": 11
     },
     {
-      "form": "L2",
+      "form": "L3",
       "group": "Pac-12 Conference",
-      "losses": 7,
-      "percentage": 0.46153846153846156,
-      "played": 13,
+      "losses": 8,
+      "percentage": 0.42857142857142855,
+      "played": 14,
       "position": 2,
       "sport": "cfb",
       "team": "San Diego State Aztecs",
