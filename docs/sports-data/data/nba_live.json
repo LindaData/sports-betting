@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-25T22:02:19.971398Z",
+  "refreshed_at_utc": "2026-12-25T22:31:51.242084Z",
   "dates_requested": [
     "20261224",
     "20261225",
@@ -38,23 +38,23 @@
       "date_utc": "2026-12-25T19:30Z",
       "name": "Miami Heat at Boston Celtics",
       "short_name": "MIA @ BOS",
-      "status": "End of Period",
-      "status_short": "End of 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "0.1",
+      "clock": "12:00",
       "home_team": "Boston Celtics",
       "away_team": "Miami Heat",
       "home_score": "131",
       "away_score": "85",
-      "home_record": "22-8",
-      "away_record": "20-10",
+      "home_record": "23-8",
+      "away_record": "20-11",
       "venue": "TD Garden",
       "broadcasts": [
         "ABC",
         "ESPN"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401909098"
+      "link": "https://www.espn.com/nba/game/_/gameId/401909098/heat-celtics"
     },
     {
       "sport": "nba",
@@ -62,15 +62,15 @@
       "date_utc": "2026-12-25T22:00Z",
       "name": "Philadelphia 76ers at Los Angeles Lakers",
       "short_name": "PHI @ LAL",
-      "status": "Scheduled",
-      "status_short": "12/25 - 5:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "5:21 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "5:21",
       "home_team": "Los Angeles Lakers",
       "away_team": "Philadelphia 76ers",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "22",
+      "away_score": "10",
       "home_record": "23-7",
       "away_record": "19-11",
       "venue": "crypto.com Arena",
@@ -78,7 +78,7 @@
         "ABC",
         "ESPN"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401909099/76ers-lakers"
+      "link": "https://www.espn.com/nba/game?gameId=401909099"
     },
     {
       "sport": "nba",
