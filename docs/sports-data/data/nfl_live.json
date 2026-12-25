@@ -1,6 +1,6 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-25T16:06:15.139046Z",
+  "refreshed_at_utc": "2026-12-25T21:24:26.608780Z",
   "dates_requested": [
     "20261224",
     "20261225",
@@ -37,17 +37,17 @@
       "date_utc": "2026-12-25T18:00Z",
       "name": "Green Bay Packers at Chicago Bears",
       "short_name": "GB @ CHI",
-      "status": "Scheduled",
-      "status_short": "12/25 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
+      "period": 4,
       "clock": "0:00",
       "home_team": "Chicago Bears",
       "away_team": "Green Bay Packers",
-      "home_score": "0",
-      "away_score": "0",
-      "home_record": "11-3",
-      "away_record": "8-6",
+      "home_score": "21",
+      "away_score": "19",
+      "home_record": "12-3",
+      "away_record": "8-7",
       "venue": "Soldier Field",
       "broadcasts": [
         "Netflix"
