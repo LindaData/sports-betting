@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-26T00:42:27.612019Z",
+  "refreshed_at_utc": "2026-12-26T01:02:31.952390Z",
   "dates_requested": [
     "20261225",
     "20261226",
@@ -62,23 +62,23 @@
       "date_utc": "2026-12-25T22:00Z",
       "name": "Philadelphia 76ers at Los Angeles Lakers",
       "short_name": "PHI @ LAL",
-      "status": "In Progress",
-      "status_short": "36.2 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "36.2",
+      "clock": "12:00",
       "home_team": "Los Angeles Lakers",
       "away_team": "Philadelphia 76ers",
-      "home_score": "101",
-      "away_score": "124",
-      "home_record": "23-7",
-      "away_record": "19-11",
+      "home_score": "104",
+      "away_score": "126",
+      "home_record": "23-8",
+      "away_record": "20-11",
       "venue": "crypto.com Arena",
       "broadcasts": [
         "ABC",
         "ESPN"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401909099"
+      "link": "https://www.espn.com/nba/game/_/gameId/401909099/76ers-lakers"
     },
     {
       "sport": "nba",
@@ -586,7 +586,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "6-23",
-      "away_record": "19-11",
+      "away_record": "20-11",
       "venue": "Intuit Dome",
       "broadcasts": [
         "NBA League Pass",
@@ -609,7 +609,7 @@
       "away_team": "Memphis Grizzlies",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "23-7",
+      "home_record": "23-8",
       "away_record": "21-11",
       "venue": "crypto.com Arena",
       "broadcasts": [

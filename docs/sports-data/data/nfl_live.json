@@ -1,6 +1,6 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-26T00:42:27.612019Z",
+  "refreshed_at_utc": "2026-12-26T01:02:31.952390Z",
   "dates_requested": [
     "20261225",
     "20261226",
@@ -37,22 +37,22 @@
       "date_utc": "2026-12-25T21:30Z",
       "name": "Buffalo Bills at Denver Broncos",
       "short_name": "BUF @ DEN",
-      "status": "In Progress",
-      "status_short": "1:25 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "1:25",
+      "clock": "0:00",
       "home_team": "Denver Broncos",
       "away_team": "Buffalo Bills",
       "home_score": "20",
-      "away_score": "17",
-      "home_record": "11-3",
-      "away_record": "12-2",
+      "away_score": "24",
+      "home_record": "11-4",
+      "away_record": "13-2",
       "venue": "Empower Field at Mile High",
       "broadcasts": [
         "Netflix"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873142"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos"
     },
     {
       "sport": "nfl",
