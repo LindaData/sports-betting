@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-26T18:02:32.667374Z",
+  "refreshed_at_utc": "2026-12-26T18:31:30.288540Z",
   "dates_requested": [
     "20261225",
     "20261226",
@@ -134,15 +134,15 @@
       "date_utc": "2026-12-26T18:00Z",
       "name": "Portland Trail Blazers at Washington Wizards",
       "short_name": "POR @ WSH",
-      "status": "Scheduled",
-      "status_short": "12/26 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "2:38 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "2:38",
       "home_team": "Washington Wizards",
       "away_team": "Portland Trail Blazers",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "27",
+      "away_score": "19",
       "home_record": "11-20",
       "away_record": "17-13",
       "venue": "Capital One Arena",
@@ -152,7 +152,7 @@
         "BlazerVision",
         "MNMT"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910187/trail-blazers-wizards"
+      "link": "https://www.espn.com/nba/game?gameId=401910187"
     },
     {
       "sport": "nba",
