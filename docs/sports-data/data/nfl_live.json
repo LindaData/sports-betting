@@ -1,6 +1,6 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-26T03:02:34.931407Z",
+  "refreshed_at_utc": "2026-12-26T03:31:50.290513Z",
   "dates_requested": [
     "20261225",
     "20261226",
@@ -61,10 +61,10 @@
       "name": "Los Angeles Rams at Seattle Seahawks",
       "short_name": "LAR @ SEA",
       "status": "In Progress",
-      "status_short": "10:48 - 3rd",
+      "status_short": "13:16 - 4th",
       "state": "in",
-      "period": 3,
-      "clock": "10:48",
+      "period": 4,
+      "clock": "13:16",
       "home_team": "Seattle Seahawks",
       "away_team": "Los Angeles Rams",
       "home_score": "10",
