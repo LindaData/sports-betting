@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-26T01:02:31.952390Z",
+  "refreshed_at_utc": "2026-12-26T01:32:21.235168Z",
   "dates_requested": [
     "20261225",
     "20261226",
@@ -86,15 +86,15 @@
       "date_utc": "2026-12-26T01:00Z",
       "name": "Oklahoma City Thunder at Minnesota Timberwolves",
       "short_name": "OKC @ MIN",
-      "status": "Scheduled",
-      "status_short": "12/25 - 8:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "3:31 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "3:31",
       "home_team": "Minnesota Timberwolves",
       "away_team": "Oklahoma City Thunder",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "20",
+      "away_score": "22",
       "home_record": "21-10",
       "away_record": "16-14",
       "venue": "Target Center",
@@ -102,7 +102,7 @@
         "ABC",
         "ESPN"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401909100/thunder-timberwolves"
+      "link": "https://www.espn.com/nba/game?gameId=401909100"
     },
     {
       "sport": "nba",
