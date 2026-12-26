@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-26T20:31:35.735185Z",
+  "refreshed_at_utc": "2026-12-26T21:02:15.152125Z",
   "dates_requested": [
     "20261225",
     "20261226",
@@ -134,17 +134,17 @@
       "date_utc": "2026-12-26T18:00Z",
       "name": "Portland Trail Blazers at Washington Wizards",
       "short_name": "POR @ WSH",
-      "status": "In Progress",
-      "status_short": "19.0 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "19.0",
+      "clock": "12:00",
       "home_team": "Washington Wizards",
       "away_team": "Portland Trail Blazers",
       "home_score": "123",
-      "away_score": "112",
-      "home_record": "11-20",
-      "away_record": "17-13",
+      "away_score": "113",
+      "home_record": "12-20",
+      "away_record": "17-14",
       "venue": "Capital One Arena",
       "broadcasts": [
         "NBA League Pass",
@@ -152,7 +152,7 @@
         "BlazerVision",
         "MNMT"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910187"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910187/trail-blazers-wizards"
     },
     {
       "sport": "nba",
@@ -160,22 +160,22 @@
       "date_utc": "2026-12-26T20:30Z",
       "name": "Charlotte Hornets at Atlanta Hawks",
       "short_name": "CHA @ ATL",
-      "status": "Scheduled",
-      "status_short": "12/26 - 3:30 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "2:09 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "2:09",
       "home_team": "Atlanta Hawks",
       "away_team": "Charlotte Hornets",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "35",
+      "away_score": "29",
       "home_record": "18-11",
       "away_record": "11-18",
       "venue": "State Farm Arena",
       "broadcasts": [
         "NBA League Pass"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910188/hornets-hawks"
+      "link": "https://www.espn.com/nba/game?gameId=401910188"
     },
     {
       "sport": "nba",
@@ -368,7 +368,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "14-17",
-      "away_record": "11-20",
+      "away_record": "12-20",
       "venue": "Rocket Arena",
       "broadcasts": [
         "NBA League Pass",
@@ -490,7 +490,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "17-13",
-      "away_record": "17-13",
+      "away_record": "17-14",
       "venue": "Little Caesars Arena",
       "broadcasts": [
         "NBA League Pass",

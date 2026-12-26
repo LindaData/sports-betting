@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-26T20:31:35.735185Z",
+  "refreshed_at_utc": "2026-12-26T21:02:15.152125Z",
   "dates_requested": [
     "20261225",
     "20261226",
@@ -37,11 +37,11 @@
       "date_utc": "2026-12-26T19:00Z",
       "name": "James Madison Dukes at Pittsburgh Panthers",
       "short_name": "JMU VS PITT",
-      "status": "In Progress",
-      "status_short": "4:32 - 2nd",
+      "status": "Halftime",
+      "status_short": "Halftime",
       "state": "in",
       "period": 2,
-      "clock": "4:32",
+      "clock": "0:00",
       "home_team": "Pittsburgh Panthers",
       "away_team": "James Madison Dukes",
       "home_score": "10",
@@ -60,22 +60,22 @@
       "date_utc": "2026-12-26T20:30Z",
       "name": "Illinois Fighting Illini at North Carolina Tar Heels",
       "short_name": "ILL VS UNC",
-      "status": "Scheduled",
-      "status_short": "12/26 - 3:30 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "3:49 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "3:49",
       "home_team": "North Carolina Tar Heels",
       "away_team": "Illinois Fighting Illini",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "7",
+      "away_score": "7",
       "home_record": "6-6",
       "away_record": "6-6",
       "venue": "Bank of America Stadium",
       "broadcasts": [
         "ABC"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874419/illinois-north-carolina"
+      "link": "https://www.espn.com/college-football/game?gameId=401874419"
     },
     {
       "sport": "cfb",
