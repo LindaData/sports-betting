@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-26T17:02:37.896749Z",
+  "refreshed_at_utc": "2026-12-26T17:31:47.593618Z",
   "dates_requested": [
     "20261225",
     "20261226",
@@ -14,11 +14,11 @@
       "date_utc": "2026-12-26T17:00Z",
       "name": "Virginia Cavaliers at Northwestern Wildcats",
       "short_name": "UVA VS NU",
-      "status": "Scheduled",
-      "status_short": "12/26 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "5:20 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "5:20",
       "home_team": "Northwestern Wildcats",
       "away_team": "Virginia Cavaliers",
       "home_score": "0",
@@ -29,7 +29,7 @@
       "broadcasts": [
         "ABC"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874417/virginia-northwestern"
+      "link": "https://www.espn.com/college-football/game?gameId=401874417"
     },
     {
       "sport": "cfb",
