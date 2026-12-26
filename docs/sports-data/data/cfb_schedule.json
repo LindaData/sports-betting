@@ -1,62 +1,8 @@
 {
-  "dates_requested": "20261218-20270108",
+  "dates_requested": "20261219-20270109",
   "errors": [],
-  "event_count": 43,
+  "event_count": 40,
   "events": [
-    {
-      "away_score": 42,
-      "away_team": "UConn Huskies",
-      "away_team_id": "41",
-      "city": "Boca Raton",
-      "date_utc": "2026-12-18T16:00Z",
-      "game_id": "401874405",
-      "home_score": 17,
-      "home_team": "Florida Atlantic Owls",
-      "home_team_id": "2226",
-      "league": "NCAA - Football",
-      "league_id": "college-football",
-      "season": "2026",
-      "sport": "cfb",
-      "status": "Final",
-      "status_code": "FT",
-      "venue": "Flagler Credit Union Stadium"
-    },
-    {
-      "away_score": 27,
-      "away_team": "Cincinnati Bearcats",
-      "away_team_id": "2132",
-      "city": "Tampa",
-      "date_utc": "2026-12-18T19:30Z",
-      "game_id": "401874406",
-      "home_score": 37,
-      "home_team": "Alabama Crimson Tide",
-      "home_team_id": "333",
-      "league": "NCAA - Football",
-      "league_id": "college-football",
-      "season": "2026",
-      "sport": "cfb",
-      "status": "Final",
-      "status_code": "FT",
-      "venue": "Raymond James Stadium"
-    },
-    {
-      "away_score": 21,
-      "away_team": "Indiana Hoosiers",
-      "away_team_id": "84",
-      "city": "Provo",
-      "date_utc": "2026-12-19T01:00Z",
-      "game_id": "401874295",
-      "home_score": 31,
-      "home_team": "BYU Cougars",
-      "home_team_id": "252",
-      "league": "NCAA - Football",
-      "league_id": "college-football",
-      "season": "2026",
-      "sport": "cfb",
-      "status": "Final",
-      "status_code": "FT",
-      "venue": "LaVell Edwards Stadium"
-    },
     {
       "away_score": 25,
       "away_team": "Iowa Hawkeyes",
@@ -780,8 +726,8 @@
   ],
   "league": "College Football",
   "notes": [
-    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261218-20270108&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
+    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261219-20270109&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-25T16:48:02.077034Z",
+  "refreshed_at_utc": "2026-12-26T15:51:02.695243Z",
   "sport": "cfb"
 }
