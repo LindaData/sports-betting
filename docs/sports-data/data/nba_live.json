@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-26T06:03:54.288298Z",
+  "refreshed_at_utc": "2026-12-26T06:36:49.318299Z",
   "dates_requested": [
     "20261225",
     "20261226",
@@ -110,23 +110,23 @@
       "date_utc": "2026-12-26T03:30Z",
       "name": "Denver Nuggets at Golden State Warriors",
       "short_name": "DEN @ GS",
-      "status": "In Progress",
-      "status_short": "0.1 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "0.1",
+      "clock": "12:00",
       "home_team": "Golden State Warriors",
       "away_team": "Denver Nuggets",
       "home_score": "108",
       "away_score": "116",
-      "home_record": "15-15",
-      "away_record": "16-12",
+      "home_record": "15-16",
+      "away_record": "17-12",
       "venue": "Chase Center",
       "broadcasts": [
         "ABC",
         "ESPN"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401909101"
+      "link": "https://www.espn.com/nba/game/_/gameId/401909101/nuggets-warriors"
     },
     {
       "sport": "nba",
@@ -537,7 +537,7 @@
       "away_team": "Indiana Pacers",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "16-12",
+      "home_record": "17-12",
       "away_record": "13-17",
       "venue": "Ball Arena",
       "broadcasts": [
@@ -561,7 +561,7 @@
       "away_team": "Minnesota Timberwolves",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "15-15",
+      "home_record": "15-16",
       "away_record": "21-11",
       "venue": "Chase Center",
       "broadcasts": [
