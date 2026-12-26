@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-26T22:31:41.499926Z",
+  "refreshed_at_utc": "2026-12-26T23:02:13.879574Z",
   "dates_requested": [
     "20261225",
     "20261226",
@@ -37,22 +37,22 @@
       "date_utc": "2026-12-26T19:00Z",
       "name": "James Madison Dukes at Pittsburgh Panthers",
       "short_name": "JMU VS PITT",
-      "status": "In Progress",
-      "status_short": "2:48 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "2:48",
+      "clock": "0:00",
       "home_team": "Pittsburgh Panthers",
       "away_team": "James Madison Dukes",
       "home_score": "17",
       "away_score": "31",
-      "home_record": "6-6",
-      "away_record": "9-3",
+      "home_record": "6-7",
+      "away_record": "10-3",
       "venue": "Fenway Park",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401874418"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874418/james-madison-pitt"
     },
     {
       "sport": "cfb",
@@ -60,15 +60,15 @@
       "date_utc": "2026-12-26T20:30Z",
       "name": "Illinois Fighting Illini at North Carolina Tar Heels",
       "short_name": "ILL VS UNC",
-      "status": "In Progress",
-      "status_short": "12:03 - 3rd",
+      "status": "End of Period",
+      "status_short": "End of 3rd",
       "state": "in",
       "period": 3,
-      "clock": "12:03",
+      "clock": "0:00",
       "home_team": "North Carolina Tar Heels",
       "away_team": "Illinois Fighting Illini",
       "home_score": "7",
-      "away_score": "21",
+      "away_score": "28",
       "home_record": "6-6",
       "away_record": "6-6",
       "venue": "Bank of America Stadium",
@@ -83,14 +83,14 @@
       "date_utc": "2026-12-26T22:30Z",
       "name": "Marshall Thundering Herd at Central Michigan Chippewas",
       "short_name": "MRSH VS CMU",
-      "status": "Scheduled",
-      "status_short": "12/26 - 5:30 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "4:44 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "4:44",
       "home_team": "Central Michigan Chippewas",
       "away_team": "Marshall Thundering Herd",
-      "home_score": "0",
+      "home_score": "7",
       "away_score": "0",
       "home_record": "6-6",
       "away_record": "7-5",
@@ -98,7 +98,7 @@
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874420/marshall-c-michigan"
+      "link": "https://www.espn.com/college-football/game?gameId=401874420"
     },
     {
       "sport": "cfb",

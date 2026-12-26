@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-26T22:31:41.499926Z",
+  "refreshed_at_utc": "2026-12-26T23:02:13.879574Z",
   "dates_requested": [
     "20261225",
     "20261226",
@@ -160,22 +160,22 @@
       "date_utc": "2026-12-26T20:30Z",
       "name": "Charlotte Hornets at Atlanta Hawks",
       "short_name": "CHA @ ATL",
-      "status": "In Progress",
-      "status_short": "6:58 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "6:58",
+      "clock": "0.0",
       "home_team": "Atlanta Hawks",
       "away_team": "Charlotte Hornets",
-      "home_score": "99",
-      "away_score": "100",
-      "home_record": "18-11",
-      "away_record": "11-18",
+      "home_score": "107",
+      "away_score": "111",
+      "home_record": "18-12",
+      "away_record": "12-18",
       "venue": "State Farm Arena",
       "broadcasts": [
         "NBA League Pass"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910188"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910188/hornets-hawks"
     },
     {
       "sport": "nba",
@@ -184,14 +184,14 @@
       "name": "Indiana Pacers at Utah Jazz",
       "short_name": "IND @ UTAH",
       "status": "In Progress",
-      "status_short": "3:16 - 1st",
+      "status_short": "2:47 - 2nd",
       "state": "in",
-      "period": 1,
-      "clock": "3:16",
+      "period": 2,
+      "clock": "2:47",
       "home_team": "Utah Jazz",
       "away_team": "Indiana Pacers",
-      "home_score": "11",
-      "away_score": "20",
+      "home_score": "42",
+      "away_score": "52",
       "home_record": "8-23",
       "away_record": "13-17",
       "venue": "Delta Center",
@@ -393,7 +393,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "20-11",
-      "away_record": "11-18",
+      "away_record": "12-18",
       "venue": "Kaseya Center",
       "broadcasts": [
         "NBA League Pass"
@@ -514,7 +514,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "27-6",
-      "away_record": "18-11",
+      "away_record": "18-12",
       "venue": "Frost Bank Center",
       "broadcasts": [
         "NBA League Pass",
