@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-26T23:02:13.879574Z",
+  "refreshed_at_utc": "2026-12-26T23:31:23.583127Z",
   "dates_requested": [
     "20261225",
     "20261226",
@@ -14,11 +14,11 @@
       "date_utc": "2026-12-26T23:00Z",
       "name": "Tampa Bay Lightning at Florida Panthers",
       "short_name": "TB @ FLA",
-      "status": "Scheduled",
-      "status_short": "12/26 - 6:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "8:25 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "8:25",
       "home_team": "Florida Panthers",
       "away_team": "Tampa Bay Lightning",
       "home_score": "0",
@@ -31,7 +31,7 @@
         "Scripps Sports",
         "The Spot - MTN"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401892994/lightning-panthers"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401892994"
     },
     {
       "sport": "nhl",
