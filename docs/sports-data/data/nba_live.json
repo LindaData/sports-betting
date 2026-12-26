@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-26T03:31:50.290513Z",
+  "refreshed_at_utc": "2026-12-26T04:02:46.598633Z",
   "dates_requested": [
     "20261225",
     "20261226",
@@ -86,23 +86,23 @@
       "date_utc": "2026-12-26T01:00Z",
       "name": "Oklahoma City Thunder at Minnesota Timberwolves",
       "short_name": "OKC @ MIN",
-      "status": "In Progress",
-      "status_short": "14.9 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "14.9",
+      "clock": "0.0",
       "home_team": "Minnesota Timberwolves",
       "away_team": "Oklahoma City Thunder",
-      "home_score": "106",
-      "away_score": "112",
-      "home_record": "21-10",
-      "away_record": "16-14",
+      "home_score": "107",
+      "away_score": "114",
+      "home_record": "21-11",
+      "away_record": "17-14",
       "venue": "Target Center",
       "broadcasts": [
         "ABC",
         "ESPN"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401909100"
+      "link": "https://www.espn.com/nba/game/_/gameId/401909100/thunder-timberwolves"
     },
     {
       "sport": "nba",
@@ -110,15 +110,15 @@
       "date_utc": "2026-12-26T03:30Z",
       "name": "Denver Nuggets at Golden State Warriors",
       "short_name": "DEN @ GS",
-      "status": "Scheduled",
-      "status_short": "12/25 - 10:30 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "2:58 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "2:58",
       "home_team": "Golden State Warriors",
       "away_team": "Denver Nuggets",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "18",
+      "away_score": "19",
       "home_record": "15-15",
       "away_record": "16-12",
       "venue": "Chase Center",
@@ -126,7 +126,7 @@
         "ABC",
         "ESPN"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401909101/nuggets-warriors"
+      "link": "https://www.espn.com/nba/game?gameId=401909101"
     },
     {
       "sport": "nba",
@@ -343,7 +343,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "22-8",
-      "away_record": "16-14",
+      "away_record": "17-14",
       "venue": "Toyota Center (Houston)",
       "broadcasts": [
         "NBA League Pass",
@@ -562,7 +562,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "15-15",
-      "away_record": "21-10",
+      "away_record": "21-11",
       "venue": "Chase Center",
       "broadcasts": [
         "NBA League Pass",
