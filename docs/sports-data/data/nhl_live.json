@@ -1,12 +1,12 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-25T23:31:26.264686Z",
+  "refreshed_at_utc": "2026-12-26T00:06:06.827179Z",
   "dates_requested": [
-    "20261224",
     "20261225",
-    "20261226"
+    "20261226",
+    "20261227"
   ],
-  "event_count": 11,
+  "event_count": 18,
   "events": [
     {
       "sport": "nhl",
@@ -278,6 +278,180 @@
         "Scripps Sports"
       ],
       "link": "https://www.espn.com/nhl/game/_/gameId/401893004/golden-knights-sharks"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893005",
+      "date_utc": "2026-12-27T20:00Z",
+      "name": "Philadelphia Flyers at Chicago Blackhawks",
+      "short_name": "PHI @ CHI",
+      "status": "Scheduled",
+      "status_short": "12/27 - 3:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Chicago Blackhawks",
+      "away_team": "Philadelphia Flyers",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "13-21-2",
+      "away_record": "15-17-7",
+      "venue": "United Center",
+      "broadcasts": [
+        "ESPN+",
+        "NBC Sports Phil",
+        "CHSN"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893005/flyers-blackhawks"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893007",
+      "date_utc": "2026-12-27T22:00Z",
+      "name": "New York Rangers at St. Louis Blues",
+      "short_name": "NYR @ STL",
+      "status": "Scheduled",
+      "status_short": "12/27 - 5:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "St. Louis Blues",
+      "away_team": "New York Rangers",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "21-14-4",
+      "away_record": "19-16-3",
+      "venue": "Enterprise Center",
+      "broadcasts": [
+        "ESPN+",
+        "MSG2",
+        "Blues App",
+        "BN+"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893007/rangers-blues"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893006",
+      "date_utc": "2026-12-27T23:00Z",
+      "name": "Edmonton Oilers at Columbus Blue Jackets",
+      "short_name": "EDM @ CBJ",
+      "status": "Scheduled",
+      "status_short": "12/27 - 6:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Columbus Blue Jackets",
+      "away_team": "Edmonton Oilers",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "18-17-1",
+      "away_record": "27-8-4",
+      "venue": "Nationwide Arena",
+      "broadcasts": [
+        "ESPN+",
+        "CBJNHL"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893006/oilers-blue-jackets"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893008",
+      "date_utc": "2026-12-28T00:00Z",
+      "name": "Dallas Stars at Montreal Canadiens",
+      "short_name": "DAL @ MTL",
+      "status": "Scheduled",
+      "status_short": "12/27 - 7:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Montreal Canadiens",
+      "away_team": "Dallas Stars",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "18-12-8",
+      "away_record": "22-12-2",
+      "venue": "Bell Centre",
+      "broadcasts": [
+        "ESPN+",
+        "Prime Video (Local)"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893008/stars-canadiens"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893009",
+      "date_utc": "2026-12-28T00:00Z",
+      "name": "Boston Bruins at New Jersey Devils",
+      "short_name": "BOS @ NJ",
+      "status": "Scheduled",
+      "status_short": "12/27 - 7:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "New Jersey Devils",
+      "away_team": "Boston Bruins",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "27-11-0",
+      "away_record": "19-17-1",
+      "venue": "Prudential Center",
+      "broadcasts": [
+        "ESPN+",
+        "MSGSN",
+        "NESN"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893009/bruins-devils"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893010",
+      "date_utc": "2026-12-28T00:00Z",
+      "name": "Ottawa Senators at New York Islanders",
+      "short_name": "OTT @ NYI",
+      "status": "Scheduled",
+      "status_short": "12/27 - 7:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "New York Islanders",
+      "away_team": "Ottawa Senators",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "18-12-7",
+      "away_record": "23-10-5",
+      "venue": "UBS Arena",
+      "broadcasts": [
+        "ESPN+",
+        "MSG2"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893010/senators-islanders"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893011",
+      "date_utc": "2026-12-28T01:00Z",
+      "name": "Colorado Avalanche at Anaheim Ducks",
+      "short_name": "COL @ ANA",
+      "status": "Scheduled",
+      "status_short": "12/27 - 8:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Anaheim Ducks",
+      "away_team": "Colorado Avalanche",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "18-18-3",
+      "away_record": "22-9-5",
+      "venue": "Honda Center",
+      "broadcasts": [
+        "ESPN+",
+        "KTTV",
+        "Prime Video (Local)",
+        "Altitude 2 Sports"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893011/avalanche-ducks"
     }
   ],
   "errors": []
