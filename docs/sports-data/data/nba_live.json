@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-27T05:31:30.213024Z",
+  "refreshed_at_utc": "2026-12-27T06:03:58.861966Z",
   "dates_requested": [
     "20261226",
     "20261227",
@@ -188,24 +188,24 @@
       "date_utc": "2026-12-27T03:30Z",
       "name": "Memphis Grizzlies at LA Clippers",
       "short_name": "MEM @ LAC",
-      "status": "In Progress",
-      "status_short": "10:07 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "10:07",
+      "clock": "0.0",
       "home_team": "LA Clippers",
       "away_team": "Memphis Grizzlies",
-      "home_score": "79",
-      "away_score": "102",
-      "home_record": "6-23",
-      "away_record": "21-11",
+      "home_score": "100",
+      "away_score": "122",
+      "home_record": "6-24",
+      "away_record": "22-11",
       "venue": "Intuit Dome",
       "broadcasts": [
         "NBA League Pass",
         "DAZN MEM",
         "ClipperVision"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910194"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910194/grizzlies-clippers"
     },
     {
       "sport": "nba",
@@ -465,7 +465,7 @@
       "away_team": "Philadelphia 76ers",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "6-23",
+      "home_record": "6-24",
       "away_record": "20-11",
       "venue": "Intuit Dome",
       "broadcasts": [
@@ -490,7 +490,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "23-8",
-      "away_record": "21-11",
+      "away_record": "22-11",
       "venue": "crypto.com Arena",
       "broadcasts": [
         "NBA TV",
