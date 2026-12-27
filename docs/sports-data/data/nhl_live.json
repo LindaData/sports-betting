@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-27T03:02:57.247419Z",
+  "refreshed_at_utc": "2026-12-27T03:32:05.289079Z",
   "dates_requested": [
     "20261226",
     "20261227",
@@ -187,14 +187,14 @@
       "name": "Columbus Blue Jackets at Washington Capitals",
       "short_name": "CBJ @ WSH",
       "status": "In Progress",
-      "status_short": "18:25 - 3rd",
+      "status_short": "3:16 - 3rd",
       "state": "in",
       "period": 3,
-      "clock": "18:25",
+      "clock": "3:16",
       "home_team": "Washington Capitals",
       "away_team": "Columbus Blue Jackets",
       "home_score": "5",
-      "away_score": "3",
+      "away_score": "4",
       "home_record": "19-15-0",
       "away_record": "18-17-1",
       "venue": "Capital One Arena",
@@ -211,11 +211,11 @@
       "date_utc": "2026-12-27T03:00Z",
       "name": "Vancouver Canucks at Calgary Flames",
       "short_name": "VAN @ CGY",
-      "status": "Scheduled",
-      "status_short": "12/26 - 10:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "8:17 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "8:17",
       "home_team": "Calgary Flames",
       "away_team": "Vancouver Canucks",
       "home_score": "0",
@@ -226,7 +226,7 @@
       "broadcasts": [
         "ESPN+"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893002/canucks-flames"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893002"
     },
     {
       "sport": "nhl",
@@ -234,11 +234,11 @@
       "date_utc": "2026-12-27T03:00Z",
       "name": "Utah Mammoth at Los Angeles Kings",
       "short_name": "UTA @ LA",
-      "status": "Scheduled",
-      "status_short": "12/26 - 10:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "3:54 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "3:54",
       "home_team": "Los Angeles Kings",
       "away_team": "Utah Mammoth",
       "home_score": "0",
@@ -252,7 +252,7 @@
         "Mammoth+",
         "ABTV"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893003/mammoth-kings"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893003"
     },
     {
       "sport": "nhl",
@@ -260,15 +260,15 @@
       "date_utc": "2026-12-27T03:00Z",
       "name": "Vegas Golden Knights at San Jose Sharks",
       "short_name": "VGK @ SJ",
-      "status": "Scheduled",
-      "status_short": "12/26 - 10:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "7:15 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "7:15",
       "home_team": "San Jose Sharks",
       "away_team": "Vegas Golden Knights",
       "home_score": "0",
-      "away_score": "0",
+      "away_score": "1",
       "home_record": "19-18-3",
       "away_record": "20-9-9",
       "venue": "SAP Center at San Jose",
@@ -277,7 +277,7 @@
         "NBC Sports BA",
         "Scripps Sports"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893004/golden-knights-sharks"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893004"
     },
     {
       "sport": "nhl",
