@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-27T21:02:10.543908Z",
+  "refreshed_at_utc": "2026-12-27T21:31:33.914849Z",
   "dates_requested": [
     "20261226",
     "20261227",
@@ -285,11 +285,11 @@
       "date_utc": "2026-12-27T20:00Z",
       "name": "Philadelphia Flyers at Chicago Blackhawks",
       "short_name": "PHI @ CHI",
-      "status": "End of Period",
-      "status_short": "End of 1st",
+      "status": "In Progress",
+      "status_short": "6:51 - 2nd",
       "state": "in",
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "6:51",
       "home_team": "Chicago Blackhawks",
       "away_team": "Philadelphia Flyers",
       "home_score": "0",
