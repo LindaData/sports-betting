@@ -1,12 +1,12 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-26T23:31:23.583127Z",
+  "refreshed_at_utc": "2026-12-27T00:06:36.722544Z",
   "dates_requested": [
-    "20261225",
     "20261226",
-    "20261227"
+    "20261227",
+    "20261228"
   ],
-  "event_count": 18,
+  "event_count": 25,
   "events": [
     {
       "sport": "nhl",
@@ -15,13 +15,13 @@
       "name": "Tampa Bay Lightning at Florida Panthers",
       "short_name": "TB @ FLA",
       "status": "In Progress",
-      "status_short": "8:25 - 1st",
+      "status_short": "19:23 - 2nd",
       "state": "in",
-      "period": 1,
-      "clock": "8:25",
+      "period": 2,
+      "clock": "19:23",
       "home_team": "Florida Panthers",
       "away_team": "Tampa Bay Lightning",
-      "home_score": "0",
+      "home_score": "1",
       "away_score": "0",
       "home_record": "21-11-5",
       "away_record": "20-12-5",
@@ -39,11 +39,11 @@
       "date_utc": "2026-12-27T00:00Z",
       "name": "New York Islanders at Boston Bruins",
       "short_name": "NYI @ BOS",
-      "status": "Scheduled",
-      "status_short": "12/26 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "20:00 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "20:00",
       "home_team": "Boston Bruins",
       "away_team": "New York Islanders",
       "home_score": "0",
@@ -56,7 +56,7 @@
         "MSGSN",
         "NESN"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401892995/islanders-bruins"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401892995"
     },
     {
       "sport": "nhl",
@@ -64,11 +64,11 @@
       "date_utc": "2026-12-27T00:00Z",
       "name": "New Jersey Devils at Buffalo Sabres",
       "short_name": "NJ @ BUF",
-      "status": "Scheduled",
-      "status_short": "12/26 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "20:00 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "20:00",
       "home_team": "Buffalo Sabres",
       "away_team": "New Jersey Devils",
       "home_score": "0",
@@ -81,7 +81,7 @@
         "MSG",
         "MSGB"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401892996/devils-sabres"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401892996"
     },
     {
       "sport": "nhl",
@@ -112,11 +112,11 @@
       "date_utc": "2026-12-27T00:00Z",
       "name": "Pittsburgh Penguins at Carolina Hurricanes",
       "short_name": "PIT @ CAR",
-      "status": "Scheduled",
-      "status_short": "12/26 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "20:00 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "20:00",
       "home_team": "Carolina Hurricanes",
       "away_team": "Pittsburgh Penguins",
       "home_score": "0",
@@ -129,7 +129,7 @@
         "CARNHL",
         "WRAL-TV"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401892999/penguins-hurricanes"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401892999"
     },
     {
       "sport": "nhl",
@@ -452,6 +452,177 @@
         "Altitude 2 Sports"
       ],
       "link": "https://www.espn.com/nhl/game/_/gameId/401893011/avalanche-ducks"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893012",
+      "date_utc": "2026-12-28T19:00Z",
+      "name": "Vegas Golden Knights at Minnesota Wild",
+      "short_name": "VGK @ MIN",
+      "status": "Scheduled",
+      "status_short": "12/28 - 2:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Minnesota Wild",
+      "away_team": "Vegas Golden Knights",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "24-8-7",
+      "away_record": "20-9-9",
+      "venue": "Grand Casino Arena",
+      "broadcasts": [
+        "ESPN+",
+        "Scripps Sports",
+        "MINNHL"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893012/golden-knights-wild"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893013",
+      "date_utc": "2026-12-29T00:00Z",
+      "name": "Detroit Red Wings at Buffalo Sabres",
+      "short_name": "DET @ BUF",
+      "status": "Scheduled",
+      "status_short": "12/28 - 7:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Buffalo Sabres",
+      "away_team": "Detroit Red Wings",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "19-13-5",
+      "away_record": "14-18-5",
+      "venue": "KeyBank Center",
+      "broadcasts": [
+        "ESPN+",
+        "MSGB",
+        "DSN"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893013/red-wings-sabres"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893014",
+      "date_utc": "2026-12-29T00:00Z",
+      "name": "Nashville Predators at Florida Panthers",
+      "short_name": "NSH @ FLA",
+      "status": "Scheduled",
+      "status_short": "12/28 - 7:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Florida Panthers",
+      "away_team": "Nashville Predators",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "21-11-5",
+      "away_record": "19-10-8",
+      "venue": "Amerant Bank Arena",
+      "broadcasts": [
+        "ESPN+",
+        "Scripps Sports"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893014/predators-panthers"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893015",
+      "date_utc": "2026-12-29T00:00Z",
+      "name": "Edmonton Oilers at Washington Capitals",
+      "short_name": "EDM @ WSH",
+      "status": "Scheduled",
+      "status_short": "12/28 - 7:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Washington Capitals",
+      "away_team": "Edmonton Oilers",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "19-15-0",
+      "away_record": "27-8-4",
+      "venue": "Capital One Arena",
+      "broadcasts": [
+        "ESPN+",
+        "MNMT"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893015/oilers-capitals"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893016",
+      "date_utc": "2026-12-29T00:00Z",
+      "name": "Tampa Bay Lightning at Carolina Hurricanes",
+      "short_name": "TB @ CAR",
+      "status": "Scheduled",
+      "status_short": "12/28 - 7:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Carolina Hurricanes",
+      "away_team": "Tampa Bay Lightning",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "27-6-3",
+      "away_record": "20-12-5",
+      "venue": "Lenovo Center",
+      "broadcasts": [
+        "ESPN+",
+        "The Spot - MTN",
+        "CARNHL"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893016/lightning-hurricanes"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893017",
+      "date_utc": "2026-12-29T01:00Z",
+      "name": "San Jose Sharks at Winnipeg Jets",
+      "short_name": "SJ @ WPG",
+      "status": "Scheduled",
+      "status_short": "12/28 - 8:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Winnipeg Jets",
+      "away_team": "San Jose Sharks",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "19-15-5",
+      "away_record": "19-18-3",
+      "venue": "Canada Life Centre",
+      "broadcasts": [
+        "ESPN+",
+        "NBC Sports BA"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893017/sharks-jets"
+    },
+    {
+      "sport": "nhl",
+      "event_id": "401893018",
+      "date_utc": "2026-12-29T02:30Z",
+      "name": "Los Angeles Kings at Vancouver Canucks",
+      "short_name": "LA @ VAN",
+      "status": "Scheduled",
+      "status_short": "12/28 - 9:30 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Vancouver Canucks",
+      "away_team": "Los Angeles Kings",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "8-29-2",
+      "away_record": "15-17-3",
+      "venue": "Rogers Arena",
+      "broadcasts": [
+        "ESPN+",
+        "ABTV"
+      ],
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893018/kings-canucks"
     }
   ],
   "errors": []
