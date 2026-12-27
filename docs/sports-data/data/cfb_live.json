@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-27T03:32:05.289079Z",
+  "refreshed_at_utc": "2026-12-27T04:02:47.614186Z",
   "dates_requested": [
     "20261226",
     "20261227",
@@ -106,22 +106,22 @@
       "date_utc": "2026-12-27T00:30Z",
       "name": "Minnesota Golden Gophers at UCF Knights",
       "short_name": "MINN VS UCF",
-      "status": "In Progress",
-      "status_short": "4:36 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "4:36",
+      "clock": "0:00",
       "home_team": "UCF Knights",
       "away_team": "Minnesota Golden Gophers",
-      "home_score": "17",
+      "home_score": "24",
       "away_score": "3",
-      "home_record": "6-6",
-      "away_record": "6-6",
+      "home_record": "7-6",
+      "away_record": "6-7",
       "venue": "Mountain America Stadium",
       "broadcasts": [
         "ABC"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401874422"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874422/minnesota-ucf"
     },
     {
       "sport": "cfb",
