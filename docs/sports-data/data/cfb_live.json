@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-27T00:06:36.722544Z",
+  "refreshed_at_utc": "2026-12-27T00:44:41.252061Z",
   "dates_requested": [
     "20261226",
     "20261227",
@@ -83,14 +83,14 @@
       "date_utc": "2026-12-26T22:30Z",
       "name": "Marshall Thundering Herd at Central Michigan Chippewas",
       "short_name": "MRSH VS CMU",
-      "status": "Halftime",
-      "status_short": "Halftime",
+      "status": "In Progress",
+      "status_short": "8:56 - 3rd",
       "state": "in",
-      "period": 2,
-      "clock": "0:00",
+      "period": 3,
+      "clock": "8:56",
       "home_team": "Central Michigan Chippewas",
       "away_team": "Marshall Thundering Herd",
-      "home_score": "17",
+      "home_score": "24",
       "away_score": "21",
       "home_record": "6-6",
       "away_record": "7-5",
@@ -106,11 +106,11 @@
       "date_utc": "2026-12-27T00:30Z",
       "name": "Minnesota Golden Gophers at UCF Knights",
       "short_name": "MINN VS UCF",
-      "status": "Scheduled",
-      "status_short": "12/26 - 7:30 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "10:41 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "10:41",
       "home_team": "UCF Knights",
       "away_team": "Minnesota Golden Gophers",
       "home_score": "0",
@@ -121,7 +121,7 @@
       "broadcasts": [
         "ABC"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874422/minnesota-ucf"
+      "link": "https://www.espn.com/college-football/game?gameId=401874422"
     },
     {
       "sport": "cfb",
