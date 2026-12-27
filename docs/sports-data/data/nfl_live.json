@@ -1,6 +1,6 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-27T18:02:46.520865Z",
+  "refreshed_at_utc": "2026-12-27T18:31:43.293089Z",
   "dates_requested": [
     "20261226",
     "20261227",
@@ -60,22 +60,22 @@
       "date_utc": "2026-12-27T18:00Z",
       "name": "Tampa Bay Buccaneers at Atlanta Falcons",
       "short_name": "TB @ ATL",
-      "status": "Scheduled",
-      "status_short": "12/27 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "15:00 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "15:00",
       "home_team": "Atlanta Falcons",
       "away_team": "Tampa Bay Buccaneers",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "3",
+      "away_score": "7",
       "home_record": "4-10",
       "away_record": "5-9",
       "venue": "Mercedes-Benz Stadium",
       "broadcasts": [
         "CBS"
       ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873146/buccaneers-falcons"
+      "link": "https://www.espn.com/nfl/game?gameId=401873146"
     },
     {
       "sport": "nfl",
@@ -83,22 +83,22 @@
       "date_utc": "2026-12-27T18:00Z",
       "name": "Los Angeles Chargers at Miami Dolphins",
       "short_name": "LAC @ MIA",
-      "status": "Scheduled",
-      "status_short": "12/27 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "2:41 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "2:41",
       "home_team": "Miami Dolphins",
       "away_team": "Los Angeles Chargers",
       "home_score": "0",
-      "away_score": "0",
+      "away_score": "3",
       "home_record": "1-13",
       "away_record": "2-12",
       "venue": "Hard Rock Stadium",
       "broadcasts": [
         "Fox"
       ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins"
+      "link": "https://www.espn.com/nfl/game?gameId=401873150"
     },
     {
       "sport": "nfl",
@@ -107,21 +107,21 @@
       "name": "Arizona Cardinals at New Orleans Saints",
       "short_name": "ARI @ NO",
       "status": "In Progress",
-      "status_short": "15:00 - 1st",
+      "status_short": "6:04 - 1st",
       "state": "in",
       "period": 1,
-      "clock": "15:00",
+      "clock": "6:04",
       "home_team": "New Orleans Saints",
       "away_team": "Arizona Cardinals",
       "home_score": "0",
-      "away_score": "0",
+      "away_score": "3",
       "home_record": "4-10",
       "away_record": "4-10",
       "venue": "Caesars Superdome",
       "broadcasts": [
         "Fox"
       ],
-      "link": ""
+      "link": "https://www.espn.com/nfl/game?gameId=401873148"
     },
     {
       "sport": "nfl",
@@ -129,14 +129,14 @@
       "date_utc": "2026-12-27T18:00Z",
       "name": "New England Patriots at New York Jets",
       "short_name": "NE @ NYJ",
-      "status": "Scheduled",
-      "status_short": "12/27 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "1:27 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "1:27",
       "home_team": "New York Jets",
       "away_team": "New England Patriots",
-      "home_score": "0",
+      "home_score": "7",
       "away_score": "0",
       "home_record": "5-9",
       "away_record": "8-6",
@@ -144,7 +144,7 @@
       "broadcasts": [
         "CBS"
       ],
-      "link": ""
+      "link": "https://www.espn.com/nfl/game?gameId=401873151"
     },
     {
       "sport": "nfl",
@@ -152,11 +152,11 @@
       "date_utc": "2026-12-27T18:00Z",
       "name": "Carolina Panthers at Pittsburgh Steelers",
       "short_name": "CAR @ PIT",
-      "status": "Scheduled",
-      "status_short": "12/27 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "4:29 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "4:29",
       "home_team": "Pittsburgh Steelers",
       "away_team": "Carolina Panthers",
       "home_score": "0",
@@ -167,7 +167,7 @@
       "broadcasts": [
         "Fox"
       ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873144/panthers-steelers"
+      "link": "https://www.espn.com/nfl/game?gameId=401873144"
     },
     {
       "sport": "nfl",
@@ -175,22 +175,22 @@
       "date_utc": "2026-12-27T18:00Z",
       "name": "Cleveland Browns at Baltimore Ravens",
       "short_name": "CLE @ BAL",
-      "status": "Scheduled",
-      "status_short": "12/27 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "4:37 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "4:37",
       "home_team": "Baltimore Ravens",
       "away_team": "Cleveland Browns",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "7",
+      "away_score": "3",
       "home_record": "4-9-1",
       "away_record": "8-6",
       "venue": "M&T Bank Stadium",
       "broadcasts": [
         "CBS"
       ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens"
+      "link": "https://www.espn.com/nfl/game?gameId=401873149"
     },
     {
       "sport": "nfl",
