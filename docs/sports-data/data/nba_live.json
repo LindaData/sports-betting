@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-27T06:03:58.861966Z",
+  "refreshed_at_utc": "2026-12-27T06:36:40.105288Z",
   "dates_requested": [
     "20261226",
     "20261227",
@@ -192,7 +192,7 @@
       "status_short": "Final",
       "state": "post",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "home_team": "LA Clippers",
       "away_team": "Memphis Grizzlies",
       "home_score": "100",
