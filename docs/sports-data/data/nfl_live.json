@@ -1,6 +1,6 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-27T04:02:47.614186Z",
+  "refreshed_at_utc": "2026-12-27T04:31:33.682022Z",
   "dates_requested": [
     "20261226",
     "20261227",
@@ -37,22 +37,22 @@
       "date_utc": "2026-12-27T01:00Z",
       "name": "Washington Commanders at Minnesota Vikings",
       "short_name": "WSH @ MIN",
-      "status": "In Progress",
-      "status_short": "1:52 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "1:52",
+      "clock": "0:00",
       "home_team": "Minnesota Vikings",
       "away_team": "Washington Commanders",
       "home_score": "10",
       "away_score": "17",
-      "home_record": "10-4",
-      "away_record": "6-7-1",
+      "home_record": "10-5",
+      "away_record": "7-7-1",
       "venue": "U.S. Bank Stadium",
       "broadcasts": [
         "NFL Net"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873147"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings"
     },
     {
       "sport": "nfl",
