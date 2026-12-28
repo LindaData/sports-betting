@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-28T21:31:27.096556Z",
+  "refreshed_at_utc": "2026-12-28T22:02:42.805106Z",
   "dates_requested": [
     "20261227",
     "20261228",
@@ -188,24 +188,24 @@
       "date_utc": "2026-12-28T19:00Z",
       "name": "Vegas Golden Knights at Minnesota Wild",
       "short_name": "VGK @ MIN",
-      "status": "In Progress",
-      "status_short": "3:01 - 3rd",
-      "state": "in",
-      "period": 3,
-      "clock": "3:01",
+      "status": "Final",
+      "status_short": "Final/OT",
+      "state": "post",
+      "period": 4,
+      "clock": "0:00",
       "home_team": "Minnesota Wild",
       "away_team": "Vegas Golden Knights",
-      "home_score": "3",
+      "home_score": "4",
       "away_score": "3",
-      "home_record": "24-9-7",
-      "away_record": "20-9-10",
+      "home_record": "25-9-7",
+      "away_record": "20-9-11",
       "venue": "Grand Casino Arena",
       "broadcasts": [
         "ESPN+",
         "Scripps Sports",
         "MINNHL"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893012"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893012/golden-knights-wild"
     },
     {
       "sport": "nhl",
@@ -491,7 +491,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "14-21-2",
-      "away_record": "20-9-10",
+      "away_record": "20-9-11",
       "venue": "United Center",
       "broadcasts": [
         "ESPN+",
