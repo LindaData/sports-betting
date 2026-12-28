@@ -1,59 +1,13 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-27T23:31:50.190882Z",
+  "refreshed_at_utc": "2026-12-28T00:06:35.990390Z",
   "dates_requested": [
-    "20261226",
     "20261227",
-    "20261228"
+    "20261228",
+    "20261229"
   ],
-  "event_count": 12,
+  "event_count": 10,
   "events": [
-    {
-      "sport": "nfl",
-      "event_id": "401873145",
-      "date_utc": "2026-12-26T21:30Z",
-      "name": "Cincinnati Bengals at Indianapolis Colts",
-      "short_name": "CIN @ IND",
-      "status": "Final",
-      "status_short": "Final",
-      "state": "post",
-      "period": 4,
-      "clock": "0:00",
-      "home_team": "Indianapolis Colts",
-      "away_team": "Cincinnati Bengals",
-      "home_score": "23",
-      "away_score": "41",
-      "home_record": "4-11",
-      "away_record": "10-5",
-      "venue": "Lucas Oil Stadium",
-      "broadcasts": [
-        "NFL Net"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts"
-    },
-    {
-      "sport": "nfl",
-      "event_id": "401873147",
-      "date_utc": "2026-12-27T01:00Z",
-      "name": "Washington Commanders at Minnesota Vikings",
-      "short_name": "WSH @ MIN",
-      "status": "Final",
-      "status_short": "Final",
-      "state": "post",
-      "period": 4,
-      "clock": "0:00",
-      "home_team": "Minnesota Vikings",
-      "away_team": "Washington Commanders",
-      "home_score": "10",
-      "away_score": "17",
-      "home_record": "10-5",
-      "away_record": "7-7-1",
-      "venue": "U.S. Bank Stadium",
-      "broadcasts": [
-        "NFL Net"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings"
-    },
     {
       "sport": "nfl",
       "event_id": "401873146",
@@ -198,22 +152,22 @@
       "date_utc": "2026-12-27T21:05Z",
       "name": "Tennessee Titans at Las Vegas Raiders",
       "short_name": "TEN @ LV",
-      "status": "In Progress",
-      "status_short": "11:19 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "11:19",
+      "clock": "0:00",
       "home_team": "Las Vegas Raiders",
       "away_team": "Tennessee Titans",
       "home_score": "16",
-      "away_score": "3",
-      "home_record": "5-9",
-      "away_record": "3-11",
+      "away_score": "10",
+      "home_record": "6-9",
+      "away_record": "3-12",
       "venue": "Allegiant Stadium",
       "broadcasts": [
         "Fox"
       ],
-      "link": "https://www.espn.com/nfl/game?gameId=401873152"
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders"
     },
     {
       "sport": "nfl",
@@ -222,14 +176,14 @@
       "name": "San Francisco 49ers at Kansas City Chiefs",
       "short_name": "SF @ KC",
       "status": "In Progress",
-      "status_short": "15:00 - 4th",
+      "status_short": "3:22 - 4th",
       "state": "in",
       "period": 4,
-      "clock": "15:00",
+      "clock": "3:22",
       "home_team": "Kansas City Chiefs",
       "away_team": "San Francisco 49ers",
-      "home_score": "13",
-      "away_score": "6",
+      "home_score": "20",
+      "away_score": "9",
       "home_record": "9-5",
       "away_record": "13-1",
       "venue": "Arrowhead Stadium",
