@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-28T22:31:19.765450Z",
+  "refreshed_at_utc": "2026-12-28T23:02:10.006751Z",
   "dates_requested": [
     "20261227",
     "20261228",
@@ -38,10 +38,10 @@
       "name": "Duke Blue Devils at Arizona Wildcats",
       "short_name": "DUKE VS ARIZ",
       "status": "In Progress",
-      "status_short": "6:46 - 1st",
+      "status_short": "9:36 - 2nd",
       "state": "in",
-      "period": 1,
-      "clock": "6:46",
+      "period": 2,
+      "clock": "9:36",
       "home_team": "Arizona Wildcats",
       "away_team": "Duke Blue Devils",
       "home_score": "0",
