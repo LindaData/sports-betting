@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-28T00:06:35.990390Z",
+  "refreshed_at_utc": "2026-12-28T00:46:39.051946Z",
   "dates_requested": [
     "20261227",
     "20261228",
@@ -39,17 +39,17 @@
       "date_utc": "2026-12-27T22:00Z",
       "name": "New York Rangers at St. Louis Blues",
       "short_name": "NYR @ STL",
-      "status": "In Progress",
-      "status_short": "18:53 - 3rd",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 3,
-      "clock": "18:53",
+      "clock": "0:00",
       "home_team": "St. Louis Blues",
       "away_team": "New York Rangers",
-      "home_score": "1",
-      "away_score": "3",
-      "home_record": "21-14-4",
-      "away_record": "19-16-3",
+      "home_score": "2",
+      "away_score": "4",
+      "home_record": "21-15-4",
+      "away_record": "20-16-3",
       "venue": "Enterprise Center",
       "broadcasts": [
         "ESPN+",
@@ -57,7 +57,7 @@
         "Blues App",
         "BN+"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893007"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893007/rangers-blues"
     },
     {
       "sport": "nhl",
@@ -65,11 +65,11 @@
       "date_utc": "2026-12-27T23:00Z",
       "name": "Edmonton Oilers at Columbus Blue Jackets",
       "short_name": "EDM @ CBJ",
-      "status": "In Progress",
-      "status_short": "15:53 - 2nd",
+      "status": "End of Period",
+      "status_short": "End of 2nd",
       "state": "in",
       "period": 2,
-      "clock": "15:53",
+      "clock": "0:00",
       "home_team": "Columbus Blue Jackets",
       "away_team": "Edmonton Oilers",
       "home_score": "1",
@@ -89,15 +89,15 @@
       "date_utc": "2026-12-28T00:00Z",
       "name": "Dallas Stars at Montreal Canadiens",
       "short_name": "DAL @ MTL",
-      "status": "Scheduled",
-      "status_short": "12/27 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "0:18 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "0:18",
       "home_team": "Montreal Canadiens",
       "away_team": "Dallas Stars",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "1",
+      "away_score": "1",
       "home_record": "19-12-8",
       "away_record": "22-12-2",
       "venue": "Bell Centre",
@@ -105,7 +105,7 @@
         "ESPN+",
         "Prime Video (Local)"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893008/stars-canadiens"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893008"
     },
     {
       "sport": "nhl",
@@ -113,15 +113,15 @@
       "date_utc": "2026-12-28T00:00Z",
       "name": "Boston Bruins at New Jersey Devils",
       "short_name": "BOS @ NJ",
-      "status": "Scheduled",
-      "status_short": "12/27 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
+      "status": "In Progress",
+      "status_short": "End of 1st",
+      "state": "in",
+      "period": 1,
       "clock": "0:00",
       "home_team": "New Jersey Devils",
       "away_team": "Boston Bruins",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "1",
+      "away_score": "1",
       "home_record": "27-12-0",
       "away_record": "20-17-1",
       "venue": "Prudential Center",
@@ -130,7 +130,7 @@
         "MSGSN",
         "NESN"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893009/bruins-devils"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893009"
     },
     {
       "sport": "nhl",
@@ -138,15 +138,15 @@
       "date_utc": "2026-12-28T00:00Z",
       "name": "Ottawa Senators at New York Islanders",
       "short_name": "OTT @ NYI",
-      "status": "Scheduled",
-      "status_short": "12/27 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
+      "status": "End of Period",
+      "status_short": "End of 1st",
+      "state": "in",
+      "period": 1,
       "clock": "0:00",
       "home_team": "New York Islanders",
       "away_team": "Ottawa Senators",
       "home_score": "0",
-      "away_score": "0",
+      "away_score": "1",
       "home_record": "18-13-7",
       "away_record": "23-10-5",
       "venue": "UBS Arena",
@@ -154,7 +154,7 @@
         "ESPN+",
         "MSG2"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893010/senators-islanders"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893010"
     },
     {
       "sport": "nhl",
@@ -441,7 +441,7 @@
       "away_team": "Detroit Red Wings",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "19-16-3",
+      "home_record": "20-16-3",
       "away_record": "14-19-5",
       "venue": "Madison Square Garden",
       "broadcasts": [
@@ -540,7 +540,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "22-9-5",
-      "away_record": "21-14-4",
+      "away_record": "21-15-4",
       "venue": "Ball Arena",
       "broadcasts": [
         "ESPN+",
