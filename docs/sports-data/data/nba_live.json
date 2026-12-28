@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-28T04:03:10.614593Z",
+  "refreshed_at_utc": "2026-12-28T04:35:03.687531Z",
   "dates_requested": [
     "20261227",
     "20261228",
@@ -237,7 +237,7 @@
       "status_short": "Final",
       "state": "post",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "home_team": "Golden State Warriors",
       "away_team": "Minnesota Timberwolves",
       "home_score": "105",
@@ -257,23 +257,23 @@
       "date_utc": "2026-12-28T02:00Z",
       "name": "Philadelphia 76ers at LA Clippers",
       "short_name": "PHI @ LAC",
-      "status": "In Progress",
-      "status_short": "5:24 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "5:24",
+      "clock": "0.0",
       "home_team": "LA Clippers",
       "away_team": "Philadelphia 76ers",
-      "home_score": "101",
-      "away_score": "102",
-      "home_record": "6-24",
-      "away_record": "20-11",
+      "home_score": "117",
+      "away_score": "119",
+      "home_record": "6-25",
+      "away_record": "21-11",
       "venue": "Intuit Dome",
       "broadcasts": [
         "NBA League Pass",
         "ClipperVision"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910205"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910205/76ers-clippers"
     },
     {
       "sport": "nba",
@@ -281,17 +281,17 @@
       "date_utc": "2026-12-28T02:00Z",
       "name": "Memphis Grizzlies at Los Angeles Lakers",
       "short_name": "MEM @ LAL",
-      "status": "In Progress",
-      "status_short": "8:59 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "8:59",
+      "clock": "0.0",
       "home_team": "Los Angeles Lakers",
       "away_team": "Memphis Grizzlies",
-      "home_score": "91",
-      "away_score": "77",
-      "home_record": "23-8",
-      "away_record": "22-11",
+      "home_score": "110",
+      "away_score": "98",
+      "home_record": "24-8",
+      "away_record": "22-12",
       "venue": "crypto.com Arena",
       "broadcasts": [
         "NBA TV",
@@ -299,7 +299,7 @@
         "Spectrum Sports Net +",
         "DAZN MEM"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910206"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910206/grizzlies-lakers"
     },
     {
       "sport": "nba",
@@ -462,7 +462,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "14-18",
-      "away_record": "6-24",
+      "away_record": "6-25",
       "venue": "Gainbridge Fieldhouse",
       "broadcasts": [
         "NBA League Pass",
@@ -509,7 +509,7 @@
       "away_team": "San Antonio Spurs",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "22-11",
+      "home_record": "22-12",
       "away_record": "28-6",
       "venue": "FedExForum",
       "broadcasts": [
@@ -588,7 +588,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "4-26",
-      "away_record": "20-11",
+      "away_record": "21-11",
       "venue": "Golden 1 Center",
       "broadcasts": [
         "NBA League Pass"
@@ -610,7 +610,7 @@
       "away_team": "Houston Rockets",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "23-8",
+      "home_record": "24-8",
       "away_record": "22-9",
       "venue": "crypto.com Arena",
       "broadcasts": [
