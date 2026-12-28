@@ -1,7 +1,7 @@
 {
-  "dates_requested": "20261220-20270110",
+  "dates_requested": "20261221-20270111",
   "errors": [],
-  "event_count": 35,
+  "event_count": 36,
   "events": [
     {
       "away_score": 45,
@@ -632,12 +632,30 @@
       "status": "Scheduled",
       "status_code": "pre",
       "venue": "Simmons Bank Liberty Stadium"
+    },
+    {
+      "away_score": null,
+      "away_team": "South Dakota State Jackrabbits",
+      "away_team_id": "2571",
+      "city": "Nashville",
+      "date_utc": "2027-01-12T00:30Z",
+      "game_id": "401934117",
+      "home_score": null,
+      "home_team": "Montana State Bobcats",
+      "home_team_id": "147",
+      "league": "NCAA - Football",
+      "league_id": "college-football",
+      "season": "2026",
+      "sport": "cfb",
+      "status": "Scheduled",
+      "status_code": "pre",
+      "venue": "FirstBank Stadium"
     }
   ],
   "league": "College Football",
   "notes": [
-    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261220-20270110&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
+    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261221-20270111&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-27T09:40:34.906124Z",
+  "refreshed_at_utc": "2026-12-28T09:40:38.669042Z",
   "sport": "cfb"
 }
