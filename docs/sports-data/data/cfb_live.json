@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-28T19:02:05.819317Z",
+  "refreshed_at_utc": "2026-12-28T19:31:21.985002Z",
   "dates_requested": [
     "20261227",
     "20261228",
@@ -14,22 +14,22 @@
       "date_utc": "2026-12-28T19:00Z",
       "name": "Army Black Knights at Virginia Tech Hokies",
       "short_name": "ARMY VS VT",
-      "status": "Scheduled",
-      "status_short": "12/28 - 2:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "3:19 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "3:19",
       "home_team": "Virginia Tech Hokies",
       "away_team": "Army Black Knights",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "7",
+      "away_score": "7",
       "home_record": "6-6",
       "away_record": "7-5",
       "venue": "Navy-Marine Corps Memorial Stadium",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874423/army-virginia-tech"
+      "link": "https://www.espn.com/college-football/game?gameId=401874423"
     },
     {
       "sport": "cfb",
