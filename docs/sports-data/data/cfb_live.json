@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-29T23:02:32.154336Z",
+  "refreshed_at_utc": "2026-12-29T23:31:22.986505Z",
   "dates_requested": [
     "20261228",
     "20261229",
@@ -84,19 +84,19 @@
       "name": "Oklahoma State Cowboys at Clemson Tigers",
       "short_name": "OKST VS CLEM",
       "status": "In Progress",
-      "status_short": "5:55 - 1st",
+      "status_short": "12:39 - 2nd",
       "state": "in",
-      "period": 1,
-      "clock": "5:55",
+      "period": 2,
+      "clock": "12:39",
       "home_team": "Clemson Tigers",
       "away_team": "Oklahoma State Cowboys",
       "home_score": "0",
-      "away_score": "7",
+      "away_score": "14",
       "home_record": "8-4",
       "away_record": "8-4",
       "venue": "Camping World Stadium",
       "broadcasts": [
-        "ESPN2"
+        "ESPN"
       ],
       "link": "https://www.espn.com/college-football/game?gameId=401874425"
     },
