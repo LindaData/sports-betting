@@ -1,6 +1,6 @@
 {
   "league": "NFL",
-  "refreshed_at_utc": "2026-12-28T09:40:38.669042Z",
+  "refreshed_at_utc": "2026-12-29T09:40:32.383895Z",
   "sport": "nfl",
   "standings": [
     {
@@ -220,40 +220,40 @@
       "wins": 12
     },
     {
-      "form": "W1",
-      "group": "National Football Conference",
-      "losses": 5,
-      "percentage": 0.60714287,
-      "played": 14,
-      "position": 3,
-      "sport": "nfl",
-      "team": "New York Giants",
-      "team_id": "19",
-      "wins": 8
-    },
-    {
       "form": "W3",
       "group": "National Football Conference",
       "losses": 6,
       "percentage": 0.6,
       "played": 15,
-      "position": 4,
+      "position": 3,
       "sport": "nfl",
       "team": "Carolina Panthers",
       "team_id": "29",
       "wins": 9
     },
     {
-      "form": "W3",
+      "form": "L1",
+      "group": "National Football Conference",
+      "losses": 6,
+      "percentage": 0.56666666,
+      "played": 15,
+      "position": 4,
+      "sport": "nfl",
+      "team": "New York Giants",
+      "team_id": "19",
+      "wins": 8
+    },
+    {
+      "form": "W4",
       "group": "National Football Conference",
       "losses": 3,
-      "percentage": 0.78571427,
-      "played": 14,
+      "percentage": 0.8,
+      "played": 15,
       "position": 5,
       "sport": "nfl",
       "team": "Detroit Lions",
       "team_id": "8",
-      "wins": 11
+      "wins": 12
     },
     {
       "form": "L2",

@@ -1,6 +1,6 @@
 {
   "league": "College Football",
-  "refreshed_at_utc": "2026-12-28T09:40:38.669042Z",
+  "refreshed_at_utc": "2026-12-29T09:40:32.383895Z",
   "sport": "cfb",
   "standings": [
     {
@@ -40,12 +40,24 @@
       "wins": 8
     },
     {
-      "form": "L1",
+      "form": "W3",
       "group": "American Conference",
       "losses": 5,
       "percentage": 0.6153846153846154,
       "played": 13,
       "position": 4,
+      "sport": "cfb",
+      "team": "Army Black Knights",
+      "team_id": "349",
+      "wins": 8
+    },
+    {
+      "form": "L1",
+      "group": "American Conference",
+      "losses": 5,
+      "percentage": 0.6153846153846154,
+      "played": 13,
+      "position": 5,
       "sport": "cfb",
       "team": "Florida Atlantic Owls",
       "team_id": "2226",
@@ -57,22 +69,10 @@
       "losses": 5,
       "percentage": 0.5833333333333334,
       "played": 12,
-      "position": 5,
+      "position": 6,
       "sport": "cfb",
       "team": "East Carolina Pirates",
       "team_id": "151",
-      "wins": 7
-    },
-    {
-      "form": "W2",
-      "group": "American Conference",
-      "losses": 5,
-      "percentage": 0.5833333333333334,
-      "played": 12,
-      "position": 6,
-      "sport": "cfb",
-      "team": "Army Black Knights",
-      "team_id": "349",
       "wins": 7
     },
     {
@@ -256,11 +256,11 @@
       "wins": 7
     },
     {
-      "form": "L3",
+      "form": "L4",
       "group": "Atlantic Coast Conference",
-      "losses": 5,
-      "percentage": 0.5833333333333334,
-      "played": 12,
+      "losses": 6,
+      "percentage": 0.5384615384615384,
+      "played": 13,
       "position": 8,
       "sport": "cfb",
       "team": "Duke Blue Devils",
@@ -306,25 +306,25 @@
     {
       "form": "L4",
       "group": "Atlantic Coast Conference",
-      "losses": 6,
-      "percentage": 0.5,
-      "played": 12,
+      "losses": 7,
+      "percentage": 0.46153846153846156,
+      "played": 13,
       "position": 12,
       "sport": "cfb",
-      "team": "Virginia Tech Hokies",
-      "team_id": "259",
+      "team": "Pittsburgh Panthers",
+      "team_id": "221",
       "wins": 6
     },
     {
-      "form": "L4",
+      "form": "L5",
       "group": "Atlantic Coast Conference",
       "losses": 7,
       "percentage": 0.46153846153846156,
       "played": 13,
       "position": 13,
       "sport": "cfb",
-      "team": "Pittsburgh Panthers",
-      "team_id": "221",
+      "team": "Virginia Tech Hokies",
+      "team_id": "259",
       "wins": 6
     },
     {
@@ -412,16 +412,16 @@
       "wins": 11
     },
     {
-      "form": "W2",
+      "form": "W3",
       "group": "Big 12 Conference",
       "losses": 3,
-      "percentage": 0.75,
-      "played": 12,
+      "percentage": 0.7692307692307693,
+      "played": 13,
       "position": 4,
       "sport": "cfb",
       "team": "Arizona Wildcats",
       "team_id": "12",
-      "wins": 9
+      "wins": 10
     },
     {
       "form": "W2",

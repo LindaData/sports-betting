@@ -1,44 +1,8 @@
 {
-  "dates_requested": "20261221-20270111",
+  "dates_requested": "20261222-20270112",
   "errors": [],
-  "event_count": 36,
+  "event_count": 34,
   "events": [
-    {
-      "away_score": 45,
-      "away_team": "App State Mountaineers",
-      "away_team_id": "2026",
-      "city": "Conway",
-      "date_utc": "2026-12-21T16:00Z",
-      "game_id": "401874407",
-      "home_score": 10,
-      "home_team": "Middle Tennessee Blue Raiders",
-      "home_team_id": "2393",
-      "league": "NCAA - Football",
-      "league_id": "college-football",
-      "season": "2026",
-      "sport": "cfb",
-      "status": "Final",
-      "status_code": "FT",
-      "venue": "Brooks Stadium (SC)"
-    },
-    {
-      "away_score": 17,
-      "away_team": "Western Michigan Broncos",
-      "away_team_id": "2711",
-      "city": "Boise",
-      "date_utc": "2026-12-21T19:30Z",
-      "game_id": "401874408",
-      "home_score": 65,
-      "home_team": "Texas State Bobcats",
-      "home_team_id": "326",
-      "league": "NCAA - Football",
-      "league_id": "college-football",
-      "season": "2026",
-      "sport": "cfb",
-      "status": "Final",
-      "status_code": "FT",
-      "venue": "Albertsons Stadium"
-    },
     {
       "away_score": 9,
       "away_team": "Delaware Blue Hens",
@@ -292,39 +256,39 @@
       "venue": "Mountain America Stadium"
     },
     {
-      "away_score": null,
+      "away_score": 34,
       "away_team": "Army Black Knights",
       "away_team_id": "349",
       "city": "Annapolis",
       "date_utc": "2026-12-28T19:00Z",
       "game_id": "401874423",
-      "home_score": null,
+      "home_score": 18,
       "home_team": "Virginia Tech Hokies",
       "home_team_id": "259",
       "league": "NCAA - Football",
       "league_id": "college-football",
       "season": "2026",
       "sport": "cfb",
-      "status": "Scheduled",
-      "status_code": "pre",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "Navy-Marine Corps Memorial Stadium"
     },
     {
-      "away_score": null,
+      "away_score": 14,
       "away_team": "Duke Blue Devils",
       "away_team_id": "150",
       "city": "San Diego",
       "date_utc": "2026-12-28T22:00Z",
       "game_id": "401915453",
-      "home_score": null,
+      "home_score": 24,
       "home_team": "Arizona Wildcats",
       "home_team_id": "12",
       "league": "NCAA - Football",
       "league_id": "college-football",
       "season": "2026",
       "sport": "cfb",
-      "status": "Scheduled",
-      "status_code": "pre",
+      "status": "Final",
+      "status_code": "FT",
       "venue": "Snapdragon Stadium"
     },
     {
@@ -654,8 +618,8 @@
   ],
   "league": "College Football",
   "notes": [
-    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261221-20270111&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
+    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261222-20270112&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
   ],
-  "refreshed_at_utc": "2026-12-28T09:40:38.669042Z",
+  "refreshed_at_utc": "2026-12-29T09:40:32.383895Z",
   "sport": "cfb"
 }
