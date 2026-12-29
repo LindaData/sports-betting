@@ -1,6 +1,6 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-29T02:44:20.849295Z",
+  "refreshed_at_utc": "2026-12-29T03:04:32.931838Z",
   "dates_requested": [
     "20261228",
     "20261229",
@@ -14,11 +14,11 @@
       "date_utc": "2026-12-29T01:15Z",
       "name": "New York Giants at Detroit Lions",
       "short_name": "NYG @ DET",
-      "status": "Halftime",
-      "status_short": "Halftime",
+      "status": "In Progress",
+      "status_short": "13:10 - 3rd",
       "state": "in",
-      "period": 2,
-      "clock": "0:00",
+      "period": 3,
+      "clock": "13:10",
       "home_team": "Detroit Lions",
       "away_team": "New York Giants",
       "home_score": "14",
