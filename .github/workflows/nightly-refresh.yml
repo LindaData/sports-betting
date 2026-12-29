@@ -2,8 +2,10 @@ name: Nightly Data And Model Refresh
 
 on:
   schedule:
-    # Run at both possible UTC offsets, then keep only the 2 AM Eastern run.
-    - cron: "30 6,7 * * *"
+    # Once a day, 2:30 AM Eastern in winter (3:30 AM in summer). GitHub often
+    # starts scheduled runs hours late, so the old "only at 2 AM Eastern"
+    # check skipped almost every run.
+    - cron: "30 7 * * *"
   workflow_dispatch:
 
 permissions:
@@ -21,13 +23,8 @@ jobs:
         id: schedule
         shell: bash
         run: |
-          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          elif [[ "$(TZ=America/New_York date +%H)" == "02" ]]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "run=false" >> "$GITHUB_OUTPUT"
-          fi
+          # One schedule entry and manual runs: always run.
+          echo "run=true" >> "$GITHUB_OUTPUT"
 
       - name: Checkout
         if: steps.schedule.outputs.run == 'true'
@@ -49,6 +46,13 @@ jobs:
       - name: Setup Quarto
         if: steps.schedule.outputs.run == 'true'
         uses: quarto-dev/quarto-actions/setup@v2
+
+      # reticulate depends on the png package, which builds from source and
+      # needs the libpng headers. The ubuntu-26.04 runner doesn't ship them,
+      # so "Install R packages" failed with "png.h: No such file or directory".
+      - name: Install system libraries
+        if: steps.schedule.outputs.run == 'true'
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libpng-dev
 
       - name: Cache project R library
         if: steps.schedule.outputs.run == 'true'
