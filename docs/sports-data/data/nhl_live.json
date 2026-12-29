@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-29T03:41:00.481250Z",
+  "refreshed_at_utc": "2026-12-29T04:08:53.295972Z",
   "dates_requested": [
     "20261228",
     "20261229",
@@ -162,10 +162,10 @@
       "name": "Los Angeles Kings at Vancouver Canucks",
       "short_name": "LA @ VAN",
       "status": "In Progress",
-      "status_short": "20:00 - 2nd",
+      "status_short": "4:14 - 2nd",
       "state": "in",
       "period": 2,
-      "clock": "20:00",
+      "clock": "4:14",
       "home_team": "Vancouver Canucks",
       "away_team": "Los Angeles Kings",
       "home_score": "2",
