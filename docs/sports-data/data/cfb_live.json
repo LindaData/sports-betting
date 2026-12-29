@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-29T19:02:09.617803Z",
+  "refreshed_at_utc": "2026-12-29T19:31:37.958035Z",
   "dates_requested": [
     "20261228",
     "20261229",
@@ -60,22 +60,22 @@
       "date_utc": "2026-12-29T19:00Z",
       "name": "East Carolina Pirates at South Carolina Gamecocks",
       "short_name": "ECU VS SC",
-      "status": "Scheduled",
-      "status_short": "12/29 - 2:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "6:11 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "6:11",
       "home_team": "South Carolina Gamecocks",
       "away_team": "East Carolina Pirates",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "7",
+      "away_score": "14",
       "home_record": "6-6",
       "away_record": "7-5",
       "venue": "Protective Stadium",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874424/east-carolina-south-carolina"
+      "link": "https://www.espn.com/college-football/game?gameId=401874424"
     },
     {
       "sport": "cfb",
