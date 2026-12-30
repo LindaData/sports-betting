@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-30T18:02:36.644541Z",
+  "refreshed_at_utc": "2026-12-30T18:32:20.329551Z",
   "dates_requested": [
     "20261229",
     "20261230",
@@ -83,11 +83,11 @@
       "date_utc": "2026-12-30T16:30Z",
       "name": "Louisville Cardinals at Auburn Tigers",
       "short_name": "LOU VS AUB",
-      "status": "In Progress",
-      "status_short": "0:35 - 2nd",
+      "status": "Halftime",
+      "status_short": "Halftime",
       "state": "in",
       "period": 2,
-      "clock": "0:35",
+      "clock": "0:00",
       "home_team": "Auburn Tigers",
       "away_team": "Louisville Cardinals",
       "home_score": "24",
