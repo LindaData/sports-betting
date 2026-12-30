@@ -48,10 +48,21 @@ alter table wagers enable row level security;
 alter table edge_snapshots enable row level security;
 alter table approvals enable row level security;
 
--- Single-owner allowlist. Change the email here if the account ever changes.
+-- Owner allowlist. Emails live in this table, not in the repo.
+-- After running this file, add your sign-in email once in the SQL Editor:
+--   insert into app_owners (email) values ('you@example.com');
+create table if not exists app_owners (
+  email text primary key
+);
+-- RLS on with no policies: only the SQL Editor / service role can read it.
+alter table app_owners enable row level security;
+
 create or replace function is_owner() returns boolean
-language sql stable as $$
-  select coalesce(auth.jwt() ->> 'email', '') = 'sergio.mora@lindadata.com'
+language sql stable security definer set search_path = public as $$
+  select exists (
+    select 1 from app_owners
+    where lower(email) = lower(coalesce(auth.jwt() ->> 'email', ''))
+  )
 $$;
 
 create policy owner_all_wagers on wagers
