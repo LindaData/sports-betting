@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-30T00:06:33.561276Z",
+  "refreshed_at_utc": "2026-12-30T00:43:19.641096Z",
   "dates_requested": [
     "20261229",
     "20261230",
@@ -14,22 +14,22 @@
       "date_utc": "2026-12-30T00:00Z",
       "name": "Chicago Bulls at Atlanta Hawks",
       "short_name": "CHI @ ATL",
-      "status": "Scheduled",
-      "status_short": "12/29 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "9:09 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "9:09",
       "home_team": "Atlanta Hawks",
       "away_team": "Chicago Bulls",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "29",
+      "away_score": "33",
       "home_record": "18-13",
       "away_record": "13-18",
       "venue": "State Farm Arena",
       "broadcasts": [
         "NBA League Pass"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910211/bulls-hawks"
+      "link": "https://www.espn.com/nba/game?gameId=401910211"
     },
     {
       "sport": "nba",
@@ -37,22 +37,22 @@
       "date_utc": "2026-12-30T00:00Z",
       "name": "Orlando Magic at Charlotte Hornets",
       "short_name": "ORL @ CHA",
-      "status": "Scheduled",
-      "status_short": "12/29 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "10:37 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "10:37",
       "home_team": "Charlotte Hornets",
       "away_team": "Orlando Magic",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "33",
+      "away_score": "27",
       "home_record": "13-18",
       "away_record": "17-14",
       "venue": "Spectrum Center",
       "broadcasts": [
         "NBA League Pass"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910212/magic-hornets"
+      "link": "https://www.espn.com/nba/game?gameId=401910212"
     },
     {
       "sport": "nba",
@@ -60,15 +60,15 @@
       "date_utc": "2026-12-30T00:00Z",
       "name": "LA Clippers at Indiana Pacers",
       "short_name": "LAC @ IND",
-      "status": "Scheduled",
-      "status_short": "12/29 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "10:25 - 2nd",
+      "state": "in",
+      "period": 2,
+      "clock": "10:25",
       "home_team": "Indiana Pacers",
       "away_team": "LA Clippers",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "35",
+      "away_score": "32",
       "home_record": "14-18",
       "away_record": "6-25",
       "venue": "Gainbridge Fieldhouse",
@@ -77,7 +77,7 @@
         "ClipperVision",
         "DAZN IND"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910213/clippers-pacers"
+      "link": "https://www.espn.com/nba/game?gameId=401910213"
     },
     {
       "sport": "nba",

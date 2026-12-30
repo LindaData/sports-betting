@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-30T00:06:33.561276Z",
+  "refreshed_at_utc": "2026-12-30T00:43:19.641096Z",
   "dates_requested": [
     "20261229",
     "20261230",
@@ -14,15 +14,15 @@
       "date_utc": "2026-12-30T00:00Z",
       "name": "Columbus Blue Jackets at Montreal Canadiens",
       "short_name": "CBJ @ MTL",
-      "status": "Scheduled",
-      "status_short": "12/29 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
+      "status": "End of Period",
+      "status_short": "End of 1st",
+      "state": "in",
+      "period": 1,
       "clock": "0:00",
       "home_team": "Montreal Canadiens",
       "away_team": "Columbus Blue Jackets",
       "home_score": "0",
-      "away_score": "0",
+      "away_score": "2",
       "home_record": "20-12-8",
       "away_record": "18-18-2",
       "venue": "Bell Centre",
@@ -30,7 +30,7 @@
         "ESPN+",
         "CBJNHL"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893019"
     },
     {
       "sport": "nhl",
@@ -38,15 +38,15 @@
       "date_utc": "2026-12-30T00:00Z",
       "name": "Dallas Stars at Ottawa Senators",
       "short_name": "DAL @ OTT",
-      "status": "Scheduled",
-      "status_short": "12/29 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "2:42 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "2:42",
       "home_team": "Ottawa Senators",
       "away_team": "Dallas Stars",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "4",
+      "away_score": "1",
       "home_record": "23-11-5",
       "away_record": "22-12-3",
       "venue": "Canadian Tire Centre",
@@ -54,7 +54,7 @@
         "ESPN+",
         "Prime Video (Local)"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893020/stars-senators"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893020"
     },
     {
       "sport": "nhl",
@@ -62,15 +62,15 @@
       "date_utc": "2026-12-30T00:00Z",
       "name": "Nashville Predators at Tampa Bay Lightning",
       "short_name": "NSH @ TB",
-      "status": "Scheduled",
-      "status_short": "12/29 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "4:01 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "4:01",
       "home_team": "Tampa Bay Lightning",
       "away_team": "Nashville Predators",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "2",
+      "away_score": "1",
       "home_record": "20-14-5",
       "away_record": "20-10-9",
       "venue": "Benchmark International Arena",
@@ -79,7 +79,7 @@
         "Scripps Sports",
         "The Spot - MTN"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893021/predators-lightning"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893021"
     },
     {
       "sport": "nhl",
@@ -87,15 +87,15 @@
       "date_utc": "2026-12-30T00:00Z",
       "name": "Detroit Red Wings at New York Rangers",
       "short_name": "DET @ NYR",
-      "status": "Scheduled",
-      "status_short": "12/29 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "5:39 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "5:39",
       "home_team": "New York Rangers",
       "away_team": "Detroit Red Wings",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "2",
+      "away_score": "1",
       "home_record": "20-16-3",
       "away_record": "15-19-5",
       "venue": "Madison Square Garden",
@@ -104,7 +104,7 @@
         "MSG",
         "DSN"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893022/red-wings-rangers"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893022"
     },
     {
       "sport": "nhl",
@@ -112,15 +112,15 @@
       "date_utc": "2026-12-30T00:00Z",
       "name": "Carolina Hurricanes at Pittsburgh Penguins",
       "short_name": "CAR @ PIT",
-      "status": "Scheduled",
-      "status_short": "12/29 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "2:27 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "2:27",
       "home_team": "Pittsburgh Penguins",
       "away_team": "Carolina Hurricanes",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "2",
+      "away_score": "3",
       "home_record": "15-20-3",
       "away_record": "29-6-3",
       "venue": "PPG Paints Arena",
@@ -128,7 +128,7 @@
         "ESPN+",
         "CARNHL"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893023/hurricanes-penguins"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893023"
     },
     {
       "sport": "nhl",
