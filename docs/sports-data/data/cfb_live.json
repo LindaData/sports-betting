@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-30T20:02:46.616690Z",
+  "refreshed_at_utc": "2026-12-30T20:31:36.374001Z",
   "dates_requested": [
     "20261229",
     "20261230",
@@ -106,22 +106,22 @@
       "date_utc": "2026-12-30T20:00Z",
       "name": "Penn State Nittany Lions at Kentucky Wildcats",
       "short_name": "PSU VS UK",
-      "status": "Scheduled",
-      "status_short": "12/30 - 3:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "5:23 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "5:23",
       "home_team": "Kentucky Wildcats",
       "away_team": "Penn State Nittany Lions",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "7",
+      "away_score": "7",
       "home_record": "8-4",
       "away_record": "7-5",
       "venue": "Nissan Stadium",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874428/penn-state-kentucky"
+      "link": "https://www.espn.com/college-football/game?gameId=401874428"
     },
     {
       "sport": "cfb",
