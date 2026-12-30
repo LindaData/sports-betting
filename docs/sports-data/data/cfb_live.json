@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-30T05:31:41.947552Z",
+  "refreshed_at_utc": "2026-12-30T06:04:41.241505Z",
   "dates_requested": [
     "20261229",
     "20261230",
@@ -60,22 +60,22 @@
       "date_utc": "2026-12-30T02:00Z",
       "name": "Houston Cougars at Oregon Ducks",
       "short_name": "HOU VS ORE",
-      "status": "In Progress",
-      "status_short": "1:57 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "1:57",
+      "clock": "0:00",
       "home_team": "Oregon Ducks",
       "away_team": "Houston Cougars",
       "home_score": "38",
       "away_score": "16",
-      "home_record": "8-4",
-      "away_record": "9-3",
+      "home_record": "9-4",
+      "away_record": "9-4",
       "venue": "Alamodome",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401874426"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874426/houston-oregon"
     },
     {
       "sport": "cfb",

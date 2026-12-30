@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-30T05:31:41.947552Z",
+  "refreshed_at_utc": "2026-12-30T06:04:41.241505Z",
   "dates_requested": [
     "20261229",
     "20261230",
@@ -264,17 +264,17 @@
       "date_utc": "2026-12-30T03:00Z",
       "name": "Toronto Maple Leafs at Anaheim Ducks",
       "short_name": "TOR @ ANA",
-      "status": "In Progress",
-      "status_short": "2:28 - 3rd",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 3,
-      "clock": "2:28",
+      "clock": "0:00",
       "home_team": "Anaheim Ducks",
       "away_team": "Toronto Maple Leafs",
       "home_score": "2",
       "away_score": "5",
-      "home_record": "19-18-3",
-      "away_record": "12-21-7",
+      "home_record": "19-19-3",
+      "away_record": "13-21-7",
       "venue": "Honda Center",
       "broadcasts": [
         "ESPN+",
@@ -282,7 +282,7 @@
         "Prime Video (Local)",
         "Fox 11 Plus"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893029"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893029/maple-leafs-ducks"
     },
     {
       "sport": "nhl",
@@ -399,7 +399,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "17-17-3",
-      "away_record": "12-21-7",
+      "away_record": "13-21-7",
       "venue": "crypto.com Arena",
       "broadcasts": [
         "ESPN+",
