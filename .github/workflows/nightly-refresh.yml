@@ -91,7 +91,9 @@ jobs:
         if: steps.schedule.outputs.run == 'true'
         shell: bash
         run: |
-          git add docs
+          # Never commit deletions: when the Quarto render fails it can empty
+          # docs/, and on Dec 30 that removed the whole public site from main.
+          git add --ignore-removal docs
           if git diff --cached --quiet; then
             echo "No public site changes to commit."
             exit 0
