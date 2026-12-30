@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-30T06:04:41.241505Z",
+  "refreshed_at_utc": "2026-12-30T06:39:30.066531Z",
   "dates_requested": [
     "20261229",
     "20261230",
@@ -209,24 +209,24 @@
       "date_utc": "2026-12-30T03:30Z",
       "name": "Houston Rockets at Los Angeles Lakers",
       "short_name": "HOU @ LAL",
-      "status": "In Progress",
-      "status_short": "2:44 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "2:44",
+      "clock": "12:00",
       "home_team": "Los Angeles Lakers",
       "away_team": "Houston Rockets",
-      "home_score": "124",
-      "away_score": "104",
-      "home_record": "24-8",
-      "away_record": "22-9",
+      "home_score": "131",
+      "away_score": "113",
+      "home_record": "25-8",
+      "away_record": "22-10",
       "venue": "crypto.com Arena",
       "broadcasts": [
         "NBC",
         "Spectrum Sports Net",
         "Spectrum Sports Net +"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910219"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910219/rockets-lakers"
     },
     {
       "sport": "nba",
@@ -366,7 +366,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "16-17",
-      "away_record": "22-9",
+      "away_record": "22-10",
       "venue": "Chase Center",
       "broadcasts": [
         "NBA TV"
@@ -533,7 +533,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "8-26",
-      "away_record": "24-8",
+      "away_record": "25-8",
       "venue": "Smoothie King Center",
       "broadcasts": [
         "NBA League Pass",
