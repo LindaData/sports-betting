@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-30T21:02:59.532617Z",
+  "refreshed_at_utc": "2026-12-30T21:31:49.875939Z",
   "dates_requested": [
     "20261229",
     "20261230",
@@ -290,11 +290,11 @@
       "date_utc": "2026-12-30T21:00Z",
       "name": "Washington Capitals at New York Islanders",
       "short_name": "WSH @ NYI",
-      "status": "Scheduled",
-      "status_short": "12/30 - 4:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "8:36 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "8:36",
       "home_team": "New York Islanders",
       "away_team": "Washington Capitals",
       "home_score": "0",
@@ -304,10 +304,9 @@
       "venue": "UBS Arena",
       "broadcasts": [
         "ESPN+",
-        "MSGSN",
-        "MNMT"
+        "MSGSN"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893030/capitals-islanders"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893030"
     },
     {
       "sport": "nhl",
