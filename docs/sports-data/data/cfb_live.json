@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-30T22:02:17.059539Z",
+  "refreshed_at_utc": "2026-12-30T22:31:44.875524Z",
   "dates_requested": [
     "20261229",
     "20261230",
@@ -107,10 +107,10 @@
       "name": "Penn State Nittany Lions at Kentucky Wildcats",
       "short_name": "PSU VS UK",
       "status": "In Progress",
-      "status_short": "14:12 - 3rd",
+      "status_short": "4:28 - 3rd",
       "state": "in",
       "period": 3,
-      "clock": "14:12",
+      "clock": "4:28",
       "home_team": "Kentucky Wildcats",
       "away_team": "Penn State Nittany Lions",
       "home_score": "20",
