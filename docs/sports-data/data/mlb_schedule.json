@@ -1,0 +1,12 @@
+{
+  "dates_requested": "20261222-20270112",
+  "errors": [],
+  "event_count": 0,
+  "events": [],
+  "league": "MLB",
+  "notes": [
+    "scoreboard: range request failed (Could not fetch https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard?dates=20261222-20270112&limit=400: HTTP Error 400: Bad Request); fell back to 22 per-day requests"
+  ],
+  "refreshed_at_utc": "2026-12-29T09:40:32.383895Z",
+  "sport": "mlb"
+}
