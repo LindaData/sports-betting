@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://lindadata.github.io/world-cup-2026-betting-model/sitemap.xml
