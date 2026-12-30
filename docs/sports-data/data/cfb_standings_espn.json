@@ -1,6 +1,6 @@
 {
   "league": "College Football",
-  "refreshed_at_utc": "2026-12-29T09:40:32.383895Z",
+  "refreshed_at_utc": "2026-12-30T09:40:44.144461Z",
   "sport": "cfb",
   "standings": [
     {
@@ -64,11 +64,11 @@
       "wins": 8
     },
     {
-      "form": "L1",
+      "form": "L2",
       "group": "American Conference",
-      "losses": 5,
-      "percentage": 0.5833333333333334,
-      "played": 12,
+      "losses": 6,
+      "percentage": 0.5384615384615384,
+      "played": 13,
       "position": 6,
       "sport": "cfb",
       "team": "East Carolina Pirates",
@@ -208,11 +208,11 @@
       "wins": 8
     },
     {
-      "form": "W2",
+      "form": "L1",
       "group": "Atlantic Coast Conference",
-      "losses": 4,
-      "percentage": 0.6666666666666666,
-      "played": 12,
+      "losses": 5,
+      "percentage": 0.6153846153846154,
+      "played": 13,
       "position": 4,
       "sport": "cfb",
       "team": "Clemson Tigers",
@@ -424,11 +424,11 @@
       "wins": 10
     },
     {
-      "form": "W2",
+      "form": "L1",
       "group": "Big 12 Conference",
-      "losses": 3,
-      "percentage": 0.75,
-      "played": 12,
+      "losses": 4,
+      "percentage": 0.6923076923076923,
+      "played": 13,
       "position": 5,
       "sport": "cfb",
       "team": "Houston Cougars",
@@ -436,16 +436,16 @@
       "wins": 9
     },
     {
-      "form": "W2",
+      "form": "W3",
       "group": "Big 12 Conference",
       "losses": 4,
-      "percentage": 0.6666666666666666,
-      "played": 12,
+      "percentage": 0.6923076923076923,
+      "played": 13,
       "position": 6,
       "sport": "cfb",
       "team": "Oklahoma State Cowboys",
       "team_id": "197",
-      "wins": 8
+      "wins": 9
     },
     {
       "form": "W1",
@@ -619,24 +619,24 @@
       "form": "W1",
       "group": "Big Ten Conference",
       "losses": 4,
-      "percentage": 0.6666666666666666,
-      "played": 12,
+      "percentage": 0.6923076923076923,
+      "played": 13,
       "position": 5,
       "sport": "cfb",
-      "team": "Ohio State Buckeyes",
-      "team_id": "194",
-      "wins": 8
+      "team": "Oregon Ducks",
+      "team_id": "2483",
+      "wins": 9
     },
     {
-      "form": "L1",
+      "form": "W1",
       "group": "Big Ten Conference",
       "losses": 4,
       "percentage": 0.6666666666666666,
       "played": 12,
       "position": 6,
       "sport": "cfb",
-      "team": "Oregon Ducks",
-      "team_id": "2483",
+      "team": "Ohio State Buckeyes",
+      "team_id": "194",
       "wins": 8
     },
     {
@@ -1432,16 +1432,16 @@
       "wins": 7
     },
     {
-      "form": "L3",
+      "form": "W1",
       "group": "Southeastern Conference",
       "losses": 6,
-      "percentage": 0.5,
-      "played": 12,
+      "percentage": 0.5384615384615384,
+      "played": 13,
       "position": 12,
       "sport": "cfb",
       "team": "South Carolina Gamecocks",
       "team_id": "2579",
-      "wins": 6
+      "wins": 7
     },
     {
       "form": "L1",
