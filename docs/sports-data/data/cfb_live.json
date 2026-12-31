@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-31T00:41:22.619581Z",
+  "refreshed_at_utc": "2026-12-31T01:02:35.764874Z",
   "dates_requested": [
     "20261230",
     "20261231",
@@ -60,22 +60,22 @@
       "date_utc": "2026-12-31T00:30Z",
       "name": "Miami Hurricanes at Utah Utes",
       "short_name": "MIA VS UTAH",
-      "status": "Scheduled",
-      "status_short": "12/30 - 7:30 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "6:45 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "6:45",
       "home_team": "Utah Utes",
       "away_team": "Miami Hurricanes",
       "home_score": "0",
-      "away_score": "0",
+      "away_score": "7",
       "home_record": "13-0",
       "away_record": "12-2",
       "venue": "State Farm Stadium",
       "broadcasts": [
         "TNT"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874299/miami-utah"
+      "link": "https://www.espn.com/college-football/game?gameId=401874299"
     },
     {
       "sport": "cfb",
