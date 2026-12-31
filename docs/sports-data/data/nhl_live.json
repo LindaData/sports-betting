@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-31T00:06:14.848836Z",
+  "refreshed_at_utc": "2026-12-31T00:41:22.619581Z",
   "dates_requested": [
     "20261230",
     "20261231",
@@ -38,15 +38,15 @@
       "date_utc": "2026-12-31T00:00Z",
       "name": "Buffalo Sabres at Florida Panthers",
       "short_name": "BUF @ FLA",
-      "status": "Scheduled",
-      "status_short": "12/30 - 7:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "3:07 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "3:07",
       "home_team": "Florida Panthers",
       "away_team": "Buffalo Sabres",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "1",
+      "away_score": "3",
       "home_record": "23-11-5",
       "away_record": "20-14-5",
       "venue": "Amerant Bank Arena",
@@ -55,7 +55,7 @@
         "MSGB",
         "Scripps Sports"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893031/sabres-panthers"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893031"
     },
     {
       "sport": "nhl",
