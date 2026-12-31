@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-31T22:02:24.231554Z",
+  "refreshed_at_utc": "2026-12-31T22:31:27.919588Z",
   "dates_requested": [
     "20261230",
     "20261231",
@@ -233,10 +233,10 @@
       "name": "St. Louis Blues at Vegas Golden Knights",
       "short_name": "STL @ VGK",
       "status": "In Progress",
-      "status_short": "20:00 - 3rd",
+      "status_short": "4:41 - 3rd",
       "state": "in",
       "period": 3,
-      "clock": "20:00",
+      "clock": "4:41",
       "home_team": "Vegas Golden Knights",
       "away_team": "St. Louis Blues",
       "home_score": "2",
