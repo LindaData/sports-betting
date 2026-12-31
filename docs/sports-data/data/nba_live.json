@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-31T18:02:57.340513Z",
+  "refreshed_at_utc": "2026-12-31T18:31:42.192965Z",
   "dates_requested": [
     "20261230",
     "20261231",
@@ -159,15 +159,15 @@
       "date_utc": "2026-12-31T18:00Z",
       "name": "San Antonio Spurs at Charlotte Hornets",
       "short_name": "SA @ CHA",
-      "status": "Scheduled",
-      "status_short": "12/31 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "1:51 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "1:51",
       "home_team": "Charlotte Hornets",
       "away_team": "San Antonio Spurs",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "24",
+      "away_score": "23",
       "home_record": "14-18",
       "away_record": "29-6",
       "venue": "Spectrum Center",
@@ -175,7 +175,7 @@
         "NBA TV",
         "DAZN SAS"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets"
+      "link": "https://www.espn.com/nba/game?gameId=401910226"
     },
     {
       "sport": "nba",
