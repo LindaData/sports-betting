@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-31T22:31:27.919588Z",
+  "refreshed_at_utc": "2026-12-31T23:02:44.734932Z",
   "dates_requested": [
     "20261230",
     "20261231",
@@ -232,17 +232,17 @@
       "date_utc": "2026-12-31T20:00Z",
       "name": "St. Louis Blues at Vegas Golden Knights",
       "short_name": "STL @ VGK",
-      "status": "In Progress",
-      "status_short": "4:41 - 3rd",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 3,
-      "clock": "4:41",
+      "clock": "0:00",
       "home_team": "Vegas Golden Knights",
       "away_team": "St. Louis Blues",
       "home_score": "2",
-      "away_score": "3",
-      "home_record": "21-9-11",
-      "away_record": "21-16-4",
+      "away_score": "4",
+      "home_record": "21-10-11",
+      "away_record": "22-16-4",
       "venue": "T-Mobile Arena",
       "broadcasts": [
         "ESPN+",
@@ -251,7 +251,7 @@
         "ABC32",
         "Scripps Sports"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893039"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893039/blues-golden-knights"
     },
     {
       "sport": "nhl",
