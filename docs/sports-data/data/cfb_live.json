@@ -1,82 +1,13 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-30T23:31:18.857704Z",
+  "refreshed_at_utc": "2026-12-31T00:06:14.848836Z",
   "dates_requested": [
-    "20261229",
     "20261230",
-    "20261231"
+    "20261231",
+    "20270101"
   ],
   "event_count": 10,
   "events": [
-    {
-      "sport": "cfb",
-      "event_id": "401874424",
-      "date_utc": "2026-12-29T19:00Z",
-      "name": "East Carolina Pirates at South Carolina Gamecocks",
-      "short_name": "ECU VS SC",
-      "status": "Final",
-      "status_short": "Final",
-      "state": "post",
-      "period": 4,
-      "clock": "0:00",
-      "home_team": "South Carolina Gamecocks",
-      "away_team": "East Carolina Pirates",
-      "home_score": "35",
-      "away_score": "27",
-      "home_record": "7-6",
-      "away_record": "7-6",
-      "venue": "Protective Stadium",
-      "broadcasts": [
-        "ESPN"
-      ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874424/east-carolina-south-carolina"
-    },
-    {
-      "sport": "cfb",
-      "event_id": "401874425",
-      "date_utc": "2026-12-29T22:30Z",
-      "name": "Oklahoma State Cowboys at Clemson Tigers",
-      "short_name": "OKST VS CLEM",
-      "status": "Final",
-      "status_short": "Final",
-      "state": "post",
-      "period": 4,
-      "clock": "0:00",
-      "home_team": "Clemson Tigers",
-      "away_team": "Oklahoma State Cowboys",
-      "home_score": "21",
-      "away_score": "44",
-      "home_record": "8-5",
-      "away_record": "9-4",
-      "venue": "Camping World Stadium",
-      "broadcasts": [
-        "ESPN"
-      ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874425/oklahoma-st-clemson"
-    },
-    {
-      "sport": "cfb",
-      "event_id": "401874426",
-      "date_utc": "2026-12-30T02:00Z",
-      "name": "Houston Cougars at Oregon Ducks",
-      "short_name": "HOU VS ORE",
-      "status": "Final",
-      "status_short": "Final",
-      "state": "post",
-      "period": 4,
-      "clock": "0:00",
-      "home_team": "Oregon Ducks",
-      "away_team": "Houston Cougars",
-      "home_score": "38",
-      "away_score": "16",
-      "home_record": "9-4",
-      "away_record": "9-4",
-      "venue": "Alamodome",
-      "broadcasts": [
-        "ESPN"
-      ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874426/houston-oregon"
-    },
     {
       "sport": "cfb",
       "event_id": "401874427",
@@ -106,22 +37,22 @@
       "date_utc": "2026-12-30T20:00Z",
       "name": "Penn State Nittany Lions at Kentucky Wildcats",
       "short_name": "PSU VS UK",
-      "status": "In Progress",
-      "status_short": "3:14 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "3:14",
+      "clock": "0:00",
       "home_team": "Kentucky Wildcats",
       "away_team": "Penn State Nittany Lions",
       "home_score": "20",
       "away_score": "27",
-      "home_record": "8-4",
-      "away_record": "7-5",
+      "home_record": "8-5",
+      "away_record": "8-5",
       "venue": "Nissan Stadium",
       "broadcasts": [
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401874428"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874428/penn-state-kentucky"
     },
     {
       "sport": "cfb",
@@ -237,6 +168,76 @@
         "ESPN"
       ],
       "link": "https://www.espn.com/college-football/game/_/gameId/401874431/baylor-missouri"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401874320",
+      "date_utc": "2027-01-01T17:00Z",
+      "name": "Iowa Hawkeyes at Notre Dame Fighting Irish",
+      "short_name": "IOWA VS ND",
+      "status": "Scheduled",
+      "status_short": "1/1 - 12:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Notre Dame Fighting Irish",
+      "away_team": "Iowa Hawkeyes",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "11-1",
+      "away_record": "11-2",
+      "venue": "AT&T Stadium",
+      "broadcasts": [
+        "TNT"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401874342",
+      "date_utc": "2027-01-01T21:00Z",
+      "name": "BYU Cougars at Georgia Bulldogs",
+      "short_name": "BYU VS UGA",
+      "status": "Scheduled",
+      "status_short": "1/1 - 4:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Georgia Bulldogs",
+      "away_team": "BYU Cougars",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "12-1",
+      "away_record": "11-2",
+      "venue": "Mercedes-Benz Stadium",
+      "broadcasts": [
+        "ABC",
+        "ESPN"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874342/byu-georgia"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401874321",
+      "date_utc": "2027-01-02T01:00Z",
+      "name": "Texas Longhorns at Wake Forest Demon Deacons",
+      "short_name": "TEX VS WAKE",
+      "status": "Scheduled",
+      "status_short": "1/1 - 8:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Wake Forest Demon Deacons",
+      "away_team": "Texas Longhorns",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "12-1",
+      "away_record": "11-3",
+      "venue": "Rose Bowl",
+      "broadcasts": [
+        "ESPN"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest"
     }
   ],
   "errors": []
