@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-31T20:02:19.547737Z",
+  "refreshed_at_utc": "2026-12-31T20:31:21.832030Z",
   "dates_requested": [
     "20261230",
     "20261231",
@@ -159,23 +159,23 @@
       "date_utc": "2026-12-31T18:00Z",
       "name": "San Antonio Spurs at Charlotte Hornets",
       "short_name": "SA @ CHA",
-      "status": "In Progress",
-      "status_short": "9:54 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "9:54",
+      "clock": "0.0",
       "home_team": "Charlotte Hornets",
       "away_team": "San Antonio Spurs",
-      "home_score": "73",
-      "away_score": "89",
-      "home_record": "14-18",
-      "away_record": "29-6",
+      "home_score": "93",
+      "away_score": "115",
+      "home_record": "14-19",
+      "away_record": "30-6",
       "venue": "Spectrum Center",
       "broadcasts": [
         "NBA TV",
         "DAZN SAS"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910226"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets"
     },
     {
       "sport": "nba",
@@ -183,15 +183,15 @@
       "date_utc": "2026-12-31T20:00Z",
       "name": "Milwaukee Bucks at Atlanta Hawks",
       "short_name": "MIL @ ATL",
-      "status": "Scheduled",
-      "status_short": "12/31 - 3:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "2:49 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "2:49",
       "home_team": "Atlanta Hawks",
       "away_team": "Milwaukee Bucks",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "23",
+      "away_score": "21",
       "home_record": "19-13",
       "away_record": "5-29",
       "venue": "State Farm Arena",
@@ -200,7 +200,7 @@
         "MyMi",
         "Bucks App"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910227/bucks-hawks"
+      "link": "https://www.espn.com/nba/game?gameId=401910227"
     },
     {
       "sport": "nba",
@@ -208,15 +208,15 @@
       "date_utc": "2026-12-31T20:00Z",
       "name": "LA Clippers at Cleveland Cavaliers",
       "short_name": "LAC @ CLE",
-      "status": "Scheduled",
-      "status_short": "12/31 - 3:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "2:33 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "2:33",
       "home_team": "Cleveland Cavaliers",
       "away_team": "LA Clippers",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "26",
+      "away_score": "22",
       "home_record": "15-18",
       "away_record": "6-26",
       "venue": "Rocket Arena",
@@ -225,7 +225,7 @@
         "ClipperVision",
         "DAZN CLE"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers"
+      "link": "https://www.espn.com/nba/game?gameId=401910228"
     },
     {
       "sport": "nba",
@@ -233,22 +233,22 @@
       "date_utc": "2026-12-31T20:00Z",
       "name": "Orlando Magic at Indiana Pacers",
       "short_name": "ORL @ IND",
-      "status": "Scheduled",
-      "status_short": "12/31 - 3:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "2:31 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "2:31",
       "home_team": "Indiana Pacers",
       "away_team": "Orlando Magic",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "17",
+      "away_score": "25",
       "home_record": "15-18",
       "away_record": "17-15",
       "venue": "Gainbridge Fieldhouse",
       "broadcasts": [
         "NBA League Pass"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910229/magic-pacers"
+      "link": "https://www.espn.com/nba/game?gameId=401910229"
     },
     {
       "sport": "nba",
@@ -390,7 +390,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "12-22",
-      "away_record": "29-6",
+      "away_record": "30-6",
       "venue": "Capital One Arena",
       "broadcasts": [
         "NBA TV",
