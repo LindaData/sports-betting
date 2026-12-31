@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-31T05:32:10.175703Z",
+  "refreshed_at_utc": "2026-12-31T06:04:38.532760Z",
   "dates_requested": [
     "20261230",
     "20261231",
@@ -112,23 +112,23 @@
       "date_utc": "2026-12-31T03:00Z",
       "name": "Toronto Maple Leafs at Los Angeles Kings",
       "short_name": "TOR @ LA",
-      "status": "In Progress",
-      "status_short": "2:34 - 3rd",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 3,
-      "clock": "2:34",
+      "clock": "0:00",
       "home_team": "Los Angeles Kings",
       "away_team": "Toronto Maple Leafs",
       "home_score": "3",
       "away_score": "2",
-      "home_record": "17-17-3",
-      "away_record": "13-21-7",
+      "home_record": "18-17-3",
+      "away_record": "13-22-7",
       "venue": "crypto.com Arena",
       "broadcasts": [
         "ESPN+",
         "ABTV"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893034"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893034/maple-leafs-kings"
     },
     {
       "sport": "nhl",

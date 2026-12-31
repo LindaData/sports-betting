@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-31T05:32:10.175703Z",
+  "refreshed_at_utc": "2026-12-31T06:04:38.532760Z",
   "dates_requested": [
     "20261230",
     "20261231",
@@ -140,7 +140,7 @@
       "status_short": "Final",
       "state": "post",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "home_team": "Golden State Warriors",
       "away_team": "Houston Rockets",
       "home_score": "106",
