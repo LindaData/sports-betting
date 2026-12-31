@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2026-12-31T05:02:46.117557Z",
+  "refreshed_at_utc": "2026-12-31T05:32:10.175703Z",
   "dates_requested": [
     "20261230",
     "20261231",
@@ -115,7 +115,7 @@
       "status_short": "Final",
       "state": "post",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "home_team": "Utah Jazz",
       "away_team": "New York Knicks",
       "home_score": "111",
@@ -136,22 +136,22 @@
       "date_utc": "2026-12-31T03:00Z",
       "name": "Houston Rockets at Golden State Warriors",
       "short_name": "HOU @ GS",
-      "status": "In Progress",
-      "status_short": "6:49 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "6:49",
+      "clock": "0.0",
       "home_team": "Golden State Warriors",
       "away_team": "Houston Rockets",
-      "home_score": "92",
-      "away_score": "92",
-      "home_record": "16-17",
-      "away_record": "22-10",
+      "home_score": "106",
+      "away_score": "105",
+      "home_record": "17-17",
+      "away_record": "22-11",
       "venue": "Chase Center",
       "broadcasts": [
         "NBA TV"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910225"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910225/rockets-warriors"
     },
     {
       "sport": "nba",
@@ -484,7 +484,7 @@
       "away_team": "Dallas Mavericks",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "22-10",
+      "home_record": "22-11",
       "away_record": "20-11",
       "venue": "Toyota Center (Houston)",
       "broadcasts": [
