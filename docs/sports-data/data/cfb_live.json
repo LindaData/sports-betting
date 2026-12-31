@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2026-12-31T02:03:22.504422Z",
+  "refreshed_at_utc": "2026-12-31T02:32:07.547531Z",
   "dates_requested": [
     "20261230",
     "20261231",
@@ -60,11 +60,11 @@
       "date_utc": "2026-12-31T00:30Z",
       "name": "Miami Hurricanes at Utah Utes",
       "short_name": "MIA VS UTAH",
-      "status": "In Progress",
-      "status_short": "1:54 - 2nd",
+      "status": "Halftime",
+      "status_short": "Halftime",
       "state": "in",
       "period": 2,
-      "clock": "1:54",
+      "clock": "0:00",
       "home_team": "Utah Utes",
       "away_team": "Miami Hurricanes",
       "home_score": "7",
