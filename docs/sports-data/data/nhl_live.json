@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2026-12-31T23:02:44.734932Z",
+  "refreshed_at_utc": "2026-12-31T23:31:24.012327Z",
   "dates_requested": [
     "20261230",
     "20261231",
@@ -259,11 +259,11 @@
       "date_utc": "2026-12-31T23:00Z",
       "name": "Colorado Avalanche at Utah Mammoth",
       "short_name": "COL @ UTA",
-      "status": "Scheduled",
-      "status_short": "12/31 - 6:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "17:48 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "17:48",
       "home_team": "Utah Mammoth",
       "away_team": "Colorado Avalanche",
       "home_score": "0",
@@ -275,7 +275,7 @@
         "TNT",
         "truTV"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401891812/avalanche-mammoth"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401891812"
     },
     {
       "sport": "nhl",
