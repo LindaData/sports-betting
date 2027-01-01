@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2027-01-01T21:02:06.292092Z",
+  "refreshed_at_utc": "2027-01-01T21:31:25.146495Z",
   "dates_requested": [
     "20261231",
     "20270101",
@@ -129,11 +129,11 @@
       "date_utc": "2027-01-01T21:00Z",
       "name": "BYU Cougars at Georgia Bulldogs",
       "short_name": "BYU VS UGA",
-      "status": "Scheduled",
-      "status_short": "1/1 - 4:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "5:51 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "5:51",
       "home_team": "Georgia Bulldogs",
       "away_team": "BYU Cougars",
       "home_score": "0",
@@ -145,7 +145,7 @@
         "ABC",
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874342/byu-georgia"
+      "link": "https://www.espn.com/college-football/game?gameId=401874342"
     },
     {
       "sport": "cfb",
