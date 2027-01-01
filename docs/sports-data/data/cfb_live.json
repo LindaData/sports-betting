@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2027-01-01T19:31:40.726529Z",
+  "refreshed_at_utc": "2027-01-01T20:02:16.449255Z",
   "dates_requested": [
     "20261231",
     "20270101",
@@ -107,13 +107,13 @@
       "name": "Iowa Hawkeyes at Notre Dame Fighting Irish",
       "short_name": "IOWA VS ND",
       "status": "In Progress",
-      "status_short": "8:43 - 3rd",
+      "status_short": "10:56 - 4th",
       "state": "in",
-      "period": 3,
-      "clock": "8:43",
+      "period": 4,
+      "clock": "10:56",
       "home_team": "Notre Dame Fighting Irish",
       "away_team": "Iowa Hawkeyes",
-      "home_score": "21",
+      "home_score": "31",
       "away_score": "21",
       "home_record": "11-1",
       "away_record": "11-2",
@@ -172,29 +172,6 @@
     },
     {
       "sport": "cfb",
-      "event_id": "401874433",
-      "date_utc": "2027-01-02T20:30Z",
-      "name": "Memphis Tigers at Louisiana Tech Bulldogs",
-      "short_name": "MEM VS LT",
-      "status": "Scheduled",
-      "status_short": "1/2 - 3:30 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
-      "home_team": "Louisiana Tech Bulldogs",
-      "away_team": "Memphis Tigers",
-      "home_score": "0",
-      "away_score": "0",
-      "home_record": "9-4",
-      "away_record": "8-4",
-      "venue": "Gerald J. Ford Stadium",
-      "broadcasts": [
-        "ABC"
-      ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874433/memphis-louisiana-tech"
-    },
-    {
-      "sport": "cfb",
       "event_id": "401874321",
       "date_utc": "2027-01-02T21:00Z",
       "name": "Texas Longhorns at Wake Forest Demon Deacons",
@@ -215,6 +192,29 @@
         "ABC"
       ],
       "link": "https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest"
+    },
+    {
+      "sport": "cfb",
+      "event_id": "401874433",
+      "date_utc": "2027-01-02T21:00Z",
+      "name": "Memphis Tigers at Louisiana Tech Bulldogs",
+      "short_name": "MEM VS LT",
+      "status": "Scheduled",
+      "status_short": "1/2 - 3:30 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Louisiana Tech Bulldogs",
+      "away_team": "Memphis Tigers",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "9-4",
+      "away_record": "8-4",
+      "venue": "Gerald J. Ford Stadium",
+      "broadcasts": [
+        "ESPN"
+      ],
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874433/memphis-louisiana-tech"
     },
     {
       "sport": "cfb",
