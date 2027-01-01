@@ -1,6 +1,6 @@
 {
   "league": "College Football",
-  "refreshed_at_utc": "2026-12-31T09:40:49.957758Z",
+  "refreshed_at_utc": "2027-01-01T09:40:35.179559Z",
   "sport": "cfb",
   "standings": [
     {
@@ -232,11 +232,11 @@
       "wins": 8
     },
     {
-      "form": "L3",
+      "form": "L4",
       "group": "Atlantic Coast Conference",
-      "losses": 5,
-      "percentage": 0.5833333333333334,
-      "played": 12,
+      "losses": 6,
+      "percentage": 0.5384615384615384,
+      "played": 13,
       "position": 6,
       "sport": "cfb",
       "team": "SMU Mustangs",
@@ -460,27 +460,27 @@
       "wins": 7
     },
     {
-      "form": "L3",
+      "form": "W1",
       "group": "Big 12 Conference",
       "losses": 6,
       "percentage": 0.5,
       "played": 12,
       "position": 8,
       "sport": "cfb",
-      "team": "Baylor Bears",
-      "team_id": "239",
+      "team": "Iowa State Cyclones",
+      "team_id": "66",
       "wins": 6
     },
     {
-      "form": "W1",
+      "form": "L4",
       "group": "Big 12 Conference",
-      "losses": 6,
-      "percentage": 0.5,
-      "played": 12,
+      "losses": 7,
+      "percentage": 0.46153846153846156,
+      "played": 13,
       "position": 9,
       "sport": "cfb",
-      "team": "Iowa State Cyclones",
-      "team_id": "66",
+      "team": "Baylor Bears",
+      "team_id": "239",
       "wins": 6
     },
     {
@@ -592,28 +592,16 @@
       "wins": 11
     },
     {
-      "form": "L3",
+      "form": "W1",
       "group": "Big Ten Conference",
       "losses": 3,
-      "percentage": 0.7692307692307693,
-      "played": 13,
+      "percentage": 0.7857142857142857,
+      "played": 14,
       "position": 3,
       "sport": "cfb",
       "team": "UCLA Bruins",
       "team_id": "26",
-      "wins": 10
-    },
-    {
-      "form": "W2",
-      "group": "Big Ten Conference",
-      "losses": 3,
-      "percentage": 0.75,
-      "played": 12,
-      "position": 4,
-      "sport": "cfb",
-      "team": "USC Trojans",
-      "team_id": "30",
-      "wins": 9
+      "wins": 11
     },
     {
       "form": "W1",
@@ -621,10 +609,22 @@
       "losses": 4,
       "percentage": 0.6923076923076923,
       "played": 13,
-      "position": 5,
+      "position": 4,
       "sport": "cfb",
       "team": "Oregon Ducks",
       "team_id": "2483",
+      "wins": 9
+    },
+    {
+      "form": "L1",
+      "group": "Big Ten Conference",
+      "losses": 4,
+      "percentage": 0.6923076923076923,
+      "played": 13,
+      "position": 5,
+      "sport": "cfb",
+      "team": "USC Trojans",
+      "team_id": "30",
       "wins": 9
     },
     {
@@ -664,12 +664,24 @@
       "wins": 9
     },
     {
-      "form": "W2",
+      "form": "W1",
       "group": "Big Ten Conference",
       "losses": 5,
       "percentage": 0.6153846153846154,
       "played": 13,
       "position": 9,
+      "sport": "cfb",
+      "team": "Nebraska Cornhuskers",
+      "team_id": "158",
+      "wins": 8
+    },
+    {
+      "form": "W2",
+      "group": "Big Ten Conference",
+      "losses": 5,
+      "percentage": 0.6153846153846154,
+      "played": 13,
+      "position": 10,
       "sport": "cfb",
       "team": "Northwestern Wildcats",
       "team_id": "77",
@@ -681,23 +693,11 @@
       "losses": 5,
       "percentage": 0.6153846153846154,
       "played": 13,
-      "position": 10,
+      "position": 11,
       "sport": "cfb",
       "team": "Penn State Nittany Lions",
       "team_id": "213",
       "wins": 8
-    },
-    {
-      "form": "L1",
-      "group": "Big Ten Conference",
-      "losses": 5,
-      "percentage": 0.5833333333333334,
-      "played": 12,
-      "position": 11,
-      "sport": "cfb",
-      "team": "Nebraska Cornhuskers",
-      "team_id": "158",
-      "wins": 7
     },
     {
       "form": "W1",
@@ -1360,39 +1360,39 @@
       "wins": 8
     },
     {
-      "form": "W5",
+      "form": "W3",
       "group": "Southeastern Conference",
       "losses": 4,
       "percentage": 0.6923076923076923,
       "played": 13,
       "position": 6,
       "sport": "cfb",
+      "team": "Ole Miss Rebels",
+      "team_id": "145",
+      "wins": 9
+    },
+    {
+      "form": "W5",
+      "group": "Southeastern Conference",
+      "losses": 4,
+      "percentage": 0.6923076923076923,
+      "played": 13,
+      "position": 7,
+      "sport": "cfb",
       "team": "Auburn Tigers",
       "team_id": "2",
       "wins": 9
     },
     {
-      "form": "W3",
+      "form": "L1",
       "group": "Southeastern Conference",
-      "losses": 4,
-      "percentage": 0.6666666666666666,
-      "played": 12,
-      "position": 7,
+      "losses": 5,
+      "percentage": 0.6153846153846154,
+      "played": 13,
+      "position": 8,
       "sport": "cfb",
       "team": "Florida Gators",
       "team_id": "57",
-      "wins": 8
-    },
-    {
-      "form": "W2",
-      "group": "Southeastern Conference",
-      "losses": 4,
-      "percentage": 0.6666666666666666,
-      "played": 12,
-      "position": 8,
-      "sport": "cfb",
-      "team": "Ole Miss Rebels",
-      "team_id": "145",
       "wins": 8
     },
     {
@@ -1411,24 +1411,24 @@
       "form": "W1",
       "group": "Southeastern Conference",
       "losses": 5,
-      "percentage": 0.5833333333333334,
-      "played": 12,
+      "percentage": 0.6153846153846154,
+      "played": 13,
       "position": 10,
       "sport": "cfb",
-      "team": "LSU Tigers",
-      "team_id": "99",
-      "wins": 7
+      "team": "Missouri Tigers",
+      "team_id": "142",
+      "wins": 8
     },
     {
-      "form": "L1",
+      "form": "W1",
       "group": "Southeastern Conference",
       "losses": 5,
       "percentage": 0.5833333333333334,
       "played": 12,
       "position": 11,
       "sport": "cfb",
-      "team": "Missouri Tigers",
-      "team_id": "142",
+      "team": "LSU Tigers",
+      "team_id": "99",
       "wins": 7
     },
     {
