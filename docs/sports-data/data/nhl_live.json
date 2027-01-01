@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2027-01-01T04:31:53.393251Z",
+  "refreshed_at_utc": "2027-01-01T05:02:39.698383Z",
   "dates_requested": [
     "20261231",
     "20270101",
@@ -184,17 +184,17 @@
       "date_utc": "2027-01-01T02:00Z",
       "name": "New York Rangers at Dallas Stars",
       "short_name": "NYR @ DAL",
-      "status": "In Progress",
-      "status_short": "7:17 - 3rd",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 3,
-      "clock": "7:17",
+      "clock": "0:00",
       "home_team": "Dallas Stars",
       "away_team": "New York Rangers",
       "home_score": "4",
       "away_score": "5",
-      "home_record": "22-13-3",
-      "away_record": "21-16-3",
+      "home_record": "22-14-3",
+      "away_record": "22-16-3",
       "venue": "American Airlines Center",
       "broadcasts": [
         "ESPN+",
@@ -202,7 +202,7 @@
         "KDFI",
         "Prime Video (Local)"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893041"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893041/rangers-stars"
     },
     {
       "sport": "nhl",
@@ -566,7 +566,7 @@
       "away_team": "Chicago Blackhawks",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "22-13-3",
+      "home_record": "22-14-3",
       "away_record": "14-22-2",
       "venue": "American Airlines Center",
       "broadcasts": [
