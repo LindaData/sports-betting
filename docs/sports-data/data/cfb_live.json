@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2027-01-01T22:31:36.442551Z",
+  "refreshed_at_utc": "2027-01-01T23:02:25.675075Z",
   "dates_requested": [
     "20261231",
     "20270101",
@@ -129,11 +129,11 @@
       "date_utc": "2027-01-01T21:00Z",
       "name": "BYU Cougars at Georgia Bulldogs",
       "short_name": "BYU VS UGA",
-      "status": "Halftime",
-      "status_short": "Halftime",
+      "status": "In Progress",
+      "status_short": "12:17 - 3rd",
       "state": "in",
-      "period": 2,
-      "clock": "0:00",
+      "period": 3,
+      "clock": "12:17",
       "home_team": "Georgia Bulldogs",
       "away_team": "BYU Cougars",
       "home_score": "17",
