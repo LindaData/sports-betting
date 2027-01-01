@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2027-01-01T01:02:46.541850Z",
+  "refreshed_at_utc": "2027-01-01T01:32:25.647631Z",
   "dates_requested": [
     "20261231",
     "20270101",
@@ -134,23 +134,23 @@
       "date_utc": "2026-12-31T23:00Z",
       "name": "Brooklyn Nets at Sacramento Kings",
       "short_name": "BKN @ SAC",
-      "status": "In Progress",
-      "status_short": "9:05 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "9:05",
+      "clock": "0.0",
       "home_team": "Sacramento Kings",
       "away_team": "Brooklyn Nets",
-      "home_score": "86",
-      "away_score": "104",
-      "home_record": "4-27",
-      "away_record": "12-21",
+      "home_score": "105",
+      "away_score": "129",
+      "home_record": "4-28",
+      "away_record": "13-21",
       "venue": "Golden 1 Center",
       "broadcasts": [
         "NBA League Pass",
         "DAZN (YES)"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910231"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910231/nets-kings"
     },
     {
       "sport": "nba",
@@ -158,15 +158,15 @@
       "date_utc": "2027-01-01T01:00Z",
       "name": "Los Angeles Lakers at New Orleans Pelicans",
       "short_name": "LAL @ NO",
-      "status": "Scheduled",
-      "status_short": "12/31 - 8:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "1:52 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "1:52",
       "home_team": "New Orleans Pelicans",
       "away_team": "Los Angeles Lakers",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "26",
+      "away_score": "30",
       "home_record": "8-27",
       "away_record": "25-8",
       "venue": "Smoothie King Center",
@@ -177,7 +177,7 @@
         "GCSEN",
         "Pelicans.com"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910232/lakers-pelicans"
+      "link": "https://www.espn.com/nba/game?gameId=401910232"
     },
     {
       "sport": "nba",
@@ -185,15 +185,15 @@
       "date_utc": "2027-01-01T01:00Z",
       "name": "Miami Heat at Oklahoma City Thunder",
       "short_name": "MIA @ OKC",
-      "status": "Scheduled",
-      "status_short": "12/31 - 8:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "2:56 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "2:56",
       "home_team": "Oklahoma City Thunder",
       "away_team": "Miami Heat",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "21",
+      "away_score": "15",
       "home_record": "19-14",
       "away_record": "20-13",
       "venue": "Paycom Center",
@@ -202,7 +202,7 @@
         "KSBI",
         "Thunder App"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910233/heat-thunder"
+      "link": "https://www.espn.com/nba/game?gameId=401910233"
     },
     {
       "sport": "nba",
@@ -564,7 +564,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "17-17",
-      "away_record": "12-21",
+      "away_record": "13-21",
       "venue": "Chase Center",
       "broadcasts": [
         "NBA League Pass",
@@ -588,7 +588,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "17-16",
-      "away_record": "4-27",
+      "away_record": "4-28",
       "venue": "Mortgage Matchup Center",
       "broadcasts": [
         "NBA League Pass",

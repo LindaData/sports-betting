@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2027-01-01T01:02:46.541850Z",
+  "refreshed_at_utc": "2027-01-01T01:32:25.647631Z",
   "dates_requested": [
     "20261231",
     "20270101",
@@ -138,10 +138,10 @@
       "name": "Colorado Avalanche at Utah Mammoth",
       "short_name": "COL @ UTA",
       "status": "In Progress",
-      "status_short": "End of 2nd",
+      "status_short": "15:42 - 3rd",
       "state": "in",
-      "period": 2,
-      "clock": "0:00",
+      "period": 3,
+      "clock": "15:42",
       "home_team": "Utah Mammoth",
       "away_team": "Colorado Avalanche",
       "home_score": "0",
@@ -161,14 +161,14 @@
       "date_utc": "2027-01-01T01:00Z",
       "name": "Winnipeg Jets at Calgary Flames",
       "short_name": "WPG @ CGY",
-      "status": "Scheduled",
-      "status_short": "12/31 - 8:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "10:59 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "10:59",
       "home_team": "Calgary Flames",
       "away_team": "Winnipeg Jets",
-      "home_score": "0",
+      "home_score": "2",
       "away_score": "0",
       "home_record": "16-20-4",
       "away_record": "20-16-5",
@@ -176,7 +176,7 @@
       "broadcasts": [
         "ESPN+"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893040/jets-flames"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893040"
     },
     {
       "sport": "nhl",
