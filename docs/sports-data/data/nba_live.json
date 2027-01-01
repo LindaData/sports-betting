@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2027-01-01T22:02:22.068690Z",
+  "refreshed_at_utc": "2027-01-01T22:31:36.442551Z",
   "dates_requested": [
     "20261231",
     "20270101",
@@ -235,15 +235,15 @@
       "date_utc": "2027-01-01T22:00Z",
       "name": "San Antonio Spurs at Washington Wizards",
       "short_name": "SA @ WSH",
-      "status": "Scheduled",
-      "status_short": "1/1 - 5:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "1:26 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "1:26",
       "home_team": "Washington Wizards",
       "away_team": "San Antonio Spurs",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "28",
+      "away_score": "32",
       "home_record": "12-22",
       "away_record": "30-6",
       "venue": "Capital One Arena",
@@ -252,7 +252,7 @@
         "DAZN SAS",
         "MNMT"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910235/spurs-wizards"
+      "link": "https://www.espn.com/nba/game?gameId=401910235"
     },
     {
       "sport": "nba",
