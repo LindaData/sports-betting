@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2027-01-01T19:01:59.682273Z",
+  "refreshed_at_utc": "2027-01-01T19:31:40.726529Z",
   "dates_requested": [
     "20261231",
     "20270101",
@@ -210,15 +210,15 @@
       "date_utc": "2027-01-01T19:00Z",
       "name": "Florida Panthers at Nashville Predators",
       "short_name": "FLA @ NSH",
-      "status": "Scheduled",
-      "status_short": "1/1 - 2:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "8:29 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "8:29",
       "home_team": "Nashville Predators",
       "away_team": "Florida Panthers",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "2",
+      "away_score": "1",
       "home_record": "21-10-9",
       "away_record": "24-11-5",
       "venue": "Bridgestone Arena",
@@ -226,7 +226,7 @@
         "ESPN+",
         "Scripps Sports"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893042/panthers-predators"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893042"
     },
     {
       "sport": "nhl",
