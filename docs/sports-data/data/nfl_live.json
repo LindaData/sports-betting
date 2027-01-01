@@ -1,12 +1,12 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2026-12-31T23:31:24.012327Z",
+  "refreshed_at_utc": "2027-01-01T00:06:40.034635Z",
   "dates_requested": [
-    "20261230",
     "20261231",
-    "20270101"
+    "20270101",
+    "20270102"
   ],
-  "event_count": 1,
+  "event_count": 3,
   "events": [
     {
       "sport": "nfl",
@@ -30,6 +30,52 @@
         "Prime Video"
       ],
       "link": "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873160",
+      "date_utc": "2027-01-02T21:30Z",
+      "name": "Washington Commanders at Jacksonville Jaguars",
+      "short_name": "WSH @ JAX",
+      "status": "Scheduled",
+      "status_short": "1/2 - 4:30 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Jacksonville Jaguars",
+      "away_team": "Washington Commanders",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "11-4",
+      "away_record": "7-7-1",
+      "venue": "EverBank Stadium",
+      "broadcasts": [
+        "NBC"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873160/commanders-jaguars"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873158",
+      "date_utc": "2027-01-03T01:00Z",
+      "name": "Kansas City Chiefs at Los Angeles Chargers",
+      "short_name": "KC @ LAC",
+      "status": "Scheduled",
+      "status_short": "1/2 - 8:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Los Angeles Chargers",
+      "away_team": "Kansas City Chiefs",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "3-12",
+      "away_record": "10-5",
+      "venue": "SoFi Stadium",
+      "broadcasts": [
+        "Peacock"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873158/chiefs-chargers"
     }
   ],
   "errors": []
