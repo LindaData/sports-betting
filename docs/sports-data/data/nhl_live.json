@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2027-01-01T20:02:16.449255Z",
+  "refreshed_at_utc": "2027-01-01T20:31:12.655674Z",
   "dates_requested": [
     "20261231",
     "20270101",
@@ -210,11 +210,11 @@
       "date_utc": "2027-01-01T19:00Z",
       "name": "Florida Panthers at Nashville Predators",
       "short_name": "FLA @ NSH",
-      "status": "End of Period",
-      "status_short": "End of 1st",
+      "status": "In Progress",
+      "status_short": "8:13 - 2nd",
       "state": "in",
-      "period": 1,
-      "clock": "0:00",
+      "period": 2,
+      "clock": "8:13",
       "home_team": "Nashville Predators",
       "away_team": "Florida Panthers",
       "home_score": "3",
@@ -234,11 +234,11 @@
       "date_utc": "2027-01-01T20:00Z",
       "name": "Boston Bruins at Chicago Blackhawks",
       "short_name": "BOS @ CHI",
-      "status": "Scheduled",
-      "status_short": "1/1 - 3:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "8:53 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "8:53",
       "home_team": "Chicago Blackhawks",
       "away_team": "Boston Bruins",
       "home_score": "0",
@@ -251,7 +251,7 @@
         "CHSN",
         "NESN"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893043/bruins-blackhawks"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893043"
     },
     {
       "sport": "nhl",
