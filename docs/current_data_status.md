@@ -1,6 +1,6 @@
 # Current Model Data Status
 
-Last refreshed: 2027-01-01T07:35:44.996177Z.
+Last refreshed: 2027-01-02T07:35:34.563478Z.
 
 Refresh profile: `free-refresh`.
 
@@ -29,7 +29,7 @@ data/processed/metadata/column_inventory.csv
 
 | Table/View | Rows |
 | --- | --- |
-| `agg_news_query_counts_gdelt` | 4 |
+| `agg_news_query_counts_gdelt` | 3 |
 | `agg_player_international_goals` | 15826 |
 | `agg_team_elo_latest` | 337 |
 | `agg_team_history` | 337 |
@@ -52,7 +52,7 @@ data/processed/metadata/column_inventory.csv
 | `fact_2026_world_cup_fixtures` | 104 |
 | `fact_fixture_weather_hourly_open_meteo` | 0 |
 | `fact_international_matches_team_long` | 100186 |
-| `fact_news_articles_gdelt` | 111 |
+| `fact_news_articles_gdelt` | 5 |
 | `fact_player_goals` | 47914 |
 | `fact_team_elo_match_history` | 100186 |
 | `film_study_clips` | 0 |
@@ -77,7 +77,7 @@ data/processed/metadata/column_inventory.csv
 | `vw_api_football_team_match_model_frame` | 0 |
 | `vw_fixture_weather_signals` | 0 |
 | `vw_goals_linear_model_frame` | 98888 |
-| `vw_news_query_signals` | 4 |
+| `vw_news_query_signals` | 3 |
 | `vw_recent_team_form` | 266 |
 | `vw_result_ordinal_model_frame` | 98888 |
 | `vw_team_match_results` | 100186 |
@@ -98,29 +98,29 @@ data/processed/metadata/column_inventory.csv
 
 | Step | Status | Seconds |
 | --- | --- | --- |
-| Fetch raw source snapshots | ok | 2.681 |
-| Build processed public CSVs | ok | 3.699 |
-| Fetch Wikidata player enrichment | ok | 2.439 |
-| Fetch Open-Meteo fixture weather | failed | 36.964 |
-| Fetch GDELT news metadata | ok | 712.238 |
-| Build DuckDB | ok | 2.357 |
-| Export DuckDB metadata | ok | 1.25 |
-| Fit goals model | ok | 2.055 |
-| Fit Poisson goals model | ok | 3.502 |
-| Fit ordinal result model | ok | 3.28 |
-| Fit KNN similarity model | ok | 8.081 |
-| Fit stepwise and tree challengers | ok | 2.201 |
-| Fit expanded model suite | ok | 15.515 |
-| Build expanded feature population | ok | 38.355 |
-| Fit population expansion models | ok | 15.814 |
-| Run distribution diagnostics | ok | 3.828 |
-| Run regression diagnostics | ok | 2.42 |
-| Score 2026 fixtures | ok | 1.469 |
-| Build matchday prediction board | ok | 1.204 |
-| Build local recording registry | ok | 1.109 |
-| Build game archive | ok | 1.184 |
-| Simulate World Cup champion probabilities | ok | 1.732 |
-| Render R Markdown reports | failed | 2.791 |
+| Fetch raw source snapshots | ok | 1.542 |
+| Build processed public CSVs | ok | 3.765 |
+| Fetch Wikidata player enrichment | ok | 1.542 |
+| Fetch Open-Meteo fixture weather | failed | 37.49 |
+| Fetch GDELT news metadata | ok | 739.612 |
+| Build DuckDB | ok | 2.353 |
+| Export DuckDB metadata | ok | 1.204 |
+| Fit goals model | ok | 1.986 |
+| Fit Poisson goals model | ok | 3.298 |
+| Fit ordinal result model | ok | 3.113 |
+| Fit KNN similarity model | ok | 7.662 |
+| Fit stepwise and tree challengers | ok | 2.074 |
+| Fit expanded model suite | ok | 14.995 |
+| Build expanded feature population | ok | 36.594 |
+| Fit population expansion models | ok | 15.355 |
+| Run distribution diagnostics | ok | 3.676 |
+| Run regression diagnostics | ok | 2.351 |
+| Score 2026 fixtures | ok | 1.41 |
+| Build matchday prediction board | ok | 1.165 |
+| Build local recording registry | ok | 1.042 |
+| Build game archive | ok | 1.08 |
+| Simulate World Cup champion probabilities | ok | 1.565 |
+| Render R Markdown reports | failed | 2.424 |
 
 ## Public Artifacts Updated
 
@@ -143,5 +143,5 @@ event detail, and market-implied probabilities as structured coverage expands.
 
 ## Failed Steps
 
-- `Fetch Open-Meteo fixture weather` failed. See `data/processed/update_runs/20270101T073544Z/fetch_open-meteo_fixture_weather.stderr.log` and `data/processed/update_runs/20270101T073544Z/fetch_open-meteo_fixture_weather.stdout.log`.
-- `Render R Markdown reports` failed. See `data/processed/update_runs/20270101T073544Z/render_r_markdown_reports.stderr.log` and `data/processed/update_runs/20270101T073544Z/render_r_markdown_reports.stdout.log`.
+- `Fetch Open-Meteo fixture weather` failed. See `data/processed/update_runs/20270102T073534Z/fetch_open-meteo_fixture_weather.stderr.log` and `data/processed/update_runs/20270102T073534Z/fetch_open-meteo_fixture_weather.stdout.log`.
+- `Render R Markdown reports` failed. See `data/processed/update_runs/20270102T073534Z/render_r_markdown_reports.stderr.log` and `data/processed/update_runs/20270102T073534Z/render_r_markdown_reports.stdout.log`.
