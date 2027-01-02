@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2027-01-02T19:01:40.729921Z",
+  "refreshed_at_utc": "2027-01-02T19:31:28.365605Z",
   "dates_requested": [
     "20270101",
     "20270102",
@@ -61,11 +61,11 @@
       "date_utc": "2027-01-02T17:00Z",
       "name": "Oklahoma Sooners at Wisconsin Badgers",
       "short_name": "OU VS WIS",
-      "status": "Halftime",
-      "status_short": "Halftime",
+      "status": "In Progress",
+      "status_short": "4:50 - 3rd",
       "state": "in",
-      "period": 2,
-      "clock": "0:00",
+      "period": 3,
+      "clock": "4:50",
       "home_team": "Wisconsin Badgers",
       "away_team": "Oklahoma Sooners",
       "home_score": "3",
