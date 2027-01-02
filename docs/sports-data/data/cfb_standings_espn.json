@@ -1,6 +1,6 @@
 {
   "league": "College Football",
-  "refreshed_at_utc": "2027-01-01T09:40:35.179559Z",
+  "refreshed_at_utc": "2027-01-02T09:40:34.454099Z",
   "sport": "cfb",
   "standings": [
     {
@@ -400,11 +400,11 @@
       "wins": 11
     },
     {
-      "form": "W4",
+      "form": "L1",
       "group": "Big 12 Conference",
-      "losses": 2,
-      "percentage": 0.8461538461538461,
-      "played": 13,
+      "losses": 3,
+      "percentage": 0.7857142857142857,
+      "played": 14,
       "position": 3,
       "sport": "cfb",
       "team": "BYU Cougars",
@@ -568,15 +568,15 @@
       "wins": 4
     },
     {
-      "form": "W6",
+      "form": "L1",
       "group": "Big Ten Conference",
-      "losses": 2,
-      "percentage": 0.8461538461538461,
-      "played": 13,
+      "losses": 3,
+      "percentage": 0.7857142857142857,
+      "played": 14,
       "position": 1,
       "sport": "cfb",
-      "team": "Iowa Hawkeyes",
-      "team_id": "2294",
+      "team": "Indiana Hoosiers",
+      "team_id": "84",
       "wins": 11
     },
     {
@@ -587,8 +587,8 @@
       "played": 14,
       "position": 2,
       "sport": "cfb",
-      "team": "Indiana Hoosiers",
-      "team_id": "84",
+      "team": "Iowa Hawkeyes",
+      "team_id": "2294",
       "wins": 11
     },
     {
@@ -904,16 +904,16 @@
       "wins": 1
     },
     {
-      "form": "W5",
+      "form": "W6",
       "group": "FBS Independents",
       "losses": 1,
-      "percentage": 0.9166666666666666,
-      "played": 12,
+      "percentage": 0.9230769230769231,
+      "played": 13,
       "position": 1,
       "sport": "cfb",
       "team": "Notre Dame Fighting Irish",
       "team_id": "87",
-      "wins": 11
+      "wins": 12
     },
     {
       "form": "W4",
@@ -1300,16 +1300,16 @@
       "wins": 3
     },
     {
-      "form": "W6",
+      "form": "W7",
       "group": "Southeastern Conference",
       "losses": 1,
-      "percentage": 0.9230769230769231,
-      "played": 13,
+      "percentage": 0.9285714285714286,
+      "played": 14,
       "position": 1,
       "sport": "cfb",
       "team": "Georgia Bulldogs",
       "team_id": "61",
-      "wins": 12
+      "wins": 13
     },
     {
       "form": "W1",
