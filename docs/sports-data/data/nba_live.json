@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2027-01-02T05:02:54.228513Z",
+  "refreshed_at_utc": "2027-01-02T05:31:41.836775Z",
   "dates_requested": [
     "20270101",
     "20270102",
@@ -139,7 +139,7 @@
       "status_short": "Final",
       "state": "post",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "home_team": "Utah Jazz",
       "away_team": "Boston Celtics",
       "home_score": "107",
