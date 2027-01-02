@@ -1,36 +1,13 @@
 {
   "sport": "nfl",
-  "refreshed_at_utc": "2027-01-01T23:31:16.483676Z",
+  "refreshed_at_utc": "2027-01-02T00:05:55.108789Z",
   "dates_requested": [
-    "20261231",
     "20270101",
-    "20270102"
+    "20270102",
+    "20270103"
   ],
-  "event_count": 3,
+  "event_count": 14,
   "events": [
-    {
-      "sport": "nfl",
-      "event_id": "401873156",
-      "date_utc": "2027-01-01T01:15Z",
-      "name": "Baltimore Ravens at Cincinnati Bengals",
-      "short_name": "BAL @ CIN",
-      "status": "Final",
-      "status_short": "Final/OT",
-      "state": "post",
-      "period": 5,
-      "clock": "0:00",
-      "home_team": "Cincinnati Bengals",
-      "away_team": "Baltimore Ravens",
-      "home_score": "37",
-      "away_score": "30",
-      "home_record": "11-5",
-      "away_record": "5-10-1",
-      "venue": "Paycor Stadium",
-      "broadcasts": [
-        "Prime Video"
-      ],
-      "link": "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals"
-    },
     {
       "sport": "nfl",
       "event_id": "401873160",
@@ -76,6 +53,282 @@
         "Peacock"
       ],
       "link": "https://www.espn.com/nfl/game/_/gameId/401873158/chiefs-chargers"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873164",
+      "date_utc": "2027-01-03T18:00Z",
+      "name": "New Orleans Saints at Atlanta Falcons",
+      "short_name": "NO @ ATL",
+      "status": "Scheduled",
+      "status_short": "1/3 - 1:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Atlanta Falcons",
+      "away_team": "New Orleans Saints",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "4-11",
+      "away_record": "5-10",
+      "venue": "Mercedes-Benz Stadium",
+      "broadcasts": [
+        "Fox"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873164/saints-falcons"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873162",
+      "date_utc": "2027-01-03T18:00Z",
+      "name": "Indianapolis Colts at Cleveland Browns",
+      "short_name": "IND @ CLE",
+      "status": "Scheduled",
+      "status_short": "1/3 - 1:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Cleveland Browns",
+      "away_team": "Indianapolis Colts",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "8-7",
+      "away_record": "4-11",
+      "venue": "Huntington Bank Field",
+      "broadcasts": [
+        "Fox"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873162/colts-browns"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873165",
+      "date_utc": "2027-01-03T18:00Z",
+      "name": "New York Giants at Dallas Cowboys",
+      "short_name": "NYG @ DAL",
+      "status": "Scheduled",
+      "status_short": "1/3 - 1:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Dallas Cowboys",
+      "away_team": "New York Giants",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "5-10",
+      "away_record": "8-6-1",
+      "venue": "AT&T Stadium",
+      "broadcasts": [
+        "Fox"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873165/giants-cowboys"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873166",
+      "date_utc": "2027-01-03T18:00Z",
+      "name": "Pittsburgh Steelers at Tennessee Titans",
+      "short_name": "PIT @ TEN",
+      "status": "Scheduled",
+      "status_short": "1/3 - 1:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Tennessee Titans",
+      "away_team": "Pittsburgh Steelers",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "3-12",
+      "away_record": "8-6-1",
+      "venue": "Nissan Stadium",
+      "broadcasts": [
+        "CBS"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873166/steelers-titans"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873161",
+      "date_utc": "2027-01-03T18:00Z",
+      "name": "Buffalo Bills at Miami Dolphins",
+      "short_name": "BUF @ MIA",
+      "status": "Scheduled",
+      "status_short": "1/3 - 1:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Miami Dolphins",
+      "away_team": "Buffalo Bills",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "1-14",
+      "away_record": "13-2",
+      "venue": "Hard Rock Stadium",
+      "broadcasts": [
+        "CBS"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873161/bills-dolphins"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873163",
+      "date_utc": "2027-01-03T18:00Z",
+      "name": "Minnesota Vikings at New York Jets",
+      "short_name": "MIN @ NYJ",
+      "status": "Scheduled",
+      "status_short": "1/3 - 1:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "New York Jets",
+      "away_team": "Minnesota Vikings",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "6-9",
+      "away_record": "10-5",
+      "venue": "MetLife Stadium",
+      "broadcasts": [
+        "CBS"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873163/vikings-jets"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873159",
+      "date_utc": "2027-01-03T18:00Z",
+      "name": "Los Angeles Rams at Tampa Bay Buccaneers",
+      "short_name": "LAR @ TB",
+      "status": "Scheduled",
+      "status_short": "1/3 - 1:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Tampa Bay Buccaneers",
+      "away_team": "Los Angeles Rams",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "6-9",
+      "away_record": "8-7",
+      "venue": "Raymond James Stadium",
+      "broadcasts": [
+        "Fox"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873159/rams-buccaneers"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873167",
+      "date_utc": "2027-01-03T18:00Z",
+      "name": "Seattle Seahawks at Carolina Panthers",
+      "short_name": "SEA @ CAR",
+      "status": "Scheduled",
+      "status_short": "1/3 - 1:00 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Carolina Panthers",
+      "away_team": "Seattle Seahawks",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "9-6",
+      "away_record": "10-5",
+      "venue": "Bank of America Stadium",
+      "broadcasts": [
+        "CBS"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873167/seahawks-panthers"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873168",
+      "date_utc": "2027-01-03T21:05Z",
+      "name": "Las Vegas Raiders at Arizona Cardinals",
+      "short_name": "LV @ ARI",
+      "status": "Scheduled",
+      "status_short": "1/3 - 4:05 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Arizona Cardinals",
+      "away_team": "Las Vegas Raiders",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "4-11",
+      "away_record": "6-9",
+      "venue": "State Farm Stadium",
+      "broadcasts": [
+        "CBS"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873168/raiders-cardinals"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873169",
+      "date_utc": "2027-01-03T21:25Z",
+      "name": "Detroit Lions at Chicago Bears",
+      "short_name": "DET @ CHI",
+      "status": "Scheduled",
+      "status_short": "1/3 - 4:25 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "Chicago Bears",
+      "away_team": "Detroit Lions",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "12-3",
+      "away_record": "12-3",
+      "venue": "Soldier Field",
+      "broadcasts": [
+        "Fox"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873169/lions-bears"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873170",
+      "date_utc": "2027-01-03T21:25Z",
+      "name": "Philadelphia Eagles at San Francisco 49ers",
+      "short_name": "PHI @ SF",
+      "status": "Scheduled",
+      "status_short": "1/3 - 4:25 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "San Francisco 49ers",
+      "away_team": "Philadelphia Eagles",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "13-2",
+      "away_record": "4-11",
+      "venue": "Levi's Stadium",
+      "broadcasts": [
+        "Fox"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers"
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873157",
+      "date_utc": "2027-01-04T01:20Z",
+      "name": "Denver Broncos at New England Patriots",
+      "short_name": "DEN @ NE",
+      "status": "Scheduled",
+      "status_short": "1/3 - 8:20 PM EST",
+      "state": "pre",
+      "period": 0,
+      "clock": "0:00",
+      "home_team": "New England Patriots",
+      "away_team": "Denver Broncos",
+      "home_score": "0",
+      "away_score": "0",
+      "home_record": "8-7",
+      "away_record": "11-4",
+      "venue": "Gillette Stadium",
+      "broadcasts": [
+        "NBC"
+      ],
+      "link": "https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots"
     }
   ],
   "errors": []
