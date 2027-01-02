@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2027-01-02T18:02:35.143190Z",
+  "refreshed_at_utc": "2027-01-02T18:31:27.860705Z",
   "dates_requested": [
     "20270101",
     "20270102",
@@ -160,22 +160,22 @@
       "date_utc": "2027-01-02T18:00Z",
       "name": "Cleveland Cavaliers at Charlotte Hornets",
       "short_name": "CLE @ CHA",
-      "status": "Scheduled",
-      "status_short": "1/2 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0.0",
+      "status": "In Progress",
+      "status_short": "22.1 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "22.1",
       "home_team": "Charlotte Hornets",
       "away_team": "Cleveland Cavaliers",
-      "home_score": "0",
-      "away_score": "0",
+      "home_score": "24",
+      "away_score": "23",
       "home_record": "14-19",
       "away_record": "16-18",
       "venue": "Spectrum Center",
       "broadcasts": [
         "NBA League Pass"
       ],
-      "link": "https://www.espn.com/nba/game/_/gameId/401910241/cavaliers-hornets"
+      "link": "https://www.espn.com/nba/game?gameId=401910241"
     },
     {
       "sport": "nba",

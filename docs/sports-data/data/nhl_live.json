@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2027-01-02T18:02:35.143190Z",
+  "refreshed_at_utc": "2027-01-02T18:31:27.860705Z",
   "dates_requested": [
     "20270101",
     "20270102",
@@ -139,14 +139,14 @@
       "date_utc": "2027-01-02T18:00Z",
       "name": "Montreal Canadiens at Florida Panthers",
       "short_name": "MTL @ FLA",
-      "status": "Scheduled",
-      "status_short": "1/2 - 1:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "9:13 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "9:13",
       "home_team": "Florida Panthers",
       "away_team": "Montreal Canadiens",
-      "home_score": "0",
+      "home_score": "2",
       "away_score": "0",
       "home_record": "24-11-6",
       "away_record": "21-13-8",
@@ -155,7 +155,7 @@
         "ESPN+",
         "Scripps Sports"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893048/canadiens-panthers"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893048"
     },
     {
       "sport": "nhl",

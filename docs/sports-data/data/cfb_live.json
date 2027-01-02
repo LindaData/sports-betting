@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2027-01-02T18:02:35.143190Z",
+  "refreshed_at_utc": "2027-01-02T18:31:27.860705Z",
   "dates_requested": [
     "20270101",
     "20270102",
@@ -62,10 +62,10 @@
       "name": "Oklahoma Sooners at Wisconsin Badgers",
       "short_name": "OU VS WIS",
       "status": "In Progress",
-      "status_short": "10:53 - 2nd",
+      "status_short": "2:00 - 2nd",
       "state": "in",
       "period": 2,
-      "clock": "10:53",
+      "clock": "2:00",
       "home_team": "Wisconsin Badgers",
       "away_team": "Oklahoma Sooners",
       "home_score": "0",
