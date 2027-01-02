@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2027-01-02T04:31:33.918446Z",
+  "refreshed_at_utc": "2027-01-02T05:02:54.228513Z",
   "dates_requested": [
     "20270101",
     "20270102",
@@ -135,24 +135,24 @@
       "date_utc": "2027-01-02T02:30Z",
       "name": "Boston Celtics at Utah Jazz",
       "short_name": "BOS @ UTAH",
-      "status": "In Progress",
-      "status_short": "10:09 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "10:09",
+      "clock": "0.0",
       "home_team": "Utah Jazz",
       "away_team": "Boston Celtics",
-      "home_score": "90",
-      "away_score": "104",
-      "home_record": "9-25",
-      "away_record": "25-8",
+      "home_score": "107",
+      "away_score": "121",
+      "home_record": "9-26",
+      "away_record": "26-8",
       "venue": "Delta Center",
       "broadcasts": [
         "NBA League Pass",
         "KJZZ-TV",
         "Jazz+"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910240"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910240/celtics-jazz"
     },
     {
       "sport": "nba",
@@ -316,7 +316,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "20-14",
-      "away_record": "9-25",
+      "away_record": "9-26",
       "venue": "Paycom Center",
       "broadcasts": [
         "NBA League Pass",
@@ -392,7 +392,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "18-15",
-      "away_record": "25-8",
+      "away_record": "26-8",
       "venue": "Moda Center",
       "broadcasts": [
         "NBA TV",
