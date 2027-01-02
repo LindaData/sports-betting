@@ -1,6 +1,6 @@
 {
   "sport": "nhl",
-  "refreshed_at_utc": "2027-01-02T01:32:28.400007Z",
+  "refreshed_at_utc": "2027-01-02T02:02:59.740207Z",
   "dates_requested": [
     "20270101",
     "20270102",
@@ -115,23 +115,23 @@
       "date_utc": "2027-01-01T23:00Z",
       "name": "Minnesota Wild at Pittsburgh Penguins",
       "short_name": "MIN @ PIT",
-      "status": "In Progress",
-      "status_short": "4:06 - 3rd",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 3,
-      "clock": "4:06",
+      "clock": "0:00",
       "home_team": "Pittsburgh Penguins",
       "away_team": "Minnesota Wild",
       "home_score": "2",
-      "away_score": "4",
-      "home_record": "15-22-3",
-      "away_record": "25-9-7",
+      "away_score": "5",
+      "home_record": "15-23-3",
+      "away_record": "26-9-7",
       "venue": "PPG Paints Arena",
       "broadcasts": [
         "MINNHL",
         "NHL Net"
       ],
-      "link": "https://www.espn.com/nhl/game/_/gameId/401893046"
+      "link": "https://www.espn.com/nhl/game/_/gameId/401893046/wild-penguins"
     },
     {
       "sport": "nhl",
@@ -297,7 +297,7 @@
       "away_team": "St. Louis Blues",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "25-9-7",
+      "home_record": "26-9-7",
       "away_record": "22-16-4",
       "venue": "Grand Casino Arena",
       "broadcasts": [
@@ -496,7 +496,7 @@
       "away_team": "Edmonton Oilers",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "15-22-3",
+      "home_record": "15-23-3",
       "away_record": "29-9-4",
       "venue": "PPG Paints Arena",
       "broadcasts": [
