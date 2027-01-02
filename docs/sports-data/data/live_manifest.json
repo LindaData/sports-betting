@@ -1,5 +1,5 @@
 {
-  "refreshed_at_utc": "2027-01-02T10:31:22.340056Z",
+  "refreshed_at_utc": "2027-01-02T11:02:09.195221Z",
   "feeds": {
     "nba": {
       "event_count": 24,
@@ -22,7 +22,7 @@
       "errors": 0
     },
     "cfb": {
-      "event_count": 6,
+      "event_count": 7,
       "errors": 0
     }
   }
