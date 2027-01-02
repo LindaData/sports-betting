@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2027-01-02T13:02:27.977672Z",
+  "refreshed_at_utc": "2027-01-02T13:31:29.528344Z",
   "dates_requested": [
     "20270101",
     "20270102",
@@ -150,11 +150,11 @@
     {
       "sport": "cfb",
       "event_id": "401874395",
-      "date_utc": "2027-01-03T00:30Z",
+      "date_utc": "2027-01-03T00:50Z",
       "name": "Iowa State Cyclones at LSU Tigers",
       "short_name": "ISU VS LSU",
       "status": "Scheduled",
-      "status_short": "1/2 - 7:30 PM EST",
+      "status_short": "1/2 - 7:50 PM EST",
       "state": "pre",
       "period": 0,
       "clock": "0:00",
