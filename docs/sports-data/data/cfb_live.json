@@ -1,12 +1,12 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2027-01-02T10:02:21.176097Z",
+  "refreshed_at_utc": "2027-01-02T10:31:22.340056Z",
   "dates_requested": [
     "20270101",
     "20270102",
     "20270103"
   ],
-  "event_count": 7,
+  "event_count": 6,
   "events": [
     {
       "sport": "cfb",
@@ -77,29 +77,6 @@
         "ABC"
       ],
       "link": "https://www.espn.com/college-football/game/_/gameId/401874432/oklahoma-wisconsin"
-    },
-    {
-      "sport": "cfb",
-      "event_id": "401874321",
-      "date_utc": "2027-01-02T21:00Z",
-      "name": "Texas Longhorns at Wake Forest Demon Deacons",
-      "short_name": "TEX VS WAKE",
-      "status": "Scheduled",
-      "status_short": "1/2 - 4:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
-      "home_team": "Wake Forest Demon Deacons",
-      "away_team": "Texas Longhorns",
-      "home_score": "0",
-      "away_score": "0",
-      "home_record": "12-1",
-      "away_record": "11-3",
-      "venue": "Rose Bowl",
-      "broadcasts": [
-        "ABC"
-      ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest"
     },
     {
       "sport": "cfb",
