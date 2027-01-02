@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2027-01-02T17:02:00.872003Z",
+  "refreshed_at_utc": "2027-01-02T17:31:13.819067Z",
   "dates_requested": [
     "20270101",
     "20270102",
@@ -61,11 +61,11 @@
       "date_utc": "2027-01-02T17:00Z",
       "name": "Oklahoma Sooners at Wisconsin Badgers",
       "short_name": "OU VS WIS",
-      "status": "Scheduled",
-      "status_short": "1/2 - 12:00 PM EST",
-      "state": "pre",
-      "period": 0,
-      "clock": "0:00",
+      "status": "In Progress",
+      "status_short": "7:07 - 1st",
+      "state": "in",
+      "period": 1,
+      "clock": "7:07",
       "home_team": "Wisconsin Badgers",
       "away_team": "Oklahoma Sooners",
       "home_score": "0",
@@ -76,7 +76,7 @@
       "broadcasts": [
         "ABC"
       ],
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874432/oklahoma-wisconsin"
+      "link": "https://www.espn.com/college-football/game?gameId=401874432"
     },
     {
       "sport": "cfb",
