@@ -1,6 +1,6 @@
 {
   "sport": "cfb",
-  "refreshed_at_utc": "2027-01-02T00:05:55.108789Z",
+  "refreshed_at_utc": "2027-01-02T00:41:18.754644Z",
   "dates_requested": [
     "20270101",
     "20270102",
@@ -37,23 +37,23 @@
       "date_utc": "2027-01-01T21:00Z",
       "name": "BYU Cougars at Georgia Bulldogs",
       "short_name": "BYU VS UGA",
-      "status": "In Progress",
-      "status_short": "2:40 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "2:40",
+      "clock": "0:00",
       "home_team": "Georgia Bulldogs",
       "away_team": "BYU Cougars",
-      "home_score": "24",
-      "away_score": "7",
-      "home_record": "12-1",
-      "away_record": "11-2",
+      "home_score": "31",
+      "away_score": "15",
+      "home_record": "13-1",
+      "away_record": "11-3",
       "venue": "Mercedes-Benz Stadium",
       "broadcasts": [
         "ABC",
         "ESPN"
       ],
-      "link": "https://www.espn.com/college-football/game?gameId=401874342"
+      "link": "https://www.espn.com/college-football/game/_/gameId/401874342/byu-georgia"
     },
     {
       "sport": "cfb",

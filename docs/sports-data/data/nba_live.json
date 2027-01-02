@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "refreshed_at_utc": "2027-01-02T00:05:55.108789Z",
+  "refreshed_at_utc": "2027-01-02T00:41:18.754644Z",
   "dates_requested": [
     "20270101",
     "20270102",
@@ -14,24 +14,24 @@
       "date_utc": "2027-01-01T22:00Z",
       "name": "San Antonio Spurs at Washington Wizards",
       "short_name": "SA @ WSH",
-      "status": "In Progress",
-      "status_short": "8:01 - 4th",
-      "state": "in",
+      "status": "Final",
+      "status_short": "Final",
+      "state": "post",
       "period": 4,
-      "clock": "8:01",
+      "clock": "0.0",
       "home_team": "Washington Wizards",
       "away_team": "San Antonio Spurs",
-      "home_score": "80",
-      "away_score": "111",
-      "home_record": "12-22",
-      "away_record": "30-6",
+      "home_score": "101",
+      "away_score": "120",
+      "home_record": "12-23",
+      "away_record": "31-6",
       "venue": "Capital One Arena",
       "broadcasts": [
         "NBA TV",
         "DAZN SAS",
         "MNMT"
       ],
-      "link": "https://www.espn.com/nba/game?gameId=401910235"
+      "link": "https://www.espn.com/nba/game/_/gameId/401910235/spurs-wizards"
     },
     {
       "sport": "nba",
@@ -513,7 +513,7 @@
       "away_team": "LA Clippers",
       "home_score": "0",
       "away_score": "0",
-      "home_record": "12-22",
+      "home_record": "12-23",
       "away_record": "6-27",
       "venue": "Capital One Arena",
       "broadcasts": [
@@ -563,7 +563,7 @@
       "home_score": "0",
       "away_score": "0",
       "home_record": "22-13",
-      "away_record": "30-6",
+      "away_record": "31-6",
       "venue": "Target Center",
       "broadcasts": [
         "NBA TV",
